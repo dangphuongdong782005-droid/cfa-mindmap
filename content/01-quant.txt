@@ -1,0 +1,197 @@
+@ 1 | Quantitative Methods | Phương pháp định lượng | 1
+= 1 | Rates and Returns | Lãi suất và tỷ suất sinh lời | 11
+# Interest Rates & Time Value of Money | Lãi suất và giá trị thời gian của tiền | 13
+- Interest rate | Lãi suất | Tỷ suất phản ánh quan hệ giữa các dòng tiền ở thời điểm khác nhau. Có 3 cách hiểu: required rate of return (mức sinh lời tối thiểu), discount rate (lãi suất chiết khấu) và opportunity cost (chi phí cơ hội).
+- Determinants of interest rates | Các thành phần của lãi suất | Lãi suất bằng lãi suất thực phi rủi ro cộng các phần bù cho từng loại rủi ro mà nhà đầu tư gánh chịu. | r = Real risk-free rate + Inflation premium + Default risk premium + Liquidity premium + Maturity premium
+- Nominal risk-free rate | Lãi suất phi rủi ro danh nghĩa | Lãi suất phi rủi ro đã gồm lạm phát kỳ vọng; lợi suất tín phiếu kho bạc là ví dụ điển hình. | (1 + nominal rf) = (1 + real rf)(1 + inflation premium) ≈ cộng hai phần lại
+- Maturity premium | Phần bù kỳ hạn | Bù đắp cho việc giá của công cụ nợ kỳ hạn dài nhạy hơn với thay đổi lãi suất.
+# Rates of Return | Các thước đo lợi suất | 16
+- Holding period return (HPR) | Lợi suất kỳ nắm giữ | Lợi suất kiếm được trong một kỳ xác định, gồm thay đổi giá và thu nhập nhận được. | R = (P₁ − P₀ + I₁) / P₀
+- Arithmetic mean return | Lợi suất trung bình cộng | Trung bình đơn giản các lợi suất từng kỳ; phù hợp để ước lượng lợi suất kỳ vọng của MỘT kỳ tiếp theo. | R̄ = ΣRₜ / T
+- Geometric mean return | Lợi suất trung bình nhân | Tốc độ tăng trưởng kép mỗi kỳ, phản ánh đúng kết quả đầu tư nhiều kỳ. Luôn ≤ trung bình cộng; chênh lệch càng lớn khi lợi suất càng biến động. | R_G = [(1+R₁)(1+R₂)…(1+R_T)]^(1/T) − 1
+- Harmonic mean | Trung bình điều hòa | Dùng cho tỷ lệ, ví dụ giá mua bình quân khi mỗi kỳ đầu tư cùng một số tiền (cost averaging). Với số liệu dương không bằng nhau: harmonic < geometric < arithmetic. | X̄_H = n / Σ(1/Xᵢ)
+- Trimmed / Winsorized mean | Trung bình cắt đuôi / thay đuôi | Trimmed: loại bỏ một tỷ lệ nhỏ giá trị cực đoan ở hai đầu. Winsorized: thay giá trị cực đoan bằng giá trị tại ngưỡng phân vị. Cả hai để giảm ảnh hưởng outlier.
+# Money-Weighted vs Time-Weighted | Lợi suất theo tiền và theo thời gian | 27
+- Money-weighted return (MWR) | Lợi suất bình quân theo dòng tiền | Chính là IRR của danh mục, có tính đến quy mô và thời điểm nạp/rút tiền. Phù hợp khi người quản lý kiểm soát được dòng tiền. | Σ CFₜ / (1 + IRR)ᵗ = 0
+- Time-weighted return (TWR) | Lợi suất bình quân theo thời gian | Tốc độ tăng kép của 1 đơn vị tiền tệ đầu tư, KHÔNG bị ảnh hưởng bởi dòng tiền vào ra. Là thước đo ưu tiên để đánh giá nhà quản lý quỹ. | Chia kỳ tại mỗi dòng tiền → tính HPR từng kỳ → nhân nối (và lấy căn nếu > 1 năm)
+- MWR vs TWR | So sánh MWR và TWR | Nạp tiền ngay trước giai đoạn kết quả kém làm MWR < TWR; nạp trước giai đoạn tốt làm MWR > TWR.
+# Annualized Return | Lợi suất quy năm | 36
+- Non-annual compounding | Ghép lãi nhiều lần trong năm | Khi lãi ghép m lần/năm, chia lãi suất năm cho m và nhân số kỳ với m. | PV = FV_N × (1 + Rₛ/m)^(−mN)
+- Annualizing returns | Quy đổi lợi suất ra năm | Chuyển lợi suất của kỳ bất kỳ sang năm, với giả định có thể tái đầu tư lặp lại ở cùng mức lợi suất. | R_annual = (1 + R_period)^c − 1, c = số kỳ trong một năm
+- Continuously compounded return | Lợi suất ghép lãi liên tục | Logarit tự nhiên của (1 + HPR); có tính cộng dồn qua các kỳ. | r = ln(P₁/P₀) = ln(1 + R)
+# Other Return Measures | Các thước đo lợi suất khác | 41
+- Gross return | Lợi suất gộp | Lợi suất sau chi phí giao dịch nhưng trước phí quản lý và hành chính; dùng để so sánh năng lực của nhà quản lý.
+- Net return | Lợi suất ròng | Lợi suất gộp trừ phí quản lý và hành chính; là phần nhà đầu tư thực nhận.
+- After-tax nominal return | Lợi suất danh nghĩa sau thuế | Lợi suất sau khi trừ thuế trên cổ tức, lãi và lãi vốn đã thực hiện.
+- Real return | Lợi suất thực | Lợi suất sau khi loại lạm phát; hữu ích khi so sánh giữa các thời kỳ hoặc quốc gia. | 1 + real = (1 + nominal) / (1 + inflation)
+- Leveraged return | Lợi suất có đòn bẩy | Lợi suất trên vốn tự có khi dùng thêm tiền vay; khuếch đại cả lãi lẫn lỗ. | R_L = R_P + (V_B / V_E)(R_P − r_D)
+= 2 | The Time Value of Money in Finance | Giá trị thời gian của tiền trong tài chính | 53
+# TVM in Fixed Income | TVM với công cụ nợ | 55
+- PV and FV | Giá trị hiện tại và tương lai | Quy đổi giá trị của dòng tiền giữa các thời điểm theo lãi suất r. | FV = PV(1 + r)ᵗ ; liên tục: FV = PV·e^(rt)
+- Discount (zero-coupon) bond | Trái phiếu chiết khấu | Chỉ trả mệnh giá khi đáo hạn, không trả coupon; giá là giá trị hiện tại của mệnh giá. | PV = FV / (1 + r)ᵗ
+- Coupon bond | Trái phiếu trả coupon | Giá bằng tổng giá trị hiện tại của các coupon và mệnh giá. | PV = Σ PMT/(1+r)ᵗ + FV/(1+r)ᴺ
+- Perpetual bond | Trái phiếu vĩnh viễn | Trả coupon mãi mãi, không hoàn gốc. | PV = PMT / r
+- Annuity instrument | Công cụ trả góp đều | Mỗi kỳ trả một khoản bằng nhau gồm cả lãi và gốc, ví dụ vay mua nhà. | A = r·PV / [1 − (1 + r)^(−t)]
+# TVM in Equity | TVM với cổ phiếu | 63
+- Constant dividend | Cổ tức không đổi | Cổ phiếu trả cổ tức cố định mãi mãi, như cổ phiếu ưu đãi. | PV = D / r
+- Constant dividend growth (Gordon) | Cổ tức tăng trưởng đều | Cổ tức tăng với tốc độ g mãi mãi, điều kiện r > g. | PV = D₁ / (r − g) = D₀(1 + g) / (r − g)
+- Two-stage growth | Tăng trưởng hai giai đoạn | Giai đoạn đầu tăng nhanh gₛ trong n năm, sau đó tăng dài hạn g_L. | PV = Σ D₀(1+gₛ)ᵗ/(1+r)ᵗ + [D_{n+1}/(r − g_L)]/(1+r)ⁿ
+# Implied Return & Growth | Lợi suất và tăng trưởng hàm ý | 68
+- Implied return (discount bond) | Lợi suất hàm ý | Biết giá và dòng tiền thì suy ngược ra lợi suất nhà đầu tư đang nhận. | r = (FV/PV)^(1/t) − 1
+- Yield-to-maturity (YTM) | Lợi suất đáo hạn | Một mức lãi suất duy nhất làm PV của dòng tiền bằng giá trái phiếu, giả định giữ đến đáo hạn, nhận đủ dòng tiền và tái đầu tư ở đúng YTM.
+- Implied required return (equity) | Lợi suất yêu cầu hàm ý | Suy từ mô hình Gordon: tỷ suất cổ tức kỳ vọng cộng tốc độ tăng trưởng. | r = D₁/P₀ + g
+- Implied growth rate | Tốc độ tăng trưởng hàm ý | Mức tăng trưởng mà giá thị trường hiện tại đang ngầm giả định. | g = r − D₁/P₀
+- Forward P/E | P/E kỳ vọng | Liên hệ P/E với tỷ lệ chi trả cổ tức, lợi suất yêu cầu và tăng trưởng. | P₀/E₁ = (D₁/E₁) / (r − g)
+# Cash Flow Additivity | Nguyên lý cộng dòng tiền | 77
+- Cash flow additivity principle | Nguyên lý cộng dòng tiền | PV của các dòng tiền tại cùng thời điểm có thể cộng lại với nhau. Đây là nền tảng của nguyên tắc không chênh lệch giá (no-arbitrage).
+- Implied forward rate | Lãi suất kỳ hạn hàm ý | Lãi suất cho kỳ tương lai khiến đầu tư 2 năm một lần bằng đầu tư 1 năm rồi tái đầu tư. | F₁,₁ = (1 + r₂)² / (1 + r₁) − 1
+- No-arbitrage forward FX rate | Tỷ giá kỳ hạn không arbitrage | Tỷ giá kỳ hạn khiến gửi nội tệ và gửi ngoại tệ (có phòng hộ) cho cùng kết quả. | F = S₀ × e^((r_price − r_base)T)
+- Option pricing by replication | Định giá quyền chọn bằng sao chép | Lập danh mục phi rủi ro từ tài sản cơ sở và quyền chọn trên cây nhị thức một kỳ; giá trị danh mục phải bằng PV chiết khấu theo lãi suất phi rủi ro.
+= 3 | Statistical Measures of Asset Returns | Thước đo thống kê của lợi suất | 95
+# Central Tendency & Location | Xu hướng trung tâm và vị trí | 97
+- Arithmetic mean | Trung bình cộng | Tổng quan sát chia số quan sát; dùng mọi dữ liệu nhưng nhạy với outlier. | X̄ = ΣXᵢ / n
+- Median | Trung vị | Giá trị chính giữa của dữ liệu đã sắp xếp; không bị ảnh hưởng bởi cực trị nên hợp với phân phối lệch.
+- Mode | Yếu vị | Giá trị xuất hiện nhiều nhất; là thước đo duy nhất dùng được cho dữ liệu định danh.
+- Outliers | Giá trị ngoại lai | Ba cách xử lý: giữ nguyên, loại bỏ (trimmed mean) hoặc thay bằng giá trị ngưỡng (winsorized mean).
+- Quantiles | Phân vị | Chia dữ liệu thành phần bằng nhau: quartile (4), quintile (5), decile (10), percentile (100). | Vị trí L_y = (n + 1)·y/100
+- Interquartile range (IQR) | Khoảng tứ phân vị | Khoảng giữa tứ phân vị thứ ba và thứ nhất, là chiều dài của hộp trong box-and-whisker plot. | IQR = Q₃ − Q₁
+# Dispersion | Độ phân tán | 108
+- Range | Khoảng biến thiên | Chênh lệch giữa giá trị lớn nhất và nhỏ nhất; đơn giản nhưng chỉ dùng hai quan sát.
+- Mean absolute deviation (MAD) | Độ lệch tuyệt đối trung bình | Trung bình của trị tuyệt đối chênh lệch so với mean. | MAD = Σ|Xᵢ − X̄| / n
+- Sample variance & standard deviation | Phương sai và độ lệch chuẩn mẫu | Đo mức phân tán quanh trung bình; chia n − 1 để ước lượng không chệch. Độ lệch chuẩn cùng đơn vị với dữ liệu. | s² = Σ(Xᵢ − X̄)² / (n − 1) ; s = √s²
+- Target downside deviation | Độ lệch chuẩn phía dưới mục tiêu | Chỉ đo rủi ro của các quan sát thấp hơn mức mục tiêu B. | s_target = √[ Σ_{Xᵢ ≤ B}(Xᵢ − B)² / (n − 1) ]
+- Coefficient of variation (CV) | Hệ số biến thiên | Rủi ro trên một đơn vị lợi suất trung bình, không có đơn vị nên so sánh được các bộ dữ liệu khác nhau. Càng thấp càng tốt. | CV = s / X̄
+# Shape of Distribution | Hình dạng phân phối | 118
+- Positive skew | Lệch phải | Đuôi phải dài: nhiều lỗ nhỏ, ít lãi cực lớn. Mean > Median > Mode.
+- Negative skew | Lệch trái | Đuôi trái dài: nhiều lãi nhỏ, ít lỗ cực lớn. Mean < Median < Mode.
+- Kurtosis | Độ nhọn | Đo tỷ trọng hai đuôi so với phần còn lại; phân phối chuẩn có kurtosis = 3. | Excess kurtosis = kurtosis − 3
+- Leptokurtic / Mesokurtic / Platykurtic | Đuôi dày / chuẩn / đuôi mỏng | Lepto: excess > 0, đuôi dày, xác suất cực trị cao hơn phân phối chuẩn. Meso: giống phân phối chuẩn. Platy: excess < 0, đuôi mỏng.
+# Correlation | Tương quan | 125
+- Scatter plot | Đồ thị phân tán | Biểu diễn từng cặp quan sát của hai biến, giúp nhìn ra quan hệ tuyến tính, phi tuyến và outlier.
+- Sample covariance | Hiệp phương sai mẫu | Đo mức hai biến cùng biến động; dấu cho biết chiều nhưng độ lớn khó diễn giải vì phụ thuộc đơn vị. | s_XY = Σ(Xᵢ − X̄)(Yᵢ − Ȳ) / (n − 1)
+- Correlation coefficient | Hệ số tương quan | Hiệp phương sai chuẩn hóa, từ −1 đến +1, đo quan hệ TUYẾN TÍNH. | r = s_XY / (s_X·s_Y)
+- Limitations of correlation | Hạn chế của tương quan | Không bắt được quan hệ phi tuyến, nhạy với outlier và không hàm ý nhân quả.
+- Spurious correlation | Tương quan giả | Tương quan do ngẫu nhiên, do cùng chia cho một biến thứ ba, hoặc do cả hai cùng liên quan đến biến khác.
+= 4 | Probability Trees and Conditional Expectations | Cây xác suất và kỳ vọng có điều kiện | 139
+# Expected Value & Variance | Giá trị kỳ vọng và phương sai | 140
+- Expected value | Giá trị kỳ vọng | Trung bình có trọng số xác suất của các kết quả có thể xảy ra. | E(X) = Σ P(Xᵢ)Xᵢ
+- Variance of a random variable | Phương sai của biến ngẫu nhiên | Kỳ vọng của bình phương độ lệch so với E(X). | σ²(X) = Σ P(Xᵢ)[Xᵢ − E(X)]²
+- Standard deviation | Độ lệch chuẩn | Căn bậc hai của phương sai, cùng đơn vị với biến gốc.
+# Conditional Expectations | Kỳ vọng có điều kiện | 142
+- Conditional probability | Xác suất có điều kiện | Xác suất của A khi biết B đã xảy ra. | P(A|B) = P(AB) / P(B)
+- Probability tree | Cây xác suất | Sơ đồ các kịch bản nối tiếp; xác suất nhánh cuối bằng tích xác suất dọc đường đi.
+- Total probability rule | Quy tắc xác suất toàn phần | Xác suất không điều kiện của A là tổng có trọng số qua các kịch bản loại trừ nhau và bao trùm. | P(A) = Σ P(A|Sᵢ)P(Sᵢ)
+- Total probability rule for expected value | Kỳ vọng toàn phần | Kỳ vọng không điều kiện bằng bình quân các kỳ vọng có điều kiện theo xác suất kịch bản. | E(X) = Σ E(X|Sᵢ)P(Sᵢ)
+- Conditional variance | Phương sai có điều kiện | Phương sai của biến khi đã biết kịch bản xảy ra, tính quanh E(X|S).
+# Bayes' Formula | Công thức Bayes | 147
+- Bayes' formula | Công thức Bayes | Cập nhật xác suất của một sự kiện khi có thông tin mới. | P(Event|Info) = P(Info|Event) / P(Info) × P(Event)
+- Prior probability | Xác suất tiên nghiệm | Xác suất ban đầu trước khi có thông tin mới. Nếu các khả năng bằng nhau gọi là diffuse priors.
+- Posterior probability | Xác suất hậu nghiệm | Xác suất sau khi đã cập nhật bằng thông tin mới.
+= 5 | Portfolio Mathematics | Toán danh mục | 159
+# Portfolio Return & Variance | Lợi suất và phương sai danh mục | 161
+- Portfolio expected return | Lợi suất kỳ vọng danh mục | Bình quân gia quyền lợi suất kỳ vọng của các tài sản. | E(R_p) = Σ wᵢE(Rᵢ)
+- Covariance | Hiệp phương sai | Kỳ vọng của tích độ lệch hai lợi suất so với kỳ vọng của chúng; có thể âm, bằng 0 hoặc dương. | Cov(Rᵢ,Rⱼ) = E[(Rᵢ − ERᵢ)(Rⱼ − ERⱼ)]
+- Two-asset portfolio variance | Phương sai danh mục 2 tài sản | Phụ thuộc rủi ro riêng từng tài sản và mức đồng biến động giữa chúng. | σ²_p = w₁²σ₁² + w₂²σ₂² + 2w₁w₂ρ₁₂σ₁σ₂
+- Covariance matrix | Ma trận hiệp phương sai | Danh mục n tài sản cần n phương sai và n(n − 1)/2 hiệp phương sai khác nhau.
+- Correlation | Tương quan | Hiệp phương sai chia tích hai độ lệch chuẩn, nằm trong [−1, +1]. Tương quan < 1 là có lợi ích đa dạng hóa. | ρ = Cov(Rᵢ,Rⱼ)/(σᵢσⱼ)
+# Joint Probability | Xác suất đồng thời | 169
+- Joint probability function | Hàm xác suất đồng thời | P(X,Y) cho xác suất xảy ra đồng thời các cặp giá trị của X và Y, dùng để tính hiệp phương sai dự báo. | Cov = ΣΣ P(R_A,R_B)(R_A − ER_A)(R_B − ER_B)
+- Independence | Tính độc lập | X và Y độc lập khi P(X,Y) = P(X)P(Y). Độc lập thì không tương quan, nhưng không tương quan chưa chắc độc lập.
+# Shortfall Risk | Rủi ro thiếu hụt | 173
+- Shortfall risk | Rủi ro thiếu hụt | Khả năng giá trị hoặc lợi suất danh mục rơi dưới mức tối thiểu chấp nhận được trong một khoảng thời gian.
+- Safety-first ratio (SFRatio) | Tỷ số an toàn trên hết | Số độ lệch chuẩn mà lợi suất kỳ vọng vượt ngưỡng R_L. Nếu R_L = rf thì chính là Sharpe ratio. | SFRatio = [E(R_p) − R_L] / σ_p
+- Roy's safety-first criterion | Tiêu chí Roy | Chọn danh mục có SFRatio CAO NHẤT, tức xác suất lợi suất dưới R_L thấp nhất (khi lợi suất phân phối chuẩn). | P(R_p < R_L) = N(−SFRatio)
+= 6 | Simulation Methods | Phương pháp mô phỏng | 183
+# Lognormal Distribution | Phân phối loga chuẩn | 184
+- Lognormal distribution | Phân phối loga chuẩn | Y có phân phối lognormal nếu ln(Y) phân phối chuẩn. Bị chặn dưới bởi 0 và lệch phải, nên hợp để mô hình hóa GIÁ tài sản; phân phối chuẩn hợp với lợi suất.
+- Continuously compounded return | Lợi suất ghép liên tục | Nếu lợi suất ghép liên tục phân phối chuẩn thì giá tài sản tương lai có phân phối lognormal. | P_T = P₀·e^(r₀,T)
+- i.i.d. returns & volatility scaling | Lợi suất i.i.d. và quy đổi độ biến động | Khi lợi suất độc lập cùng phân phối, kỳ vọng tỷ lệ với T, còn độ lệch chuẩn tỷ lệ với căn của T. | σ(r₀,T) = σ√T
+# Monte Carlo Simulation | Mô phỏng Monte Carlo | 190
+- Monte Carlo simulation | Mô phỏng Monte Carlo | Sinh số lượng lớn mẫu ngẫu nhiên từ phân phối xác suất GIẢ ĐỊNH để có phân phối kết quả. Dùng định giá chứng khoán phức tạp, ước lượng VaR, kiểm tra độ nhạy.
+- Steps | Các bước | Xác định biến cần tính và công thức → chia kỳ → chọn phân phối cho biến rủi ro → sinh số ngẫu nhiên → tính kết quả → lặp nhiều lần → lấy trung bình và phân phối.
+- Limitations | Hạn chế | Là phương pháp thống kê nên chỉ cho ước lượng, không phải lời giải chính xác; chất lượng phụ thuộc giả định đầu vào và không tự giải thích nhân quả.
+# Bootstrapping | Lấy mẫu lại | 195
+- Bootstrap resampling | Lấy mẫu lại bootstrap | Rút mẫu nhiều lần CÓ HOÀN LẠI từ chính mẫu quan sát, coi mẫu như tổng thể. Không cần giả định phân phối.
+- Bootstrap vs Monte Carlo | So sánh | Bootstrap rút từ dữ liệu thực nghiệm; Monte Carlo rút từ phân phối do người phân tích chỉ định.
+= 7 | Estimation and Inference | Ước lượng và suy luận | 201
+# Sampling Methods | Phương pháp chọn mẫu | 203
+- Sampling error | Sai số chọn mẫu | Chênh lệch giữa thống kê mẫu quan sát và tham số tổng thể cần ước lượng.
+- Simple random sampling | Mẫu ngẫu nhiên đơn giản | Mỗi phần tử có xác suất được chọn như nhau; tốt khi tổng thể đồng nhất.
+- Stratified random sampling | Mẫu ngẫu nhiên phân tầng | Chia tổng thể thành nhóm (strata) rồi lấy ngẫu nhiên từ MỌI nhóm theo tỷ trọng. Hay dùng để mô phỏng chỉ số trái phiếu.
+- Cluster sampling | Mẫu theo cụm | Chia thành cụm, chọn ngẫu nhiên MỘT SỐ cụm rồi khảo sát cụm đó. Rẻ và nhanh nhưng kém chính xác hơn.
+- Convenience sampling | Mẫu thuận tiện | Phi xác suất: chọn phần tử dễ tiếp cận. Rẻ, hợp nghiên cứu thử nhưng có thể không đại diện.
+- Judgmental sampling | Mẫu phán đoán | Phi xác suất: nhà nghiên cứu chọn theo chuyên môn; có thể bị thiên lệch chủ quan.
+# Central Limit Theorem | Định lý giới hạn trung tâm | 211
+- Central limit theorem (CLT) | Định lý giới hạn trung tâm | Với mẫu đủ lớn (thường n ≥ 30), trung bình mẫu xấp xỉ phân phối chuẩn dù tổng thể phân phối thế nào, miễn phương sai hữu hạn. | X̄ ~ N(μ, σ²/n)
+- Standard error of the sample mean | Sai số chuẩn của trung bình mẫu | Độ lệch chuẩn của phân phối trung bình mẫu; giảm khi n tăng. | σ_X̄ = σ/√n ; không biết σ thì dùng s/√n
+# Resampling | Lấy mẫu lại | 215
+- Bootstrap | Bootstrap | Rút nhiều mẫu cùng cỡ với mẫu gốc, có hoàn lại, để dựng phân phối mẫu của thống kê và ước lượng sai số chuẩn.
+- Jackknife | Jackknife | Mỗi lần bỏ ra một quan sát, không hoàn lại, cần n lần lặp cho mẫu cỡ n. Dùng để giảm độ chệch của ước lượng.
+= 8 | Hypothesis Testing | Kiểm định giả thuyết | 223
+# Testing Process | Quy trình kiểm định | 225
+- Six steps | Sáu bước | Nêu giả thuyết → chọn thống kê kiểm định → chọn mức ý nghĩa → nêu quy tắc quyết định → thu thập dữ liệu và tính → ra quyết định.
+- Null & alternative hypothesis | Giả thuyết không và đối | H₀ là điều được kiểm định, luôn chứa dấu “=”. Hₐ là điều được chấp nhận khi bác bỏ H₀, thường là điều nhà nghiên cứu muốn chứng minh.
+- One-tailed vs two-tailed | Một phía và hai phía | Hai phía: Hₐ dạng ≠, vùng bác bỏ ở cả hai đuôi (α/2 mỗi bên). Một phía: Hₐ dạng > hoặc <.
+- Type I error | Sai lầm loại I | Bác bỏ H₀ ĐÚNG (dương tính giả). Xác suất bằng mức ý nghĩa α.
+- Type II error | Sai lầm loại II | Không bác bỏ H₀ SAI (âm tính giả). Xác suất bằng β. Giảm α thì β tăng nếu giữ cỡ mẫu.
+- Power of a test | Lực kiểm định | Xác suất bác bỏ đúng một H₀ sai; tăng khi cỡ mẫu tăng. | Power = 1 − β
+- p-value | Giá trị p | Mức ý nghĩa nhỏ nhất mà tại đó H₀ bị bác bỏ. p ≤ α thì bác bỏ H₀.
+- Confidence interval link | Liên hệ khoảng tin cậy | Mức tin cậy = 1 − α. Nếu giá trị giả thuyết nằm ngoài khoảng tin cậy thì bác bỏ H₀ trong kiểm định hai phía.
+# Tests of Return & Risk | Kiểm định lợi suất và rủi ro | 230
+- Test of a single mean | Kiểm định một trung bình | Phương sai tổng thể chưa biết thì dùng t-test, bậc tự do n − 1. | t = (X̄ − μ₀) / (s/√n)
+- Difference between means (independent) | Chênh lệch trung bình, mẫu độc lập | Hai mẫu độc lập, phân phối chuẩn, phương sai bằng nhau: t-test với pooled variance, df = n₁ + n₂ − 2.
+- Paired comparisons test | Kiểm định cặp | Hai mẫu PHỤ THUỘC: kiểm định trung bình của các chênh lệch theo cặp, df = n − 1. | t = (d̄ − μ_d0) / s_d̄
+- Test of a single variance | Kiểm định một phương sai | Dùng phân phối chi-square, df = n − 1. | χ² = (n − 1)s² / σ₀²
+- Equality of two variances | So sánh hai phương sai | F-test cho hai mẫu độc lập, df = n₁ − 1 và n₂ − 1. | F = s₁² / s₂²
+# Parametric vs Nonparametric | Tham số và phi tham số | 242
+- Parametric test | Kiểm định tham số | Liên quan tới tham số tổng thể hoặc dựa trên giả định phân phối cụ thể, như t-test, F-test.
+- Nonparametric test | Kiểm định phi tham số | Ít giả định về tổng thể. Dùng khi dữ liệu vi phạm giả định phân phối, có outlier, ở dạng thứ hạng, hoặc câu hỏi không liên quan tham số.
+= 9 | Parametric and Non-Parametric Tests of Independence | Kiểm định tính độc lập | 251
+# Tests of Correlation | Kiểm định tương quan | 252
+- Parametric test of correlation | Kiểm định Pearson | Kiểm định H₀: ρ = 0 bằng t-test với df = n − 2, giả định hai biến phân phối chuẩn. n càng lớn càng dễ bác bỏ H₀. | t = r√(n − 2) / √(1 − r²)
+- Spearman rank correlation | Tương quan hạng Spearman | Phi tham số, tính trên THỨ HẠNG thay vì giá trị; dùng khi dữ liệu không chuẩn hoặc có outlier. | r_S = 1 − 6Σdᵢ² / [n(n² − 1)]
+# Contingency Tables | Bảng chéo | 261
+- Contingency table | Bảng chéo (bảng tiếp liên) | Bảng tần suất phân loại quan sát theo hai biến phân loại.
+- Chi-square test of independence | Kiểm định độc lập chi bình phương | So sánh tần suất quan sát với tần suất kỳ vọng nếu hai biến độc lập. Luôn là kiểm định một phía bên phải, df = (r − 1)(c − 1). | χ² = Σ (Oᵢⱼ − Eᵢⱼ)² / Eᵢⱼ
+- Expected frequency | Tần suất kỳ vọng | Tần suất của ô nếu hai biến độc lập. | Eᵢⱼ = (Tổng hàng i × Tổng cột j) / Tổng chung
+= 10 | Simple Linear Regression | Hồi quy tuyến tính đơn | 271
+# Estimation | Ước lượng mô hình | 273
+- Dependent & independent variable | Biến phụ thuộc và biến độc lập | Y (dependent) là biến cần giải thích; X (independent) là biến dùng để giải thích. | Yᵢ = b₀ + b₁Xᵢ + εᵢ
+- Ordinary least squares (OLS) | Bình phương nhỏ nhất | Chọn b₀, b₁ sao cho tổng bình phương phần dư (SSE) nhỏ nhất.
+- Slope coefficient | Hệ số góc | Mức thay đổi của Y khi X tăng 1 đơn vị. | b̂₁ = Cov(X,Y) / Var(X)
+- Intercept | Hệ số chặn | Giá trị ước lượng của Y khi X = 0. | b̂₀ = Ȳ − b̂₁X̄
+- Residual | Phần dư | Chênh lệch giữa Y thực tế và Y dự báo từ đường hồi quy. | e = Y − Ŷ
+# Assumptions | Các giả định | 283
+- Linearity | Tuyến tính | Quan hệ giữa X và Y là tuyến tính theo tham số; phần dư phải ngẫu nhiên, không có hình dạng.
+- Homoskedasticity | Phương sai sai số không đổi | Phương sai phần dư như nhau ở mọi quan sát. Vi phạm gọi là heteroskedasticity.
+- Independence | Độc lập | Các cặp quan sát và phần dư không tương quan nhau. Vi phạm gọi là autocorrelation, ví dụ do tính mùa vụ.
+- Normality | Phân phối chuẩn | PHẦN DƯ phân phối chuẩn, không đòi hỏi dữ liệu X, Y phân phối chuẩn. Mẫu lớn có thể nới lỏng nhờ CLT.
+# ANOVA & Goodness of Fit | ANOVA và độ phù hợp | 290
+- SST = SSR + SSE | Phân rã biến thiên | Tổng biến thiên của Y = phần được mô hình giải thích (SSR) + phần không giải thích (SSE).
+- Coefficient of determination (R²) | Hệ số xác định | Tỷ lệ biến thiên của Y được X giải thích. Với hồi quy đơn, R² bằng bình phương hệ số tương quan. | R² = SSR / SST
+- F-statistic | Thống kê F | Kiểm định mô hình có ý nghĩa không; hồi quy đơn có F = t² của hệ số góc. | F = MSR / MSE = (SSR/1) / [SSE/(n − 2)]
+- Standard error of estimate (SEE) | Sai số chuẩn của ước lượng | Khoảng cách trung bình giữa Y thực tế và Y dự báo; càng nhỏ càng khớp. | s_e = √[SSE / (n − 2)]
+- Testing the slope | Kiểm định hệ số góc | t-test với df = n − 2. | t = (b̂₁ − B₁) / s_b̂₁
+- Indicator (dummy) variable | Biến giả | Nhận giá trị 0 hoặc 1. Hệ số góc là chênh lệch trung bình của Y giữa hai nhóm.
+# Prediction & Functional Forms | Dự báo và dạng hàm | 303
+- Prediction interval | Khoảng dự báo | Khoảng quanh Y dự báo, rộng hơn khi X xa trung bình, SEE lớn hoặc mẫu nhỏ. | Ŷ ± t_critical × s_f
+- Log-lin model | Mô hình log-lin | Y lấy log, X giữ nguyên. Hệ số góc ≈ thay đổi TƯƠNG ĐỐI của Y khi X đổi 1 đơn vị. | ln Y = b₀ + b₁X
+- Lin-log model | Mô hình lin-log | X lấy log. Hệ số góc là thay đổi tuyệt đối của Y theo thay đổi tương đối của X. | Y = b₀ + b₁ ln X
+- Log-log model | Mô hình log-log | Cả hai lấy log; hệ số góc chính là độ co giãn (elasticity). | ln Y = b₀ + b₁ ln X
+= 11 | Introduction to Big Data Techniques | Giới thiệu kỹ thuật dữ liệu lớn | 335
+# Fintech & Big Data | Fintech và dữ liệu lớn | 336
+- Fintech | Công nghệ tài chính | Đổi mới công nghệ trong thiết kế và cung cấp dịch vụ, sản phẩm tài chính.
+- Big Data (the Vs) | Dữ liệu lớn | Đặc trưng bởi Volume (khối lượng), Velocity (tốc độ), Variety (đa dạng); khi dùng để suy luận cần thêm Veracity (độ tin cậy).
+- Structured / semi-structured / unstructured data | Dữ liệu có, bán và phi cấu trúc | Có cấu trúc: bảng SQL. Bán cấu trúc: HTML. Phi cấu trúc: văn bản, hình ảnh, video.
+- Alternative data | Dữ liệu thay thế | Nguồn phi truyền thống từ cá nhân (mạng xã hội), quy trình kinh doanh (giao dịch thẻ) và cảm biến (vệ tinh, IoT).
+# AI & Machine Learning | AI và học máy | 340
+- Artificial intelligence | Trí tuệ nhân tạo | Hệ thống máy tính làm được công việc vốn cần trí tuệ con người, ở mức tương đương hoặc hơn.
+- Supervised learning | Học có giám sát | Thuật toán học từ dữ liệu ĐÃ GẮN NHÃN đầu vào và đầu ra để dự báo.
+- Unsupervised learning | Học không giám sát | Dữ liệu không có nhãn; thuật toán tự tìm cấu trúc, ví dụ phân cụm công ty.
+- Deep learning | Học sâu | Dùng mạng nơ-ron nhiều lớp để nhận diện mẫu phức tạp, có thể có hoặc không giám sát.
+- Overfitting | Quá khớp | Mô hình học cả nhiễu nên rất khớp trên tập huấn luyện nhưng dự báo kém trên dữ liệu mới.
+- Underfitting | Chưa khớp | Mô hình quá đơn giản, coi tín hiệu thật là nhiễu nên bỏ sót quan hệ.
+# Data Science | Khoa học dữ liệu | 343
+- Data processing methods | Các bước xử lý dữ liệu | Capture (thu thập), Curation (làm sạch), Storage (lưu trữ), Search (truy vấn), Transfer (truyền tải).
+- Data visualization | Trực quan hóa dữ liệu | Trình bày dữ liệu bằng đồ thị, heat map, tree diagram, tag cloud…
+- Text analytics & NLP | Phân tích văn bản và NLP | Rút thông tin từ văn bản, giọng nói; ứng dụng như phân tích cảm xúc trong báo cáo, bình luận của ngân hàng trung ương.

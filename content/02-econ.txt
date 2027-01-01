@@ -1,0 +1,172 @@
+@ 2 | Economics | Kinh tế học | 12
+= 1 | The Firm and Market Structures | Doanh nghiệp và cấu trúc thị trường | 11
+# Breakeven & Shutdown | Hòa vốn và đóng cửa | 14
+- Economic profit | Lợi nhuận kinh tế | Doanh thu trừ toàn bộ chi phí kinh tế, gồm cả chi phí cơ hội. Bằng 0 nghĩa là chỉ đạt normal profit. | Economic profit = TR − Total economic cost
+- Profit maximization | Tối đa hóa lợi nhuận | Sản xuất tại mức doanh thu biên bằng chi phí biên, và MC không đang giảm theo sản lượng. | MR = MC
+- Breakeven point | Điểm hòa vốn | Sản lượng tại đó tổng doanh thu bằng tổng chi phí. | TR = TC, hay P = ATC
+- Short-run shutdown | Đóng cửa ngắn hạn | Nên ngừng sản xuất khi giá thấp hơn chi phí biến đổi bình quân. Nếu AVC < P < ATC thì vẫn chạy trong ngắn hạn để bù một phần chi phí cố định. | Đóng cửa khi P < AVC
+- Long-run exit | Rời ngành dài hạn | Trong dài hạn mọi chi phí đều biến đổi, nên rời ngành nếu giá không bù được tổng chi phí bình quân. | P < ATC
+# Economies of Scale | Lợi thế quy mô | 22
+- Economies of scale | Lợi thế theo quy mô | Chi phí bình quân dài hạn giảm khi sản lượng tăng, nhờ chuyên môn hóa, sức mặc cả đầu vào, sử dụng máy móc hiệu quả.
+- Diseconomies of scale | Bất lợi theo quy mô | Chi phí bình quân dài hạn tăng khi sản lượng tăng, do bộ máy cồng kềnh, khó điều phối, giá đầu vào tăng.
+- Minimum efficient scale | Quy mô hiệu quả tối thiểu | Điểm thấp nhất của đường LRATC. Trong cạnh tranh hoàn hảo, doanh nghiệp dài hạn hoạt động tại đây.
+# Market Structures | Cấu trúc thị trường | 28
+- Perfect competition | Cạnh tranh hoàn hảo | Rất nhiều người bán, sản phẩm đồng nhất, rào cản rất thấp; doanh nghiệp chấp nhận giá, cầu nằm ngang. Dài hạn lợi nhuận kinh tế bằng 0. | P = MR = MC
+- Monopolistic competition | Cạnh tranh độc quyền | Nhiều người bán, sản phẩm KHÁC BIỆT, rào cản thấp, có một phần quyền định giá và quảng cáo nhiều.
+- Oligopoly | Độc quyền nhóm | Ít người bán, rào cản cao, các hãng phụ thuộc lẫn nhau khi ra quyết định giá.
+- Monopoly | Độc quyền | Một người bán, không có sản phẩm thay thế gần, rào cản rất cao; có thể giữ lợi nhuận kinh tế dài hạn.
+# Monopolistic Competition | Cạnh tranh độc quyền | 33
+- Short-run equilibrium | Cân bằng ngắn hạn | Sản xuất tại MR = MC, định giá theo đường cầu; có thể lãi hoặc lỗ kinh tế.
+- Long-run equilibrium | Cân bằng dài hạn | Gia nhập và rời ngành đẩy lợi nhuận kinh tế về 0 (P = ATC), nhưng sản lượng thấp hơn mức ATC tối thiểu.
+# Oligopoly Models | Mô hình độc quyền nhóm | 37
+- Kinked demand curve | Đường cầu gãy khúc | Đối thủ theo khi giảm giá nhưng không theo khi tăng giá, nên cầu co giãn hơn ở phía trên điểm gãy. Kết quả là giá ổn định.
+- Cournot assumption | Giả định Cournot | Mỗi hãng chọn sản lượng đồng thời, cho rằng đối thủ giữ nguyên sản lượng. Giá cân bằng nằm giữa độc quyền và cạnh tranh hoàn hảo.
+- Nash equilibrium | Cân bằng Nash | Không hãng nào có lợi khi đơn phương đổi chiến lược, với chiến lược của đối thủ cho trước.
+- Collusion / cartel | Cấu kết / cartel | Các hãng thỏa thuận giá và sản lượng để tăng lợi nhuận. Dễ thành công khi ít hãng, sản phẩm giống nhau, chi phí tương đồng, đơn hàng nhỏ và thường xuyên, trừng phạt mạnh.
+- Stackelberg (dominant firm) model | Mô hình hãng dẫn đầu | Ra quyết định tuần tự: hãng dẫn đầu chọn trước, các hãng khác theo sau; hãng đi trước có lợi thế.
+# Identifying Structure | Nhận diện cấu trúc | 48
+- Econometric approach | Cách kinh tế lượng | Ước lượng độ co giãn cung cầu từ dữ liệu. Khó vì dữ liệu thiếu và độ co giãn thay đổi theo thời gian.
+- Concentration ratio | Tỷ lệ tập trung | Tổng thị phần của N hãng lớn nhất. Đơn giản nhưng ít nhạy với sáp nhập giữa các hãng lớn và bỏ qua rào cản gia nhập.
+- Herfindahl–Hirschman index (HHI) | Chỉ số HHI | Tổng bình phương thị phần các hãng; nhạy với sáp nhập hơn nhưng cũng bỏ qua khả năng gia nhập. | HHI = Σ (thị phầnᵢ)²
+= 2 | Understanding Business Cycles | Chu kỳ kinh doanh | 57
+# Overview | Tổng quan | 59
+- Business cycle | Chu kỳ kinh doanh | Các đợt mở rộng và thu hẹp lặp lại của hoạt động kinh tế trên diện rộng; có tính lặp nhưng không đều về độ dài và cường độ.
+- Classical / growth / growth rate cycle | Ba khái niệm chu kỳ | Classical: biến động MỨC hoạt động (GDP). Growth: biến động quanh xu hướng dài hạn. Growth rate: biến động TỐC ĐỘ tăng trưởng.
+- Recovery | Phục hồi | Kinh tế đi qua đáy, output gap âm bắt đầu thu hẹp. Sa thải chậm lại, chỉ tiêu cho nhà và hàng lâu bền tăng lại.
+- Expansion | Mở rộng | Tăng trưởng trên trung bình, output gap chuyển dương; doanh nghiệp tuyển dụng, đầu tư, lạm phát nhích lên.
+- Slowdown | Giảm tốc | Sản lượng đạt đỉnh so với tiềm năng, tăng trưởng chậm dần, output gap dương thu hẹp; lạm phát còn có thể tăng.
+- Contraction | Thu hẹp | Sản lượng xuống dưới tiềm năng, thất nghiệp tăng, lạm phát giảm; nếu sâu thì là recession hoặc depression.
+# Credit Cycles | Chu kỳ tín dụng | 65
+- Credit cycle | Chu kỳ tín dụng | Thay đổi về mức sẵn có và giá của tín dụng. Thường dài và sâu hơn chu kỳ kinh doanh, hay gắn với giá bất động sản.
+- Implication | Hàm ý | Đỉnh tín dụng mạnh thường đi trước khủng hoảng ngân hàng hệ thống; khi hai chu kỳ trùng nhau, suy thoái sâu hơn.
+# Activity over the Cycle | Hoạt động qua chu kỳ | 68
+- Workforce & labor hoarding | Lao động | Đầu suy thoái doanh nghiệp giảm giờ làm trước rồi mới sa thải; đầu phục hồi dùng tăng ca trước rồi mới tuyển.
+- Capital spending | Chi đầu tư | Biến động mạnh theo chu kỳ; đơn đặt hàng thiết bị giảm sớm khi kinh tế chậm lại, phục hồi khi công suất dần đầy.
+- Inventory–sales ratio | Tỷ lệ tồn kho trên doanh thu | Tăng ở cuối mở rộng khi bán chậm lại; giảm đầu phục hồi khi doanh số tăng nhanh hơn sản xuất.
+- Housing & external trade | Nhà ở và ngoại thương | Nhà ở nhạy với lãi suất vay, thu nhập so với giá nhà. Nhập khẩu tăng theo GDP trong nước, xuất khẩu theo GDP đối tác.
+# Economic Indicators | Chỉ báo kinh tế | 73
+- Leading indicators | Chỉ báo sớm | Đảo chiều TRƯỚC nền kinh tế: đơn hàng mới, giấy phép xây dựng, chỉ số chứng khoán, chênh lệch lợi suất, số giờ làm bình quân.
+- Coincident indicators | Chỉ báo trùng | Đảo chiều CÙNG LÚC: sản lượng công nghiệp, thu nhập thực tế, lao động phi nông nghiệp, doanh số sản xuất và thương mại.
+- Lagging indicators | Chỉ báo trễ | Đảo chiều SAU: thời gian thất nghiệp bình quân, CPI dịch vụ, chi phí lao động đơn vị, lãi suất cho vay cơ bản, tồn kho trên doanh thu.
+- Diffusion index | Chỉ số lan tỏa | Tỷ lệ thành phần của chỉ số tổng hợp đang biến động cùng chiều chỉ số chung; đo độ rộng của thay đổi.
+- Nowcasting | Dự báo hiện tại | Ước lượng theo thời gian thực các biến như GDP quý này trước khi số liệu chính thức công bố, ví dụ GDPNow.
+= 3 | Fiscal Policy | Chính sách tài khóa | 87
+# Fiscal vs Monetary | Tài khóa và tiền tệ | 88
+- Fiscal policy | Chính sách tài khóa | Quyết định của CHÍNH PHỦ về thuế và chi tiêu để tác động tới nền kinh tế.
+- Monetary policy | Chính sách tiền tệ | Hoạt động của NGÂN HÀNG TRUNG ƯƠNG tác động tới lượng tiền và tín dụng.
+# Roles & National Debt | Vai trò và nợ công | 91
+- Objectives of fiscal policy | Mục tiêu | Ổn định tổng cầu, phân phối lại thu nhập và của cải, phân bổ nguồn lực giữa các khu vực.
+- Budget surplus / deficit | Thặng dư / thâm hụt ngân sách | Chênh lệch giữa thu và chi của chính phủ trong một kỳ. | Budget balance = Revenue − Expenditure
+- Automatic stabilizers | Bình ổn tự động | Thuế và trợ cấp tự điều chỉnh theo chu kỳ mà không cần quyết định mới, ví dụ trợ cấp thất nghiệp.
+- Arguments for concern about debt | Lý do lo ngại nợ công | Thuế tương lai cao làm giảm động lực, mất niềm tin thị trường, chính phủ có thể in tiền, lấn át đầu tư tư nhân (crowding out).
+- Arguments against concern | Lý do không quá lo | Nợ do người trong nước nắm giữ, tài trợ cho đầu tư sinh lợi, thâm hụt có thể thúc đẩy cải cách thuế, Ricardian equivalence, tạo việc làm khi dư công suất.
+- Ricardian equivalence | Tương đương Ricardo | Người dân tiết kiệm thêm vì dự đoán thuế tương lai tăng, nên giảm thuế tài trợ bằng nợ không kích thích tổng cầu.
+# Fiscal Tools | Công cụ tài khóa | 100
+- Transfer payments | Chi chuyển nhượng | Trợ cấp, lương hưu, phúc lợi; không tính trực tiếp vào GDP và chi tiêu chính phủ G.
+- Current government spending | Chi thường xuyên | Chi đều đặn cho hàng hóa, dịch vụ như y tế, giáo dục, quốc phòng.
+- Capital expenditure | Chi đầu tư | Hạ tầng như đường sá, bệnh viện; tăng năng lực sản xuất nhưng triển khai chậm.
+- Direct taxes | Thuế trực thu | Đánh trên thu nhập, lợi nhuận, của cải; khó thay đổi nhanh nhưng có tính phân phối lại.
+- Indirect taxes | Thuế gián thu | Đánh trên hàng hóa, dịch vụ (VAT, thuế tiêu thụ); có thể thay đổi nhanh và hướng tới mục tiêu xã hội.
+- Fiscal multiplier | Số nhân tài khóa | Mức thay đổi sản lượng khi chi tiêu chính phủ đổi 1 đơn vị; lớn khi MPC cao và thuế suất thấp. | Multiplier = 1 / [1 − c(1 − t)]
+- Balanced budget multiplier | Số nhân ngân sách cân bằng | Tăng chi và tăng thuế cùng lượng vẫn làm tăng tổng cầu, vì một phần thuế được trả từ tiết kiệm.
+# Implementation | Thực thi | 106
+- Structural budget deficit | Thâm hụt cơ cấu | Thâm hụt nếu nền kinh tế ở mức toàn dụng; là chỉ báo tốt về lập trường tài khóa vì loại yếu tố chu kỳ.
+- Expansionary / contractionary stance | Mở rộng / thắt chặt | Thâm hụt cơ cấu tăng là mở rộng; thâm hụt giảm hoặc thặng dư tăng là thắt chặt.
+- Recognition / action / impact lag | Ba loại độ trễ | Recognition: nhận ra vấn đề. Action: thông qua và triển khai. Impact: chính sách phát huy tác dụng.
+- Crowding out | Lấn át | Chính phủ vay nhiều làm lãi suất tăng, giảm đầu tư tư nhân.
+= 4 | Monetary Policy | Chính sách tiền tệ | 113
+# Central Banks | Ngân hàng trung ương | 114
+- Roles of central banks | Vai trò | Phát hành tiền, ngân hàng của chính phủ và của các ngân hàng, người cho vay cuối cùng, giám sát hệ thống thanh toán và ngân hàng, điều hành chính sách tiền tệ.
+- Primary objective | Mục tiêu chính | Ổn định giá cả (kiểm soát lạm phát). Mục tiêu khác: toàn dụng lao động, ổn định tỷ giá, lãi suất dài hạn vừa phải.
+- Costs of inflation | Chi phí của lạm phát | Lạm phát dự kiến: menu costs, shoe leather costs. Lạm phát bất ngờ: phân phối lại của cải giữa chủ nợ và con nợ, tăng phần bù rủi ro, nhiễu tín hiệu giá.
+# Tools & Transmission | Công cụ và truyền dẫn | 119
+- Open market operations | Nghiệp vụ thị trường mở | Mua trái phiếu chính phủ thì bơm dự trữ và tăng cung tiền; bán thì hút tiền về.
+- Policy rate | Lãi suất điều hành | Lãi suất ngân hàng trung ương cho ngân hàng vay hoặc repo; tăng thì thắt chặt, giảm thì nới lỏng.
+- Reserve requirements | Dự trữ bắt buộc | Tỷ lệ tiền gửi phải giữ làm dự trữ; tăng thì giảm khả năng tạo tiền. Ít được thay đổi thường xuyên.
+- Transmission mechanism | Cơ chế truyền dẫn | Policy rate tác động qua 4 kênh: lãi suất thị trường, giá tài sản, tỷ giá và kỳ vọng, rồi tới tổng cầu và lạm phát.
+# Effective Policy & Targets | Chính sách hiệu quả và mục tiêu | 124
+- Independence | Tính độc lập | Không bị chính trị can thiệp. Operational: tự đặt lãi suất. Target: tự đặt cả mục tiêu lạm phát.
+- Credibility | Độ tín nhiệm | Công chúng tin ngân hàng trung ương sẽ làm đúng cam kết, nên kỳ vọng lạm phát được neo.
+- Transparency | Minh bạch | Công bố rõ quan điểm về kinh tế và cơ sở quyết định, ví dụ báo cáo lạm phát.
+- Inflation targeting | Mục tiêu lạm phát | Cam kết mức lạm phát công khai, thường khoảng 2%, không đặt 0% để tránh rủi ro giảm phát.
+- Exchange rate targeting | Mục tiêu tỷ giá | Neo tỷ giá vào đồng tiền khác để “nhập khẩu” lạm phát thấp; đổi lại mất độc lập trong điều hành lãi suất.
+- Neutral rate of interest | Lãi suất trung tính | Mức không kích thích cũng không kìm hãm. Policy rate cao hơn là thắt chặt, thấp hơn là nới lỏng. | Neutral rate = Trend growth + Inflation target
+# Limitations & Interaction | Hạn chế và tương tác | 133
+- Liquidity trap | Bẫy thanh khoản | Cầu tiền co giãn vô hạn theo lãi suất, bơm thêm tiền không làm giảm lãi suất hay kích cầu.
+- Quantitative easing (QE) | Nới lỏng định lượng | Mua tài sản quy mô lớn khi lãi suất gần 0, nhằm tăng tiền và giảm lợi suất dài hạn.
+- Bond market vigilantes | Phản ứng thị trường trái phiếu | Nếu thị trường nghi ngờ cam kết chống lạm phát, lợi suất dài hạn có thể đi ngược chiều policy rate.
+- Policy mix | Phối hợp chính sách | Tài khóa nới, tiền tệ chặt: sản lượng cao, lãi suất cao, khu vực công lớn lên. Tài khóa chặt, tiền tệ nới: lãi suất thấp, khu vực tư lớn lên. Cả hai nới: tổng cầu rất mạnh. Cả hai chặt: tổng cầu yếu.
+= 5 | Introduction to Geopolitics | Giới thiệu địa chính trị | 149
+# Cooperation vs Competition | Hợp tác và cạnh tranh | 152
+- Geopolitics | Địa chính trị | Nghiên cứu cách yếu tố địa lý ảnh hưởng tới chính trị và quan hệ quốc tế.
+- State vs non-state actors | Chủ thể nhà nước và phi nhà nước | State: chính phủ, tổ chức chính trị. Non-state: công ty đa quốc gia, NGO, nhóm khủng bố, cá nhân có ảnh hưởng.
+- National interest hierarchy | Thứ bậc lợi ích quốc gia | Lợi ích sống còn đứng đầu, lợi ích “có thì tốt” ở dưới; quyết định mức độ hợp tác của quốc gia.
+- Soft power | Quyền lực mềm | Ảnh hưởng đến quốc gia khác mà không dùng vũ lực hay ép buộc, qua văn hóa, truyền thông, du lịch.
+# Globalization | Toàn cầu hóa | 160
+- Globalization | Toàn cầu hóa | Hội nhập qua thương mại, dòng vốn, trao đổi tiền tệ, văn hóa và thông tin; chủ yếu do chủ thể phi nhà nước thúc đẩy.
+- Nationalism | Chủ nghĩa dân tộc | Ưu tiên lợi ích kinh tế nước mình, loại trừ hoặc gây hại cho lợi ích nước khác.
+- Motivations | Động cơ | Tăng lợi nhuận (tăng doanh thu, giảm chi phí), tiếp cận nguồn lực và thị trường, lợi ích nội tại.
+- Costs | Chi phí | Lợi ích phân bổ không đều, tiêu chuẩn ESG thấp ở nước nhận, lệ thuộc lẫn nhau làm đứt gãy chuỗi cung ứng.
+# International Organizations | Tổ chức quốc tế | 168
+- IMF | Quỹ Tiền tệ Quốc tế | Ổn định hệ thống tiền tệ quốc tế, cho vay nước mất cân đối cán cân thanh toán kèm điều kiện cải cách.
+- World Bank | Ngân hàng Thế giới | Giúp nước đang phát triển giảm nghèo và tăng trưởng bền vững bằng vốn vay, viện trợ, tư vấn.
+- WTO | Tổ chức Thương mại Thế giới | Khung pháp lý cho thương mại đa phương, đàm phán giảm rào cản và giải quyết tranh chấp.
+# Archetypes | Bốn mô hình quốc gia | 175
+- Autarky | Tự cung tự cấp | Tự lực, không hợp tác, ít giao thương; nhà nước kiểm soát ngành chiến lược.
+- Hegemony | Bá quyền | Toàn cầu hóa nhưng không hợp tác; dùng vị thế để áp đặt ảnh hưởng lên nước khác.
+- Multilateralism | Đa phương | Hợp tác và toàn cầu hóa cao, cùng hài hòa quy tắc.
+- Bilateralism | Song phương | Hợp tác chính trị, kinh tế giữa hai nước. Biến thể regionalism là hợp tác trong nhóm khu vực.
+# Tools & Risk | Công cụ và rủi ro | 181
+- National security tools | Công cụ an ninh | Xung đột vũ trang, gián điệp, liên minh quân sự.
+- Economic tools | Công cụ kinh tế | Hợp tác: hiệp định thương mại, hài hòa thuế. Không hợp tác: quốc hữu hóa, hạn chế xuất khẩu, yêu cầu nội địa hóa.
+- Financial tools | Công cụ tài chính | Hợp tác: trao đổi tiền tệ tự do, cho phép đầu tư nước ngoài. Không hợp tác: trừng phạt, hạn chế tiếp cận tiền tệ.
+- Cabotage | Cabotage | Quyền vận chuyển hành khách, hàng hóa trong nội địa một nước bởi hãng của nước khác.
+- Event risk | Rủi ro sự kiện | Gắn với ngày đã biết trước, như bầu cử, trưng cầu (Brexit).
+- Exogenous risk | Rủi ro ngoại sinh | Bất ngờ, không lường trước, như bạo loạn, xâm lược, hậu quả thiên tai.
+- Thematic risk | Rủi ro theo chủ đề | Đã biết và diễn tiến theo thời gian, như biến đổi khí hậu, an ninh mạng.
+- Likelihood, velocity, impact | Ba tiêu chí đánh giá | Khả năng xảy ra, tốc độ tác động, quy mô và bản chất tác động. Nên xây dựng kịch bản và theo dõi signposts.
+= 6 | International Trade | Thương mại quốc tế | 203
+# Benefits & Costs | Lợi ích và chi phí | 204
+- Benefits of trade | Lợi ích | Chuyên môn hóa, lợi thế quy mô, đa dạng sản phẩm, tăng cạnh tranh, phân bổ nguồn lực hiệu quả hơn.
+- Costs of trade | Chi phí | Bất bình đẳng thu nhập và mất việc làm ở ngành cạnh tranh với hàng nhập khẩu.
+# Trade Restrictions | Rào cản thương mại | 207
+- Tariff | Thuế quan | Thuế trên hàng nhập khẩu: giá trong nước tăng, nhà sản xuất nội địa và chính phủ được lợi, người tiêu dùng thiệt nhiều hơn. | Nước nhỏ: tổn thất ròng = deadweight loss
+- Quota | Hạn ngạch | Giới hạn số lượng nhập khẩu. Phần chênh lệch giá (quota rents) có thể rơi vào nhà xuất khẩu nước ngoài nên phúc lợi có thể mất nhiều hơn thuế quan.
+- Voluntary export restraint (VER) | Hạn chế xuất khẩu tự nguyện | Nước XUẤT KHẨU đồng ý giới hạn lượng xuất; quota rents thuộc về nhà xuất khẩu.
+- Export subsidy | Trợ cấp xuất khẩu | Chính phủ trả tiền cho mỗi đơn vị xuất khẩu; giá nội địa tăng, phúc lợi ròng giảm.
+# Trading Blocs | Khối thương mại | 213
+- Free trade area (FTA) | Khu vực thương mại tự do | Xóa rào cản hàng hóa, dịch vụ giữa các thành viên; mỗi nước giữ chính sách riêng với bên ngoài.
+- Customs union | Liên minh thuế quan | FTA + chính sách thương mại CHUNG với nước ngoài khối.
+- Common market | Thị trường chung | Customs union + tự do di chuyển lao động, vốn.
+- Economic union | Liên minh kinh tế | Common market + thể chế và chính sách kinh tế chung. Thêm đồng tiền chung thì là monetary union.
+- Trade creation | Tạo lập thương mại | Sản xuất nội địa chi phí cao được thay bằng nhập khẩu rẻ hơn từ thành viên; làm tăng phúc lợi.
+- Trade diversion | Chuyển hướng thương mại | Nhập khẩu rẻ từ nước ngoài khối bị thay bằng hàng đắt hơn từ thành viên; làm giảm phúc lợi.
+= 7 | Capital Flows and the FX Market | Dòng vốn và thị trường ngoại hối | 223
+# FX Market | Thị trường ngoại hối | 224
+- Exchange rate quote (A/B) | Cách yết tỷ giá | Số đơn vị đồng A (price currency) đổi lấy 1 đơn vị đồng B (base currency). Ví dụ USD/EUR 1,10 là 1,10 USD cho 1 EUR.
+- Direct vs indirect quote | Yết trực tiếp và gián tiếp | Trực tiếp: nội tệ là price currency. Gián tiếp: ngoại tệ là price currency.
+- Nominal vs real exchange rate | Tỷ giá danh nghĩa và thực | Tỷ giá thực điều chỉnh theo mức giá hai nước, đo sức mua tương đối. | Real (d/f) = S(d/f) × CPI_f / CPI_d
+- Percentage change in a currency | % thay đổi của đồng tiền | Công thức cho % thay đổi của đồng BASE. Muốn tính cho đồng price phải nghịch đảo tỷ giá trước. | %Δ base = S₁/S₀ − 1
+- Spot vs forward | Giao ngay và kỳ hạn | Spot thanh toán thường T+2. Forward khóa tỷ giá cho ngày tương lai.
+- FX swap | Hoán đổi ngoại hối | Kết hợp một giao dịch spot và một forward ngược chiều, hay dùng để gia hạn hợp đồng.
+- Sell side vs buy side | Bên bán và bên mua | Sell side: ngân hàng lớn tạo lập thị trường. Buy side: doanh nghiệp, quỹ (real money, leveraged), chính phủ, cá nhân.
+# Exchange Rate Regimes | Chế độ tỷ giá | 241
+- Ideal regime trilemma | Bộ ba bất khả thi | Không thể đồng thời có tỷ giá cố định tin cậy, vốn tự do dịch chuyển và chính sách tiền tệ độc lập.
+- No separate legal tender | Không có đồng tiền riêng | Dollarization (dùng tiền nước khác) hoặc monetary union (dùng chung, như EUR).
+- Currency board | Hội đồng tiền tệ | Cam kết luật định đổi nội tệ lấy ngoại tệ neo ở tỷ giá cố định, có dự trữ bảo đảm.
+- Fixed parity / target zone | Neo cố định / vùng mục tiêu | Fixed parity: biên dao động hẹp, khoảng ±1%. Target zone: biên rộng hơn, khoảng ±2%.
+- Crawling peg / crawling bands | Neo trượt | Điều chỉnh tỷ giá định kỳ (theo lạm phát) hoặc nới dần biên độ để tiến tới linh hoạt.
+- Managed float | Thả nổi có quản lý | Ngân hàng trung ương can thiệp theo ý mình mà không công bố mục tiêu.
+- Independent float | Thả nổi độc lập | Thị trường quyết định tỷ giá, chính sách tiền tệ độc lập.
+# Trade Balance & Capital | Cán cân thương mại và vốn | 253
+- Trade balance = capital flows | Quan hệ cán cân và dòng vốn | Thâm hụt thương mại phải được bù bằng dòng vốn vào tương ứng. | X − M = (S − I) + (T − G)
+- Capital restrictions | Kiểm soát vốn | Hạn chế dòng vốn vào hoặc ra nhằm tránh tháo chạy vốn khi khủng hoảng, giảm biến động giá tài sản, giữ tỷ giá, bảo vệ ngành chiến lược.
+= 8 | Exchange Rate Calculations | Tính toán tỷ giá | 261
+# Cross-Rates | Tỷ giá chéo | 262
+- Cross-rate | Tỷ giá chéo | Tỷ giá giữa hai đồng tiền suy ra qua đồng thứ ba; nhân chéo để đồng chung triệt tiêu, nghịch đảo khi cần. | CAD/EUR = CAD/USD × USD/EUR
+- Triangular arbitrage | Arbitrage tam giác | Kiếm lời khi tỷ giá chéo yết khác tỷ giá chéo tính được; hiếm vì thị trường hiệu quả.
+# Forward Rates | Tỷ giá kỳ hạn | 266
+- Covered interest rate parity | Ngang giá lãi suất có bảo hiểm | Tỷ giá kỳ hạn phải khiến đầu tư nội tệ và ngoại tệ có phòng hộ cho lợi suất bằng nhau. | F(A/B) = S(A/B) × (1 + r_A·T) / (1 + r_B·T)
+- Forward points | Điểm kỳ hạn | Chênh lệch forward trừ spot, chia 10.000 với tỷ giá 4 chữ số thập phân (chia 100 với JPY). | F = S + points/10.000
+- Forward premium / discount | Phần bù / chiết khấu kỳ hạn | Base currency có premium khi F > S. Đồng tiền lãi suất CAO hơn sẽ có forward discount.
+- Forward rate as a predictor | Forward có dự báo spot không | Forward là kết quả của arbitrage, không phải dự báo tốt về spot tương lai dù về lý thuyết có thể không chệch.

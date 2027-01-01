@@ -1,0 +1,111 @@
+@ 7 | Derivatives | Phái sinh | 66
+= 1 | Derivative Instrument and Derivative Market Features | Công cụ và thị trường phái sinh | 11
+# Features | Đặc điểm | 13
+- Derivative | Phái sinh | Công cụ tài chính có giá trị lấy từ tài sản cơ sở (underlying); cho phép chuyển giao rủi ro mà không cần giao dịch tài sản đó.
+- Underlying | Tài sản cơ sở | Cổ phiếu, trái phiếu, lãi suất, tiền tệ, hàng hóa, tín dụng, thời tiết, tiền số…
+- Firm commitment vs contingent claim | Cam kết chắc chắn và quyền có điều kiện | Cam kết: cả hai bên phải thực hiện (forward, futures, swap). Quyền có điều kiện: một bên có quyền chọn (option, CDS).
+- Notional principal / contract size | Giá trị danh nghĩa | Lượng tài sản cơ sở dùng để tính thanh toán; thường không trao đổi.
+- Hedging | Phòng hộ | Dùng phái sinh để bù hoặc giảm rủi ro của vị thế đang có.
+# Markets | Thị trường | 22
+- OTC market | Thị trường phi tập trung | Hợp đồng tùy chỉnh qua dealer, ít minh bạch, có rủi ro đối tác.
+- Exchange-traded derivatives (ETD) | Phái sinh niêm yết | Chuẩn hóa, thanh khoản, minh bạch; clearinghouse bảo đảm, yêu cầu margin.
+- Central clearing (CCP) | Bù trừ tập trung | Sau 2008, nhiều hợp đồng OTC (như swap lãi suất) được novation sang CCP, giảm rủi ro đối tác nhưng tập trung rủi ro hệ thống vào CCP.
+= 2 | Forward Commitment and Contingent Claim Features and Instruments | Đặc điểm từng loại hợp đồng | 31
+# Forwards, Futures, Swaps | Hợp đồng cam kết | 34
+- Forward contract | Hợp đồng kỳ hạn | Thỏa thuận OTC mua bán tài sản ở giá cố định tại ngày tương lai. | Payoff long = S_T − F₀(T) ; short = F₀(T) − S_T
+- Futures contract | Hợp đồng tương lai | Giống forward nhưng chuẩn hóa, niêm yết và thanh toán lãi lỗ HẰNG NGÀY (mark-to-market).
+- Initial & maintenance margin | Ký quỹ ban đầu và duy trì | Khi số dư xuống dưới mức duy trì, phải nạp variation margin để đưa về mức BAN ĐẦU.
+- Price limit / circuit breaker | Biên độ giá | Giới hạn dao động giá trong ngày; circuit breaker tạm dừng giao dịch.
+- Swap | Hoán đổi | Hai bên trao đổi chuỗi dòng tiền, ví dụ trả lãi cố định nhận thả nổi; thanh toán ròng theo notional. | Net = (Fixed − MRR) × Notional × kỳ
+# Options | Quyền chọn | 46
+- Call option | Quyền chọn mua | Người mua có QUYỀN mua tài sản ở giá thực hiện X. | Payoff = max(0, S_T − X) ; Profit = Payoff − c₀
+- Put option | Quyền chọn bán | Người mua có QUYỀN bán tài sản ở giá X. | Payoff = max(0, X − S_T) ; Profit = Payoff − p₀
+- Short option position | Vị thế bán quyền chọn | Người bán nhận premium, lời tối đa bằng premium; short call lỗ có thể vô hạn, short put lỗ tối đa X − p₀.
+- European vs American | Kiểu Âu và Mỹ | Âu: chỉ thực hiện lúc đáo hạn. Mỹ: bất kỳ lúc nào trước và lúc đáo hạn.
+# Credit Derivatives | Phái sinh tín dụng | 51
+- Credit default swap (CDS) | Hoán đổi rủi ro tín dụng | Người mua bảo vệ trả spread định kỳ, nhận bù đắp khi có credit event. Người bán bảo vệ giống như đang nắm rủi ro tín dụng (long credit). | Payoff ≈ LGD × Notional
+- Credit event | Sự kiện tín dụng | Phá sản, không thanh toán, tái cơ cấu bắt buộc.
+# Comparison | So sánh | 54
+- Forward commitment vs contingent claim | So sánh hai nhóm | Commitment: lãi lỗ đối xứng, thường không tốn phí ban đầu. Contingent: bất đối xứng, trả premium. Chọn call thay forward khi muốn giới hạn lỗ.
+= 3 | Derivative Benefits, Risks, and Issuer and Investor Uses | Lợi ích, rủi ro và công dụng | 61
+# Benefits & Risks | Lợi ích và rủi ro | 63
+- Benefits | Lợi ích | Chuyển giao rủi ro, price discovery (volatility hàm ý), lợi thế vận hành (ít vốn, thanh khoản, dễ short), hiệu quả thị trường.
+- Implicit leverage | Đòn bẩy ngầm | Vốn bỏ ra nhỏ so với mức phơi nhiễm; khuếch đại lãi lỗ.
+- Basis risk | Rủi ro basis | Giá phái sinh không biến động khớp với tài sản cần phòng hộ.
+- Liquidity risk | Rủi ro thanh khoản | Dòng tiền của phái sinh (margin call) không khớp thời điểm với tài sản cơ sở.
+- Counterparty & systemic risk | Rủi ro đối tác và hệ thống | Đối tác vỡ nợ; đầu cơ quá mức có thể lan ra toàn hệ thống.
+# Uses | Công dụng | 75
+- Hedge accounting: cash flow hedge | Phòng hộ dòng tiền | Cố định dòng tiền biến đổi, ví dụ swap từ nợ thả nổi sang cố định, forward ngoại tệ cho doanh thu dự báo.
+- Fair value hedge | Phòng hộ giá trị hợp lý | Bù biến động giá trị của tài sản, nợ đã ghi nhận, ví dụ swap nợ cố định sang thả nổi.
+- Net investment hedge | Phòng hộ đầu tư ròng | Phòng rủi ro tỷ giá của vốn đầu tư vào công ty con nước ngoài.
+- Investor uses | Nhà đầu tư dùng | Nhân bản vị thế, phòng hộ, điều chỉnh mức phơi nhiễm, tăng lợi suất bằng bán quyền chọn.
+= 4 | Arbitrage, Replication, and the Cost of Carry in Pricing Derivatives | Arbitrage, sao chép và chi phí nắm giữ | 85
+# Arbitrage & Replication | Arbitrage và sao chép | 88
+- Law of one price | Quy luật một giá | Hai tài sản có dòng tiền tương lai giống nhau phải có cùng giá hôm nay, nếu không sẽ có arbitrage.
+- Arbitrage | Arbitrage | Kiếm lời phi rủi ro không cần vốn bằng cách mua rẻ bán đắt cùng một tài sản; hoạt động này đưa giá về cân bằng.
+- Replication | Sao chép | Tạo dòng tiền giống phái sinh từ tài sản cơ sở và tiền vay/gửi. | Long asset + Short forward = Trái phiếu phi rủi ro
+- Forward price, no carry | Giá kỳ hạn cơ bản | Khi tài sản không có thu nhập hay chi phí. | F₀(T) = S₀(1 + r)ᵀ
+# Cost of Carry | Chi phí nắm giữ | 96
+- Cost of carry | Chi phí nắm giữ | Chi phí ròng của việc giữ tài sản: lãi cơ hội và chi phí (lưu kho, bảo hiểm) trừ lợi ích (cổ tức, lãi). | F₀(T) = [S₀ − PV(I) + PV(C)](1 + r)ᵀ
+- Income effect | Ảnh hưởng thu nhập | Cổ tức, lãi, convenience yield làm GIẢM giá kỳ hạn.
+- Cost effect | Ảnh hưởng chi phí | Chi phí lưu kho, bảo hiểm làm TĂNG giá kỳ hạn.
+- Convenience yield | Lợi ích tiện ích | Lợi ích phi tiền mặt của việc nắm hàng hóa vật chất, cao khi hàng khan hiếm.
+- FX forward | Kỳ hạn tiền tệ | Phụ thuộc chênh lệch lãi suất giữa hai đồng tiền. | F = S₀·e^((r_f − r_d)T), yết f/d
+= 5 | Pricing and Valuation of Forward Contracts and for an Underlying with Varying Maturities | Định giá hợp đồng kỳ hạn | 107
+# Forward Contracts | Hợp đồng kỳ hạn | 110
+- Price vs value | Giá và giá trị | Price F₀(T) cố định trong suốt hợp đồng; value thay đổi theo thị trường.
+- Value at initiation | Giá trị ban đầu | Bằng 0 với cả hai bên (bỏ qua chi phí giao dịch).
+- Value during life (long) | Giá trị trong kỳ | Giá giao ngay hiện tại trừ PV của giá kỳ hạn đã thỏa thuận; dương là lợi cho bên mua. | Vₜ(T) = Sₜ − F₀(T)(1 + r)^−(T−t) (cộng/trừ PV chi phí, thu nhập còn lại)
+- Value at expiration | Giá trị đáo hạn | Chênh lệch giữa giá giao ngay lúc đáo hạn và giá kỳ hạn, tính cho bên mua. | V_T(T) = S_T − F₀(T)
+# Interest Rate Forwards | Kỳ hạn lãi suất | 121
+- Implied forward rate | Lãi suất kỳ hạn hàm ý | Lãi suất hòa vốn suy từ spot. | (1 + z_A)^A(1 + IFR)^(B−A) = (1 + z_B)^B
+- Forward rate agreement (FRA) | Thỏa thuận lãi suất kỳ hạn | Khóa lãi suất cho kỳ tương lai. Người mua trả cố định, nhận MRR, lời khi lãi suất TĂNG. Thanh toán đầu kỳ, có chiết khấu. | Net = (MRR − IFR) × Notional × kỳ / (1 + MRR × kỳ)
+= 6 | Pricing and Valuation of Futures Contracts | Định giá hợp đồng tương lai | 137
+# Futures Pricing | Định giá futures | 140
+- Futures price at inception | Giá ban đầu | Giống forward khi lãi suất không đổi. | f₀(T) = S₀(1 + r)ᵀ
+- Daily settlement | Thanh toán hằng ngày | Lãi lỗ vào tài khoản mỗi ngày, giá trị hợp đồng về 0 và giá futures được cập nhật.
+- Interest rate futures | Futures lãi suất | Yết giá = 100 − 100 × MRR; lãi suất tăng thì giá giảm, người LONG futures lời khi lãi suất giảm. | BPV = Notional × 0,01% × kỳ
+# Forward vs Futures | Khác biệt giá | 149
+- Price differences | Chênh lệch giá | Futures > forward nếu giá tài sản TƯƠNG QUAN DƯƠNG với lãi suất; < nếu tương quan âm; bằng nếu lãi suất cố định hoặc không tương quan.
+- Convexity bias | Thiên lệch lồi | FRA có lồi do chiết khấu, futures lãi suất thay đổi tuyến tính, nên kết quả khác nhau.
+- Central clearing effect | Ảnh hưởng của CCP | Margin yêu cầu với OTC khiến khác biệt dòng tiền giữa forward và futures thu hẹp.
+= 7 | Pricing and Valuation of Interest Rates and Other Swaps | Định giá hoán đổi | 157
+# Swaps vs Forwards | Hoán đổi và kỳ hạn | 160
+- Swap as series of forwards | Swap như chuỗi forward | Swap tương đương nhiều FRA với CÙNG một mức lãi cố định; từng FRA riêng có thể có giá trị khác 0 dù tổng bằng 0.
+- Par swap rate | Lãi suất swap | Mức cố định làm PV(fixed) = PV(floating), tức giá trị swap ban đầu bằng 0. | Σ IFRᵢ·DFᵢ = s·Σ DFᵢ
+# Value & Price | Giá trị và giá | 167
+- Value of a swap | Giá trị swap | Người trả cố định lời khi lãi suất kỳ vọng tăng. | V = PV(floating nhận) − PV(fixed trả)
+- Pay-fixed as bonds | Swap như cặp trái phiếu | Pay-fixed = short trái phiếu cố định + long FRN; làm giảm duration danh mục.
+= 8 | Pricing and Valuation of Options | Định giá quyền chọn | 179
+# Option Value | Giá trị quyền chọn | 183
+- Exercise (intrinsic) value | Giá trị thực hiện | Giá trị nếu thực hiện ngay, xét PV của X. | Call: max(0, Sₜ − X(1+r)^−(T−t)) ; Put: max(0, X(1+r)^−(T−t) − Sₜ)
+- Moneyness | Trạng thái | ITM: có lời khi thực hiện. ATM: S = X. OTM: không lời. Call ITM khi S > X, put ITM khi S < X.
+- Time value | Giá trị thời gian | Phần giá vượt giá trị thực hiện; giảm dần về 0 khi đáo hạn (time decay). | Time value = Option price − Exercise value
+# Arbitrage & Replication | Arbitrage và sao chép | 188
+- Option price bounds | Biên giá quyền chọn | Giới hạn để không có arbitrage. | max(0, S₀ − X(1+r)^−T) ≤ c₀ ≤ S₀ ; max(0, X(1+r)^−T − S₀) ≤ p₀ ≤ X(1+r)^−T (kiểu Âu)
+- Replicating an option | Sao chép quyền chọn | Call ≈ vay tiền mua một phần tài sản; tỷ lệ phải điều chỉnh khi giá đổi, khác với forward.
+# Factors | Yếu tố ảnh hưởng | 194
+- Underlying price | Giá tài sản cơ sở | Tăng: call tăng, put giảm.
+- Exercise price | Giá thực hiện | Cao hơn: call rẻ hơn, put đắt hơn.
+- Time to expiration | Thời gian còn lại | Dài hơn: call tăng, put thường tăng (put châu Âu ITM sâu có thể ngược lại).
+- Risk-free rate | Lãi suất phi rủi ro | Tăng: call tăng, put giảm.
+- Volatility | Độ biến động | Tăng: CẢ call và put đều tăng.
+- Income / cost of underlying | Thu nhập và chi phí | Cổ tức: call giảm, put tăng. Chi phí nắm giữ: call tăng, put giảm.
+= 9 | Option Replication Using Put–Call Parity | Ngang giá put–call | 205
+# Put–Call Parity | Ngang giá put–call | 207
+- Put–call parity | Ngang giá put–call | Protective put = fiduciary call, với quyền chọn châu Âu cùng X, T. | S₀ + p₀ = c₀ + X(1 + r)^−T
+- Protective put | Put bảo vệ | Mua tài sản và mua put: chặn lỗ, giữ upside.
+- Fiduciary call | Call ủy thác | Mua call và trái phiếu zero-coupon mệnh giá X.
+- Synthetic positions | Vị thế tổng hợp | Sắp xếp lại parity. | p₀ = c₀ − S₀ + X(1+r)^−T ; c₀ = S₀ + p₀ − X(1+r)^−T
+- Covered call | Bán call có bảo đảm | Mua tài sản, bán call: thu premium, giới hạn upside. | S₀ − c₀ = X(1+r)^−T − p₀
+# Forward Parity & Firm Value | Parity kỳ hạn và giá trị công ty | 215
+- Put–call forward parity | Ngang giá với forward | Thay tài sản bằng forward và trái phiếu phi rủi ro. | F₀(T)(1+r)^−T + p₀ = c₀ + X(1+r)^−T
+- Firm value as options | Công ty như quyền chọn | Cổ đông giữ CALL trên giá trị công ty với giá thực hiện là nợ D. Chủ nợ giữ trái phiếu phi rủi ro và BÁN put cho cổ đông.
+= 10 | Valuing a Derivative Using a One-Period Binomial Model | Mô hình nhị thức một kỳ | 227
+# Binomial Model | Mô hình nhị thức | 229
+- Binomial model | Mô hình nhị thức | Giá tài sản chỉ có thể tăng (Rᵘ) hoặc giảm (Rᵈ) trong một kỳ. Không cần biết xác suất thật, chỉ cần độ rộng hai kết quả.
+- Hedge ratio | Tỷ lệ phòng hộ | Số đơn vị tài sản cho mỗi quyền chọn bán để danh mục phi rủi ro. | h* = (c₁ᵘ − c₁ᵈ) / (S₁ᵘ − S₁ᵈ)
+- No-arbitrage option price | Giá không arbitrage | Danh mục phòng hộ là phi rủi ro nên phải sinh lời đúng bằng lãi suất phi rủi ro; từ đó suy ra giá quyền chọn. | V₀ = h·S₀ − c₀ = V₁/(1 + r) ⇒ c₀ = h·S₀ − V₁/(1 + r)
+# Risk Neutrality | Trung lập rủi ro | 238
+- Risk-neutral probability | Xác suất trung lập rủi ro | Xác suất TÍNH ra để kỳ vọng lợi suất tài sản bằng lãi suất phi rủi ro, không phải xác suất thực. | π = (1 + r − Rᵈ) / (Rᵘ − Rᵈ)
+- Risk-neutral pricing | Định giá trung lập rủi ro | Giá phái sinh là kỳ vọng trung lập rủi ro chiết khấu theo rf, không cần thái độ rủi ro của nhà đầu tư. | c₀ = [π·c₁ᵘ + (1 − π)·c₁ᵈ] / (1 + r)

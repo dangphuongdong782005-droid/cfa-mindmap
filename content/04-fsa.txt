@@ -1,0 +1,240 @@
+@ 4 | Financial Statement Analysis | Phân tích báo cáo tài chính | 27
+= 1 | Introduction to Financial Statement Analysis | Nhập môn phân tích BCTC | 15
+# Framework | Khung phân tích 6 bước | 17
+- 1. Articulate purpose & context | Xác định mục đích | Phân tích để làm gì, cho ai, kết quả dạng nào, nguồn lực và thời hạn.
+- 2. Collect data | Thu thập dữ liệu | BCTC, dữ liệu ngành, kinh tế, trao đổi với ban lãnh đạo, nhà cung cấp, khách hàng.
+- 3. Process data | Xử lý dữ liệu | Điều chỉnh số liệu, lập common-size, tính tỷ số, vẽ đồ thị.
+- 4. Analyze / interpret | Phân tích, diễn giải | Trả lời câu hỏi đặt ra ở bước 1 bằng kết quả đã xử lý.
+- 5. Conclude & recommend | Kết luận, khuyến nghị | Trình bày kết luận phù hợp đối tượng và quy định công bố.
+- 6. Follow up | Theo dõi | Cập nhật định kỳ xem kết luận còn đúng không.
+# Regulated Sources | Nguồn thông tin theo luật | 25
+- Standard setters vs regulators | Cơ quan soạn chuẩn mực và quản lý | IASB (IFRS) và FASB (US GAAP) đặt chuẩn mực; SEC, FCA… thực thi. IOSCO là hiệp hội các cơ quan quản lý.
+- SEC filings | Hồ sơ nộp SEC | 10-K: báo cáo năm có kiểm toán. 10-Q: quý, không kiểm toán. 8-K: sự kiện lớn. DEF 14A: proxy statement. Forms 3, 4, 5, 144: giao dịch nội bộ.
+- Notes & supplementary schedules | Thuyết minh | Giải thích chính sách kế toán, ước tính, cam kết, nợ tiềm tàng, sự kiện sau kỳ.
+- Operating segment | Bộ phận kinh doanh | Phải báo cáo riêng khi chiếm ≥ 10% doanh thu, tài sản hoặc lợi nhuận tổng.
+- MD&A | Thảo luận của ban lãnh đạo | Nhận định về kết quả, xu hướng, thanh khoản, rủi ro; thường không được kiểm toán.
+- Auditor's report | Báo cáo kiểm toán | Unqualified: chấp nhận toàn phần. Qualified: ngoại trừ. Adverse: trái ngược. Disclaimer: từ chối ý kiến. Đảm bảo hợp lý, không phải tuyệt đối.
+- Key / critical audit matters | Vấn đề kiểm toán trọng yếu | Những điểm kiểm toán viên thấy rủi ro sai sót cao, cần xét đoán nhiều.
+# Other Sources | Nguồn khác | 42
+- Issuer, public, proprietary, primary sources | Bốn nhóm nguồn khác | Công ty (earnings call, trình bày), nguồn công khai (báo chí, thống kê), dữ liệu trả phí (Bloomberg, Moody's), và tự khảo sát.
+- IFRS vs US GAAP comparison | So sánh IFRS và US GAAP | Phải chú ý khác biệt khi so sánh công ty: LIFO, chi phí phát triển, đánh giá lại tài sản, phân loại dòng tiền.
+= 2 | Analyzing Income Statements | Phân tích báo cáo thu nhập | 49
+# Revenue Recognition | Ghi nhận doanh thu | 51
+- Five-step model | Mô hình 5 bước | (1) Xác định hợp đồng, (2) xác định nghĩa vụ thực hiện, (3) xác định giá giao dịch, (4) phân bổ giá, (5) ghi nhận khi hoàn thành nghĩa vụ.
+- Performance obligation | Nghĩa vụ thực hiện | Cam kết chuyển giao hàng hóa, dịch vụ riêng biệt (distinct) cho khách.
+- Unearned revenue | Doanh thu chưa thực hiện | Nhận tiền trước khi giao hàng; là nợ phải trả cho đến khi hoàn thành.
+- Principal vs agent | Bên chính và đại lý | Principal kiểm soát hàng nên ghi doanh thu GỘP; agent chỉ ghi phần phí hoa hồng (net).
+# Expense Recognition | Ghi nhận chi phí | 57
+- Matching principle | Nguyên tắc phù hợp | Chi phí ghi cùng kỳ với doanh thu liên quan, như giá vốn. Period costs ghi ngay khi phát sinh.
+- Capitalizing vs expensing | Vốn hóa và ghi chi phí ngay | Vốn hóa: đưa vào tài sản rồi khấu hao; làm lợi nhuận năm đầu cao hơn, năm sau thấp hơn, CFO cao hơn, CFI thấp hơn. Ghi chi phí ngay thì ngược lại.
+- Capitalized interest | Vốn hóa lãi vay | Lãi vay để xây tài sản dài hạn được cộng vào nguyên giá; khi tính interest coverage nên cộng lại vào chi phí lãi.
+- R&D costs | Chi phí nghiên cứu, phát triển | IFRS: research ghi chi phí, development được vốn hóa nếu đủ điều kiện. US GAAP: phần lớn ghi chi phí, trừ một số chi phí phần mềm.
+# Non-Recurring Items | Khoản không thường xuyên | 75
+- Unusual or infrequent items | Khoản bất thường | Trình bày riêng nhưng vẫn trong hoạt động liên tục; cần đánh giá khả năng lặp lại khi dự báo.
+- Discontinued operations | Hoạt động ngừng | Bộ phận đã hoặc sắp thanh lý; trình bày riêng, SAU THUẾ, dưới lợi nhuận từ hoạt động liên tục.
+- Change in accounting policy | Thay đổi chính sách kế toán | Áp dụng HỒI TỐ (retrospective), trình bày lại số liệu cũ nếu khả thi.
+- Change in accounting estimate | Thay đổi ước tính | Áp dụng PHI HỒI TỐ (prospective), ví dụ đổi thời gian hữu dụng.
+- Prior-period error correction | Sửa sai kỳ trước | Trình bày lại (restate) báo cáo kỳ trước và thuyết minh.
+# Earnings per Share | Lãi trên cổ phiếu | 81
+- Basic EPS | EPS cơ bản | Lợi nhuận cho cổ đông thường trên một cổ phiếu. | (Net income − Preferred dividends) / Weighted average shares
+- Diluted EPS | EPS pha loãng | EPS nếu mọi chứng khoán gây pha loãng được chuyển đổi; luôn ≤ basic EPS.
+- If-converted method | Phương pháp chuyển đổi | Cho trái phiếu, ưu đãi chuyển đổi. | [NI − Pref div + Conv pref div + Conv interest(1 − t)] / (WASO + cổ phiếu chuyển đổi)
+- Treasury stock method | Phương pháp cổ phiếu quỹ | Cho options, warrants: giả định tiền thu dùng mua lại cổ phiếu ở giá bình quân. Chỉ pha loãng khi giá bình quân > giá thực hiện. | Cổ phiếu thêm = N − N·X/P_avg
+- Antidilutive security | Chứng khoán chống pha loãng | Nếu tính vào làm EPS TĂNG; phải loại khỏi diluted EPS.
+- Stock split / stock dividend | Chia tách / cổ tức cổ phiếu | Điều chỉnh số cổ phiếu hồi tố về đầu kỳ. Phát hành mới thì tính theo thời gian lưu hành.
+# Common-Size & Ratios | Common-size và tỷ số | 90
+- Common-size income statement | BCTN quy mô chung | Mọi dòng chia cho doanh thu. Thuế nên xem theo % lợi nhuận trước thuế.
+- Gross profit margin | Biên lợi nhuận gộp | Phản ánh sức định giá và chi phí sản xuất. | (Revenue − COGS) / Revenue
+- Net profit margin | Biên lợi nhuận ròng | Lợi nhuận ròng trên mỗi đồng doanh thu. | Net income / Revenue
+= 3 | Analyzing Balance Sheets | Phân tích bảng cân đối kế toán | 103
+# Intangible Assets | Tài sản vô hình | 105
+- Identifiable intangibles | Vô hình xác định được | Tách rời được hoặc phát sinh từ quyền hợp đồng: bằng sáng chế, giấy phép, thương hiệu mua.
+- Finite vs indefinite life | Thời hạn hữu hạn và vô hạn | Hữu hạn: phân bổ dần và kiểm tra suy giảm khi có dấu hiệu. Vô hạn: không phân bổ, kiểm tra suy giảm ít nhất hằng năm.
+- Internally generated intangibles | Vô hình tự tạo | Thường ghi chi phí ngay; IFRS cho vốn hóa giai đoạn development.
+# Goodwill | Lợi thế thương mại | 109
+- Accounting goodwill | Goodwill kế toán | Phần giá mua vượt giá trị hợp lý của tài sản thuần xác định được. Không phân bổ, kiểm tra suy giảm hằng năm. | Goodwill = Giá mua − FV tài sản thuần xác định được
+- Economic goodwill | Goodwill kinh tế | Dựa trên triển vọng kinh tế của công ty, không được ghi trên bảng cân đối.
+- Bargain purchase | Mua giá hời | Giá mua thấp hơn FV tài sản thuần; ghi ngay vào lãi.
+- Analyst treatment | Cách xử lý của nhà phân tích | Loại goodwill và lỗ suy giảm goodwill khi tính tỷ số để dễ so sánh.
+# Financial Instruments | Công cụ tài chính | 112
+- Amortized cost (held-to-maturity) | Giá trị phân bổ | Công cụ nợ giữ để nhận dòng tiền đến đáo hạn; biến động giá chưa thực hiện không ghi nhận.
+- FVOCI / available-for-sale | Giá trị hợp lý qua OCI | Ghi theo FV, lãi lỗ chưa thực hiện vào OCI (vốn chủ); lãi coupon vào lợi nhuận.
+- FVPL / trading securities | Giá trị hợp lý qua lãi lỗ | Ghi theo FV, mọi lãi lỗ vào báo cáo thu nhập. Phái sinh thường thuộc nhóm này.
+# Non-Current Liabilities | Nợ dài hạn | 116
+- Long-term financial liabilities | Nợ tài chính dài hạn | Thường ghi theo amortized cost; chênh lệch với mệnh giá được phân bổ tới đáo hạn.
+- Deferred tax liabilities | Thuế hoãn lại phải trả | Thuế sẽ trả trong tương lai do chênh lệch tạm thời giữa kế toán và thuế.
+# Ratios | Tỷ số | 119
+- Common-size balance sheet | BCĐKT quy mô chung | Mọi khoản chia cho tổng tài sản; so sánh công ty khác quy mô.
+- Liquidity ratios | Tỷ số thanh khoản | Khả năng trả nợ ngắn hạn: current, quick, cash ratio.
+- Solvency ratios | Tỷ số khả năng thanh toán dài hạn | Long-term debt-to-equity, Debt-to-equity, Total debt ratio. | Financial leverage = Total assets / Total equity
+= 4 | Analyzing Statements of Cash Flows I | Phân tích lưu chuyển tiền tệ I | 135
+# Statement Linkages | Liên kết các báo cáo | 137
+- Cash flow reconciliation | Liên kết tiền | Thay đổi tiền trên bảng cân đối bằng tổng ba dòng tiền. | Tiền cuối = Tiền đầu + CFO + CFI + CFF
+- Retained earnings linkage | Liên kết lợi nhuận giữ lại | Nối báo cáo thu nhập với bảng cân đối. | RE cuối = RE đầu + Net income − Dividends
+- Accounts receivable linkage | Liên kết phải thu | Suy ra tiền thu khách. | Cash collected = Revenue − ΔAR + ΔUnearned revenue
+# Three Activities | Ba hoạt động | 149
+- Operating (CFO) | Hoạt động kinh doanh | Dòng tiền từ hoạt động tạo lợi nhuận hằng ngày: thu khách, trả nhà cung cấp, lương, thuế.
+- Investing (CFI) | Hoạt động đầu tư | Mua bán tài sản dài hạn, khoản đầu tư. Tiền bán tài sản = Giá trị sổ sách + Lãi bán.
+- Financing (CFF) | Hoạt động tài chính | Phát hành, trả nợ vay, phát hành, mua lại cổ phiếu, trả cổ tức.
+- Non-cash transactions | Giao dịch phi tiền tệ | Ví dụ đổi nợ lấy cổ phiếu; không nằm trên CFS nhưng phải thuyết minh.
+# Direct vs Indirect | Trực tiếp và gián tiếp | 143
+- Direct method | Phương pháp trực tiếp | Liệt kê từng dòng tiền thu, chi hoạt động. Được khuyến khích vì nhiều thông tin.
+- Indirect method | Phương pháp gián tiếp | Bắt đầu từ lợi nhuận ròng, cộng chi phí phi tiền mặt, loại lãi lỗ phi hoạt động, điều chỉnh vốn lưu động. | CFO = NI + Depreciation − Gains + Losses − ΔWC
+- Working capital rule | Quy tắc vốn lưu động | Tài sản hoạt động tăng thì trừ, giảm thì cộng; nợ hoạt động tăng thì cộng, giảm thì trừ.
+- Converting indirect to direct | Chuyển gián tiếp sang trực tiếp | Tách tổng doanh thu, chi phí → loại khoản phi tiền mặt, phi hoạt động → chuyển từ dồn tích sang tiền theo thay đổi vốn lưu động.
+# IFRS vs US GAAP | Khác biệt chuẩn mực | 158
+- Interest & dividends received | Lãi, cổ tức nhận | US GAAP: CFO. IFRS: CFO hoặc CFI.
+- Interest paid | Lãi vay trả | US GAAP: CFO. IFRS: CFO hoặc CFF.
+- Dividends paid | Cổ tức trả | US GAAP: CFF. IFRS: CFO hoặc CFF.
+- Taxes paid | Thuế trả | US GAAP: CFO. IFRS: CFO, trừ phần gắn riêng với đầu tư hay tài chính.
+= 5 | Analyzing Statements of Cash Flows II | Phân tích lưu chuyển tiền tệ II | 167
+# Sources & Uses | Nguồn và sử dụng tiền | 168
+- Evaluating cash flow | Đánh giá dòng tiền | Xem nguồn tiền chính là gì, CFO có dương và đủ cho capex không. Công ty trưởng thành nên có CFO là nguồn chính.
+- CFO vs net income | So CFO và lợi nhuận | CFO luôn thấp hơn lợi nhuận là dấu hiệu chất lượng lợi nhuận kém.
+- Common-size cash flow statement | CFS quy mô chung | Chia mỗi dòng cho doanh thu, hoặc mỗi khoản thu cho tổng thu và mỗi khoản chi cho tổng chi.
+# Free Cash Flow | Dòng tiền tự do | 178
+- FCFF | Dòng tiền tự do cho doanh nghiệp | Tiền sẵn có cho cả chủ nợ và cổ đông sau đầu tư vốn lưu động, tài sản cố định. | FCFF = CFO + Int(1 − t) − FCInv = NI + NCC + Int(1 − t) − FCInv − WCInv
+- FCFE | Dòng tiền tự do cho cổ đông | Tiền sẵn có cho cổ đông thường. | FCFE = CFO − FCInv + Net borrowing
+# Cash Flow Ratios | Tỷ số dòng tiền | 180
+- Performance ratios | Tỷ số hiệu quả | Cash flow-to-revenue = CFO/Revenue; Cash return on assets = CFO/Avg assets; Cash return on equity = CFO/Avg equity; Cash-to-income = CFO/Operating income.
+- Coverage ratios | Tỷ số bao phủ | Debt coverage = CFO/Total debt; Interest coverage = (CFO + Interest paid + Taxes paid)/Interest paid; Reinvestment = CFO/Cash paid for long-term assets.
+= 6 | Analysis of Inventories | Phân tích hàng tồn kho | 185
+# Valuation | Đo lường | 187
+- Lower of cost and NRV | Thấp hơn giữa giá gốc và NRV | Bắt buộc theo IFRS, và theo US GAAP trừ khi dùng LIFO/retail (lower of cost or market). | NRV = Giá bán ước tính − Chi phí hoàn thành và bán
+- Inventory write-down | Ghi giảm tồn kho | Ghi lỗ khi NRV dưới giá gốc: giảm lợi nhuận, tài sản, vốn chủ.
+- Write-down reversal | Hoàn nhập | IFRS cho hoàn nhập tới tối đa giá gốc ban đầu; US GAAP cấm.
+# Cost Flow & Inflation | Phương pháp giá và lạm phát | 194
+- FIFO | Nhập trước xuất trước | Khi giá tăng: COGS thấp, lợi nhuận và thuế cao, tồn kho cuối kỳ sát giá hiện tại.
+- LIFO | Nhập sau xuất trước | Chỉ US GAAP cho phép. Khi giá tăng: COGS cao, lợi nhuận thấp, thuế thấp nên CFO cao hơn.
+- Weighted average cost | Bình quân gia quyền | Kết quả nằm giữa FIFO và LIFO.
+- Specific identification | Thực tế đích danh | Cho mặt hàng riêng biệt, giá trị lớn, không thay thế nhau.
+- LIFO reserve | Dự trữ LIFO | Chênh lệch tồn kho FIFO và LIFO, dùng để chuyển đổi so sánh. | FIFO inventory = LIFO inventory + LIFO reserve ; FIFO COGS = LIFO COGS − ΔLIFO reserve
+- LIFO liquidation | Thanh lý lớp LIFO | Bán nhiều hơn mua nên dùng lớp giá cũ rẻ; lợi nhuận tăng tạm thời, không bền vững.
+# Disclosure & Ratios | Thuyết minh và tỷ số | 196
+- Inventory turnover | Vòng quay tồn kho | Cao thường là hiệu quả, nhưng cũng có thể do thiếu hàng hoặc ghi giảm. | COGS / Average inventory
+- Warning signs in disclosure | Dấu hiệu trong thuyết minh | Thành phẩm tăng nhanh hơn doanh thu có thể báo hiệu cầu giảm; nguyên liệu tăng có thể báo hiệu mở rộng sản xuất.
+= 7 | Analysis of Long-Term Assets | Phân tích tài sản dài hạn | 221
+# Acquiring Intangibles | Hình thành tài sản vô hình | 222
+- Purchased intangibles | Vô hình mua ngoài | Ghi theo giá mua (giá trị hợp lý). Mua theo nhóm thì phân bổ theo FV tương đối.
+- Internally developed | Tự phát triển | Chủ yếu ghi chi phí, nên công ty tự phát triển có tài sản thấp hơn công ty đi mua.
+- Acquired in business combination | Nhận qua hợp nhất | Dùng acquisition method: ghi tài sản theo FV, phần dư là goodwill.
+# Impairment & Derecognition | Suy giảm và dừng ghi nhận | 227
+- Impairment under IFRS | Suy giảm theo IFRS | Suy giảm khi giá trị sổ sách > recoverable amount. | Recoverable amount = max(FV − chi phí bán ; Value in use)
+- Impairment under US GAAP | Suy giảm theo US GAAP | Hai bước: (1) sổ sách > dòng tiền tương lai KHÔNG chiết khấu thì suy giảm; (2) lỗ = sổ sách − FV.
+- Reversal of impairment | Hoàn nhập suy giảm | IFRS cho phép (trừ goodwill). US GAAP cấm với tài sản đang dùng; cho phép với tài sản giữ để bán.
+- Impairment effect on ratios | Ảnh hưởng lên tỷ số | Năm ghi lỗ: ROA, ROE giảm. Năm sau: khấu hao thấp, tài sản và vốn nhỏ hơn nên ROA, ROE, vòng quay tăng. Không ảnh hưởng dòng tiền.
+- Held for sale | Giữ để bán | Ngừng khấu hao, ghi theo giá thấp hơn giữa sổ sách và FV trừ chi phí bán.
+- Derecognition | Dừng ghi nhận | Khi bán, trao đổi, bỏ. | Gain/Loss = Tiền bán − Giá trị sổ sách
+# Disclosures in Analysis | Phân tích thuyết minh | 232
+- Revaluation model | Mô hình đánh giá lại | Chỉ IFRS: ghi theo FV. Tăng giá vào OCI (revaluation surplus), giảm giá vào lỗ trừ khi bù phần tăng trước đó.
+- Estimated age ratios | Ước tính tuổi tài sản | Cho biết nhu cầu thay thế tài sản. | Average age = Accumulated dep / Dep expense ; Total life = Gross PPE / Dep ; Remaining life = Net PPE / Dep
+- Fixed asset turnover | Vòng quay tài sản cố định | Hiệu quả dùng tài sản cố định tạo doanh thu. | Revenue / Average net fixed assets
+= 8 | Topics in Long-Term Liabilities and Equity | Nợ dài hạn và vốn chủ | 253
+# Leases | Thuê tài sản | 255
+- Lease | Hợp đồng thuê | Cho quyền kiểm soát dùng một tài sản xác định trong một thời gian để đổi lấy thanh toán. Lợi ích: ít vốn ban đầu, lãi suất có thể thấp, tránh rủi ro lỗi thời.
+- Finance vs operating lease | Thuê tài chính và hoạt động | Finance nếu thỏa một trong 5 điều kiện: chuyển sở hữu, có quyền mua chắc thực hiện, chiếm phần lớn đời tài sản, PV tiền thuê ≈ toàn bộ FV, tài sản chuyên biệt.
+- Lessee – IFRS | Bên thuê theo IFRS | Một mô hình duy nhất: ghi ROU asset và lease liability, khấu hao tài sản và ghi lãi riêng.
+- Lessee – US GAAP | Bên thuê theo US GAAP | Finance lease giống IFRS. Operating lease vẫn lên bảng cân đối nhưng chi phí thuê ghi một dòng, đều theo đường thẳng; toàn bộ trả vào CFO.
+- Lessor accounting | Kế toán bên cho thuê | Finance lease: bỏ tài sản, ghi lease receivable và thu lãi. Operating lease: giữ tài sản, khấu hao, ghi doanh thu thuê.
+- Exemptions | Miễn trừ | Thuê ≤ 12 tháng (cả hai chuẩn mực) hoặc tài sản giá trị thấp (chỉ IFRS) được ghi chi phí thẳng.
+# Pensions | Hưu trí | 265
+- Defined contribution (DC) | Đóng góp xác định | Công ty đóng một khoản cố định, nhân viên chịu rủi ro đầu tư. Chi phí = số đóng góp.
+- Defined benefit (DB) | Phúc lợi xác định | Công ty hứa mức lương hưu và chịu rủi ro đầu tư, rủi ro tuổi thọ.
+- Funded status | Tình trạng quỹ | Ghi ròng trên bảng cân đối: dương là tài sản, âm là nợ. | FV plan assets − PV of obligation
+- Pension cost IFRS vs US GAAP | Chi phí hưu trí | IFRS: service cost và net interest vào P&L, remeasurement vào OCI, không tái phân loại. US GAAP: dùng expected return trong P&L, một số khoản vào OCI rồi phân bổ dần.
+# Share-Based Compensation | Thù lao bằng cổ phiếu | 269
+- Stock grants | Thưởng cổ phiếu | Outright, restricted (RSU) hoặc performance shares. Chi phí theo FV ngày cấp, phân bổ trong kỳ phục vụ.
+- Stock options | Quyền chọn cổ phiếu | FV tính bằng mô hình (Black–Scholes, nhị thức) tại grant date, ghi chi phí từ grant date tới vesting date. Ghi tăng vốn góp, không ảnh hưởng tiền.
+- SARs / phantom stock | Quyền hưởng tăng giá | Trả theo mức tăng giá, không gây pha loãng nếu trả tiền; khi trả tiền thì ghi nợ phải trả.
+= 9 | Analysis of Income Taxes | Phân tích thuế thu nhập | 289
+# Accounting vs Taxable Profit | Lợi nhuận kế toán và thu nhập chịu thuế | 291
+- Accounting profit vs taxable income | Hai loại lợi nhuận | Accounting profit: trước thuế trên BCTC. Taxable income: theo luật thuế, quyết định taxes payable.
+- Income tax expense | Chi phí thuế | Chi phí thuế trên báo cáo thu nhập. | Tax expense = Taxes payable + ΔDTL − ΔDTA
+- Temporary difference | Chênh lệch tạm thời | Sẽ đảo ngược trong tương lai, tạo DTA hoặc DTL. Ví dụ khác phương pháp khấu hao.
+- Permanent difference | Chênh lệch vĩnh viễn | Không đảo ngược, không tạo thuế hoãn lại, làm thuế suất hiệu dụng khác thuế suất luật định. Ví dụ tiền phạt.
+# Deferred Taxes | Thuế hoãn lại | 295
+- Deferred tax liability (DTL) | Thuế hoãn lại phải trả | Khi chi phí thuế > thuế phải nộp; tài sản có giá trị sổ sách > tax base. Ví dụ khấu hao nhanh cho thuế. | DTL = (Carrying amount − Tax base) × t
+- Deferred tax asset (DTA) | Tài sản thuế hoãn lại | Khi thuế phải nộp > chi phí thuế, hoặc có lỗ chuyển sang. Ví dụ trích trước bảo hành.
+- Valuation allowance | Dự phòng DTA | US GAAP giảm DTA khi khả năng cao không dùng được; tăng dự phòng làm giảm lợi nhuận. IFRS ghi giảm DTA trực tiếp.
+- Change in tax rate | Thay đổi thuế suất | Thuế suất tăng làm cả DTA, DTL tăng; đo lại theo thuế suất dự kiến áp dụng khi đảo ngược.
+- Analyst treatment of DTL | Nhà phân tích xử lý DTL | Nếu sẽ không đảo ngược thì coi là vốn chủ; nếu sẽ đảo ngược thì coi là nợ.
+# Tax Rates | Các loại thuế suất | 302
+- Statutory tax rate | Thuế suất luật định | Mức thuế của quốc gia nơi công ty đặt trụ sở.
+- Effective tax rate | Thuế suất hiệu dụng | Dùng dự báo lợi nhuận. | Income tax expense / Pre-tax income
+- Cash tax rate | Thuế suất tiền mặt | Dùng dự báo dòng tiền. | Cash taxes paid / Pre-tax income
+- Tax rate reconciliation | Đối chiếu thuế suất | Thuyết minh giải thích chênh lệch hiệu dụng và luật định: cơ cấu quốc gia, ưu đãi, chênh lệch vĩnh viễn.
+= 10 | Financial Reporting Quality | Chất lượng báo cáo tài chính | 323
+# Concepts | Khái niệm | 325
+- Financial reporting quality | Chất lượng báo cáo | Thông tin đúng chuẩn mực, hữu ích cho quyết định: liên quan và trung thực.
+- Earnings quality | Chất lượng lợi nhuận | Lợi nhuận bền vững và đem lại lợi suất đủ tốt. Báo cáo chất lượng cao vẫn có thể cho thấy lợi nhuận chất lượng thấp.
+- Quality spectrum | Phổ chất lượng | Từ tốt tới xấu: đúng GAAP và bền vững → đúng GAAP, không bền vững → lựa chọn thiên lệch → earnings management → không tuân thủ → giao dịch hư cấu.
+# Conservative vs Aggressive | Thận trọng và tích cực | 339
+- Conservative accounting | Kế toán thận trọng | Giảm lợi nhuận, tài sản hiện tại, có thể tăng kết quả tương lai.
+- Aggressive accounting | Kế toán tích cực | Tăng lợi nhuận, tài sản hiện tại, giảm kết quả tương lai.
+- Big bath | “Tắm sạch sổ” | Dồn lỗ vào một kỳ đã xấu để kỳ sau trông đẹp hơn.
+- Cookie-jar reserves | Quỹ dự phòng “hũ bánh” | Trích dư khi kết quả tốt, hoàn nhập khi kết quả kém để làm mượt lợi nhuận.
+# Motivation & Discipline | Động cơ và kỷ luật | 343
+- Fraud triangle | Tam giác gian lận | Motivation (động cơ, áp lực), Opportunity (kiểm soát yếu), Rationalization (tự biện minh).
+- Motivations | Động cơ | Đạt kỳ vọng thị trường, tiền thưởng, tránh vi phạm covenant, sự nghiệp.
+- Disciplining mechanisms | Cơ chế kỷ luật | Cơ quan quản lý, kiểm toán viên, hợp đồng tư nhân (chủ nợ). Mỗi cơ chế đều có giới hạn.
+# Detection | Phát hiện | 352
+- Non-GAAP measures | Chỉ tiêu phi GAAP | EBITDA, adjusted earnings… Công ty phải đối chiếu với GAAP; cẩn thận khi loại các chi phí thường xuyên.
+- Accounting choices & estimates | Lựa chọn và ước tính | Thời điểm ghi doanh thu (channel stuffing, bill-and-hold), tồn kho, khấu hao, dự phòng, vốn hóa, thuế hoãn lại, goodwill.
+- CFO manipulation | Làm đẹp CFO | Kéo dài trả nhà cung cấp, bán khoản phải thu, vốn hóa chi phí, chọn phân loại lãi theo IFRS.
+- Warning signs: revenue | Cảnh báo doanh thu | Phải thu tăng nhanh hơn doanh thu, DSO tăng, doanh thu lệch hẳn ngành, giao dịch bất thường cuối kỳ.
+- Warning signs: inventory & cash flow | Cảnh báo tồn kho, dòng tiền | Tồn kho tăng nhanh hơn doanh thu, CFO/Net income < 1 hoặc giảm dần, chính sách vốn hóa khác ngành.
+- Other warning signs | Cảnh báo khác | Lợi nhuận quý 4 bất thường, giao dịch liên quan, quá nhiều khoản “không thường xuyên”, ban lãnh đạo chỉ nói về kế toán có lợi.
+= 11 | Financial Analysis Techniques | Kỹ thuật phân tích tài chính | 393
+# Tools | Công cụ | 399
+- Ratio analysis | Phân tích tỷ số | So theo thời gian, với đối thủ, với mục tiêu. Hạn chế: công ty đa ngành, khác chính sách kế toán, cần xét nhiều tỷ số cùng lúc.
+- Common-size analysis | Phân tích quy mô chung | Vertical: theo % doanh thu hoặc tài sản. Horizontal: theo % so với năm gốc.
+- Cross-sectional vs trend | So chéo và theo xu hướng | Cross-sectional: so công ty tại cùng thời điểm. Trend: so một công ty qua thời gian.
+- Regression | Hồi quy | Tìm quan hệ giữa các biến, ví dụ doanh thu và GDP, để dự báo.
+# Activity Ratios | Tỷ số hoạt động | 417
+- Inventory turnover / DOH | Vòng quay tồn kho | Cao là hiệu quả hoặc thiếu hàng. | COGS / Avg inventory ; DOH = 365 / turnover
+- Receivables turnover / DSO | Vòng quay phải thu | Tốc độ thu tiền. | Revenue / Avg receivables ; DSO = 365 / turnover
+- Payables turnover / days payable | Vòng quay phải trả | Tốc độ trả nhà cung cấp. | Purchases / Avg payables ; 365 / turnover
+- Working capital turnover | Vòng quay vốn lưu động | Doanh thu trên mỗi đồng vốn lưu động. | Revenue / Avg working capital
+- Total asset turnover | Vòng quay tổng tài sản | Hiệu quả dùng toàn bộ tài sản. | Revenue / Avg total assets
+# Liquidity Ratios | Tỷ số thanh khoản | 423
+- Current, quick, cash ratio | Ba hệ số thanh toán | Mức thận trọng tăng dần: current → quick (bỏ tồn kho) → cash (chỉ tiền và chứng khoán ngắn hạn).
+- Defensive interval ratio | Khoảng phòng thủ | Số ngày công ty chi trả được bằng tài sản thanh khoản nếu không có tiền vào. | (Cash + ST securities + Receivables) / Daily cash expenditures
+- Cash conversion cycle | Chu kỳ tiền mặt | Thời gian tiền bị giữ trong hoạt động. | DOH + DSO − Days payable
+# Solvency Ratios | Tỷ số đòn bẩy | 428
+- Debt-to-assets | Nợ trên tài sản | Tỷ lệ tài sản tài trợ bằng nợ vay. | Total debt / Total assets
+- Debt-to-capital | Nợ trên vốn | Tỷ trọng nợ vay trong tổng vốn (nợ cộng vốn chủ); cao thì rủi ro thanh toán lớn hơn. | Total debt / (Total debt + Equity)
+- Debt-to-equity | Nợ trên vốn chủ | Số đồng nợ vay trên mỗi đồng vốn chủ; bằng 1 tương đương debt-to-capital 50%. | Total debt / Total equity
+- Financial leverage | Đòn bẩy tài chính | Tài sản trên mỗi đồng vốn chủ. | Avg total assets / Avg total equity
+- Interest coverage | Khả năng trả lãi | Cao là an toàn hơn. | EBIT / Interest payments
+- Fixed charge coverage | Khả năng trả chi phí cố định | Tính cả tiền thuê. | (EBIT + Lease payments) / (Interest + Lease payments)
+# Profitability Ratios | Tỷ số sinh lời | 432
+- Gross / operating / net margin | Các biên lợi nhuận | Lợi nhuận ở từng cấp chia doanh thu.
+- ROA | Lợi suất trên tài sản | Có thể cộng lại Int(1 − t) để loại ảnh hưởng tài trợ. | Net income / Avg total assets
+- ROE | Lợi suất trên vốn chủ | Lợi nhuận tạo ra trên mỗi đồng vốn của cổ đông. | Net income / Avg total equity
+- Return on invested capital | Lợi suất trên vốn đầu tư | Lợi nhuận hoạt động sau thuế trên toàn bộ vốn do chủ nợ và cổ đông cấp. | EBIT × (1 − t) / Avg (Debt + Equity)
+# DuPont Analysis | Phân tích DuPont | 438
+- 3-part DuPont | DuPont 3 yếu tố | Tách ROE thành khả năng sinh lời, hiệu quả và đòn bẩy. | ROE = (NI/Rev) × (Rev/Assets) × (Assets/Equity)
+- 5-part DuPont | DuPont 5 yếu tố | Tách tiếp biên ròng thành thuế, lãi vay và biên EBIT. | ROE = (NI/EBT)(EBT/EBIT)(EBIT/Rev)(Rev/Assets)(Assets/Equity)
+# Industry Ratios & Forecasting | Tỷ số ngành và dự báo | 444
+- Industry-specific ratios | Tỷ số riêng ngành | Bán lẻ: same-store sales. Khách sạn: RevPAR, occupancy. Ngân hàng: CAR, net interest margin. Phần mềm: ARPU.
+- Sensitivity, scenario, simulation | Ba cách đánh giá bất định | Sensitivity: đổi một giả định. Scenario: đổi bộ giả định. Simulation: dùng phân phối xác suất.
+= 12 | Introduction to Financial Statement Modeling | Nhập môn mô hình tài chính | 459
+# Building a Model | Xây mô hình | 461
+- Pro forma model steps | Các bước | Doanh thu → COGS → SG&A → chi phí tài chính và thuế → dòng tiền (capex, khấu hao, vốn lưu động) → bảng cân đối → đầu vào định giá.
+- Revenue forecast | Dự báo doanh thu | Top-down (từ GDP, thị trường), bottom-up (từ sản phẩm, cửa hàng) hoặc hybrid.
+- COGS & SG&A forecast | Dự báo giá vốn, chi phí bán hàng | COGS gắn chặt với doanh thu. SG&A gồm phần cố định (văn phòng) và phần biến đổi (bán hàng).
+- Working capital forecast | Dự báo vốn lưu động | Dùng DSO, DOH, DPO kết hợp doanh thu, giá vốn dự báo.
+# Behavioral Biases | Thiên lệch của nhà phân tích | 474
+- Overconfidence | Quá tự tin | Tin quá mức vào dự báo. Khắc phục: ghi lại và so với thực tế, phân tích kịch bản.
+- Illusion of control | Ảo tưởng kiểm soát | Cho rằng mô hình càng phức tạp càng đúng. Khắc phục: chỉ giữ biến quan trọng, hỏi người có chuyên môn.
+- Conservatism (anchoring) | Bảo thủ | Cập nhật quá ít khi có tin mới. Khắc phục: rà soát định kỳ, mô hình linh hoạt.
+- Representativeness | Đại diện | Phân loại theo mẫu quen, bỏ qua tỷ lệ cơ sở (base-rate neglect). Khắc phục: xét cả base rate.
+- Confirmation bias | Thiên lệch xác nhận | Chỉ tìm thông tin ủng hộ. Khắc phục: đọc ý kiến trái chiều.
+# Competition & Inflation | Cạnh tranh và lạm phát | 480
+- Porter's Five Forces in forecasting | Năm áp lực trong dự báo | Đối thủ mới, sản phẩm thay thế, sức mạnh khách hàng, nhà cung cấp, cạnh tranh nội ngành quyết định khả năng giữ giá và biên lợi nhuận.
+- Inflation in sales | Lạm phát và doanh thu | Khả năng chuyển chi phí sang giá phụ thuộc độ co giãn cầu, cấu trúc ngành; tăng giá có thể làm giảm sản lượng.
+- Inflation in costs | Lạm phát và chi phí | Giảm tác động bằng hedge, hợp đồng dài hạn, liên kết dọc, thay nguyên liệu.
+# Forecast Horizon | Tầm dự báo | 498
+- Explicit forecast horizon | Kỳ dự báo chi tiết | Phụ thuộc thời gian nắm giữ, tính chu kỳ của ngành, yếu tố riêng và yêu cầu của nơi làm việc.
+- Normalized earnings | Lợi nhuận chuẩn hóa | Lợi nhuận ở điều kiện giữa chu kỳ, loại yếu tố bất thường; làm cơ sở cho terminal value.
+- Terminal value caution | Lưu ý giá trị cuối | Kiểm tra bội số lịch sử và điểm uốn (inflection point) khi tăng trưởng tương lai khác quá khứ.
