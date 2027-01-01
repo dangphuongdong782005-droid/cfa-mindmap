@@ -1,3 +1,6 @@
 __pycache__/
 .claude/
 desktop.ini
+
+# câu hỏi curriculum là của riêng, không đưa lên
+*cau-hoi*.json
