@@ -1,23 +1,25 @@
 # CFA Level I Mind Map
 
+**Mở sơ đồ: https://dangphuongdong782005-droid.github.io/cfa-mindmap/**
+
 Sơ đồ cây từ trái sang phải cho 10 môn CFA Level I, tất cả trong một trang. Chọn môn, rồi bấm lần lượt: bài, chủ đề, thuật ngữ. Bấm vào thuật ngữ thì định nghĩa và công thức hiện ra.
 
 | # | Môn | Tiếng Việt | Số bài | Số thuật ngữ |
 |---|---|---|---|---|
-| 1 | Quantitative Methods | Phương pháp định lượng | 11 | 148 |
-| 2 | Economics | Kinh tế học | 8 | 132 |
-| 3 | Corporate Issuers | Tổ chức phát hành doanh nghiệp | 7 | 100 |
-| 4 | Financial Statement Analysis | Phân tích báo cáo tài chính | 12 | 180 |
-| 5 | Equity Investments | Đầu tư cổ phiếu | 8 | 133 |
-| 6 | Fixed Income | Thu nhập cố định | 19 | 198 |
-| 7 | Derivatives | Phái sinh | 10 | 77 |
-| 8 | Alternative Investments | Đầu tư thay thế | 7 | 84 |
-| 9 | Portfolio Management | Quản lý danh mục | 6 | 110 |
-| 10 | Ethical and Professional Standards | Đạo đức và chuẩn mực nghề nghiệp | 5 | 63 |
+| 1 | [Quantitative Methods](https://dangphuongdong782005-droid.github.io/cfa-mindmap/#1) | Phương pháp định lượng | 11 | 148 |
+| 2 | [Economics](https://dangphuongdong782005-droid.github.io/cfa-mindmap/#2) | Kinh tế học | 8 | 132 |
+| 3 | [Corporate Issuers](https://dangphuongdong782005-droid.github.io/cfa-mindmap/#3) | Tổ chức phát hành doanh nghiệp | 7 | 100 |
+| 4 | [Financial Statement Analysis](https://dangphuongdong782005-droid.github.io/cfa-mindmap/#4) | Phân tích báo cáo tài chính | 12 | 180 |
+| 5 | [Equity Investments](https://dangphuongdong782005-droid.github.io/cfa-mindmap/#5) | Đầu tư cổ phiếu | 8 | 133 |
+| 6 | [Fixed Income](https://dangphuongdong782005-droid.github.io/cfa-mindmap/#6) | Thu nhập cố định | 19 | 198 |
+| 7 | [Derivatives](https://dangphuongdong782005-droid.github.io/cfa-mindmap/#7) | Phái sinh | 10 | 77 |
+| 8 | [Alternative Investments](https://dangphuongdong782005-droid.github.io/cfa-mindmap/#8) | Đầu tư thay thế | 7 | 84 |
+| 9 | [Portfolio Management](https://dangphuongdong782005-droid.github.io/cfa-mindmap/#9) | Quản lý danh mục | 6 | 110 |
+| 10 | [Ethical and Professional Standards](https://dangphuongdong782005-droid.github.io/cfa-mindmap/#10) | Đạo đức và chuẩn mực nghề nghiệp | 5 | 63 |
 
 ## Cách xem
 
-Tải repo về và mở `index.html` bằng trình duyệt. Trang không cần cài đặt và chạy được khi không có mạng.
+Mở https://dangphuongdong782005-droid.github.io/cfa-mindmap/ trên máy tính hoặc điện thoại. Muốn xem khi không có mạng thì tải repo về và mở `index.html`.
 
 - Kéo để di chuyển, chụm hai ngón hoặc Ctrl + lăn chuột để thu phóng.
 - Ô tìm kiếm nhận tiếng Anh và tiếng Việt, gõ không dấu cũng được.
