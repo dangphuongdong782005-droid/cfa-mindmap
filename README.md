@@ -2,7 +2,7 @@
 
 **Mở sơ đồ: https://dangphuongdong782005-droid.github.io/cfa-mindmap/**
 
-Sơ đồ cây từ trái sang phải cho 10 môn CFA Level I, tất cả trong một trang. Chọn môn, rồi bấm lần lượt: bài, chủ đề, thuật ngữ. Bấm vào thuật ngữ thì định nghĩa và công thức hiện ra.
+Sơ đồ cây từ trái sang phải cho 10 môn CFA Level I, tất cả trong một trang. Chọn môn, rồi bấm lần lượt: bài, chủ đề, thuật ngữ. Bấm vào thuật ngữ thì định nghĩa tiếng Anh, bản tiếng Việt và công thức hiện ra.
 
 | # | Môn | Tiếng Việt | Số bài | Số thuật ngữ |
 |---|---|---|---|---|
@@ -31,4 +31,4 @@ Nội dung nằm trong `content/`, mỗi môn một file. Sửa xong thì chạy
 
 ## Nguồn
 
-Bài, chủ đề và số trang theo mục lục curriculum 2026. Định nghĩa được diễn đạt lại bằng tiếng Việt để ôn nhanh, không trích nguyên văn và không thay thế curriculum. Repo không chứa sách, slide hay câu hỏi của question bank. Đây không phải sản phẩm của CFA Institute.
+Bài và chủ đề theo mục lục curriculum 2026. Định nghĩa được diễn đạt lại bằng tiếng Anh và tiếng Việt để ôn nhanh, không trích nguyên văn và không thay thế curriculum. Repo không chứa sách, slide hay câu hỏi của question bank. Đây không phải sản phẩm của CFA Institute.

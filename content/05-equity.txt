@@ -1,177 +1,177 @@
 @ 5 | Equity Investments | Đầu tư cổ phiếu | 39
 = 1 | Market Organization and Structure | Tổ chức và cấu trúc thị trường | 13
 # Financial System | Hệ thống tài chính | 14
-- Functions of the financial system | Chức năng | Giúp tiết kiệm, vay, huy động vốn cổ phần, quản trị rủi ro, trao đổi, giao dịch theo thông tin; xác định lợi suất cân bằng; phân bổ vốn hiệu quả.
-- Allocational efficiency | Hiệu quả phân bổ | Vốn chảy tới nơi sử dụng tốt nhất.
-- Information-motivated traders | Nhà giao dịch theo thông tin | Giao dịch để kiếm lợi suất vượt trội nhờ thông tin, khác nhà đầu tư thuần túy.
+- Functions of the financial system | Chức năng | Helps people save, borrow, raise equity, manage risk, exchange assets, and trade on information; determines equilibrium returns; allocates capital efficiently. | Giúp tiết kiệm, vay, huy động vốn cổ phần, quản trị rủi ro, trao đổi, giao dịch theo thông tin; xác định lợi suất cân bằng; phân bổ vốn hiệu quả.
+- Allocational efficiency | Hiệu quả phân bổ | Capital flows to its most productive uses. | Vốn chảy tới nơi sử dụng tốt nhất.
+- Information-motivated traders | Nhà giao dịch theo thông tin | Trade to earn superior returns from information, unlike pure investors. | Giao dịch để kiếm lợi suất vượt trội nhờ thông tin, khác nhà đầu tư thuần túy.
 # Assets & Contracts | Tài sản và hợp đồng | 22
-- Money vs capital markets | Thị trường tiền tệ và vốn | Money market: nợ đáo hạn ≤ 1 năm. Capital market: dài hơn 1 năm và cổ phiếu.
-- Spot vs derivative markets | Giao ngay và phái sinh | Spot giao ngay; phái sinh giao trong tương lai hoặc dựa trên tài sản cơ sở.
-- Pooled investment vehicles | Quỹ gộp | Mutual fund, ETF, ABS, hedge fund: nhà đầu tư sở hữu phần của danh mục chung.
-- Real assets | Tài sản thực | Bất động sản, máy móc, đất; thanh khoản thấp, chi phí quản lý cao, đa dạng hóa tốt.
+- Money vs capital markets | Thị trường tiền tệ và vốn | Money market: debt maturing in one year or less. Capital market: longer-term debt and equity. | Money market: nợ đáo hạn ≤ 1 năm. Capital market: dài hơn 1 năm và cổ phiếu.
+- Spot vs derivative markets | Giao ngay và phái sinh | Spot markets deliver immediately; derivatives deliver in the future or are based on an underlying asset. | Spot giao ngay; phái sinh giao trong tương lai hoặc dựa trên tài sản cơ sở.
+- Pooled investment vehicles | Quỹ gộp | Mutual funds, ETFs, ABS, hedge funds: investors own shares of a common portfolio. | Mutual fund, ETF, ABS, hedge fund: nhà đầu tư sở hữu phần của danh mục chung.
+- Real assets | Tài sản thực | Real estate, equipment, land; illiquid and costly to manage but good for diversification. | Bất động sản, máy móc, đất; thanh khoản thấp, chi phí quản lý cao, đa dạng hóa tốt.
 # Intermediaries | Trung gian tài chính | 37
-- Broker | Môi giới | Khớp lệnh thay khách, không dùng vốn của mình.
-- Dealer / market maker | Nhà tạo lập | Mua bán bằng tài khoản của mình, hưởng bid–ask spread, cung cấp thanh khoản.
-- Exchange & ATS | Sàn và hệ thống giao dịch thay thế | Exchange có chức năng quản lý thành viên; ATS, dark pool thì không.
-- Arbitrageur | Người kinh doanh chênh lệch | Mua nơi rẻ bán nơi đắt, kết nối người mua, người bán ở các thị trường khác nhau.
-- Securitizer, depository, insurance | Trung gian khác | Securitizer gom tài sản phát hành chứng khoán; ngân hàng nhận gửi và cho vay; bảo hiểm gom rủi ro, đối mặt moral hazard và adverse selection.
-- Clearinghouse & custodian | Bù trừ và lưu ký | Clearinghouse bảo đảm thanh toán, yêu cầu margin; custodian giữ tài sản hộ.
+- Broker | Môi giới | Fills orders on behalf of clients without using its own capital. | Khớp lệnh thay khách, không dùng vốn của mình.
+- Dealer / market maker | Nhà tạo lập | Buys and sells for its own account, earns the bid–ask spread, and provides liquidity. | Mua bán bằng tài khoản của mình, hưởng bid–ask spread, cung cấp thanh khoản.
+- Exchange & ATS | Sàn và hệ thống giao dịch thay thế | An exchange regulates its members; ATSs and dark pools do not. | Exchange có chức năng quản lý thành viên; ATS, dark pool thì không.
+- Arbitrageur | Người kinh doanh chênh lệch | Buys where an asset is cheap and sells where it is expensive, connecting buyers and sellers in different markets. | Mua nơi rẻ bán nơi đắt, kết nối người mua, người bán ở các thị trường khác nhau.
+- Securitizer, depository, insurance | Trung gian khác | Securitizers pool assets and issue securities; banks take deposits and lend; insurers pool risks and face moral hazard and adverse selection. | Securitizer gom tài sản phát hành chứng khoán; ngân hàng nhận gửi và cho vay; bảo hiểm gom rủi ro, đối mặt moral hazard và adverse selection.
+- Clearinghouse & custodian | Bù trừ và lưu ký | A clearinghouse guarantees settlement and requires margin; a custodian holds assets for clients. | Clearinghouse bảo đảm thanh toán, yêu cầu margin; custodian giữ tài sản hộ.
 # Positions & Leverage | Vị thế và đòn bẩy | 49
-- Long vs short position | Vị thế mua và bán | Long lời khi giá tăng, lỗ tối đa bằng vốn. Short lời khi giá giảm, lỗ có thể vô hạn, phải trả cổ tức cho người cho vay.
-- Leverage ratio | Tỷ số đòn bẩy | Giá trị vị thế gấp bao nhiêu lần vốn tự có. Ký quỹ 40% cho đòn bẩy tối đa 2,5 lần. | Giá trị tài sản / Vốn tự có = 1 / Initial margin
-- Margin return | Lợi suất mua ký quỹ | Tính trên vốn tự có, sau lãi vay và hoa hồng. | (Tiền bán − Vay − Lãi + Cổ tức − Hoa hồng − Vốn) / Vốn
-- Margin call price | Giá bị gọi ký quỹ | Giá mà tỷ lệ vốn tự có giảm xuống dưới maintenance margin. | P = P₀ × (1 − Initial margin) / (1 − Maintenance margin)
+- Long vs short position | Vị thế mua và bán | Long positions gain when prices rise and can lose no more than the amount invested. Short positions gain when prices fall, have potentially unlimited losses, and must pay dividends to the lender. | Long lời khi giá tăng, lỗ tối đa bằng vốn. Short lời khi giá giảm, lỗ có thể vô hạn, phải trả cổ tức cho người cho vay.
+- Leverage ratio | Tỷ số đòn bẩy | How many times the position's value exceeds the investor's equity. A 40% margin requirement gives maximum leverage of 2.5. | Giá trị vị thế gấp bao nhiêu lần vốn tự có. Ký quỹ 40% cho đòn bẩy tối đa 2,5 lần. | Asset value / Equity = 1 / Initial margin
+- Margin return | Lợi suất mua ký quỹ | Calculated on the investor's equity, after loan interest and commissions. | Tính trên vốn tự có, sau lãi vay và hoa hồng. | (Sale proceeds − Loan − Interest + Dividends − Commissions − Equity) / Equity
+- Margin call price | Giá bị gọi ký quỹ | The price at which the investor's equity ratio falls below the maintenance margin. | Giá mà tỷ lệ vốn tự có giảm xuống dưới maintenance margin. | P = P₀ × (1 − Initial margin) / (1 − Maintenance margin)
 # Orders | Lệnh giao dịch | 54
-- Market order | Lệnh thị trường | Khớp ngay ở giá tốt nhất có sẵn; chắc khớp, không chắc giá.
-- Limit order | Lệnh giới hạn | Chỉ khớp ở giá giới hạn hoặc tốt hơn; có thể không khớp.
-- Stop order | Lệnh dừng | Chỉ có hiệu lực khi giá chạm stop price. Stop-loss sell đặt dưới giá hiện tại để hạn chế lỗ.
-- Validity instructions | Hiệu lực lệnh | Day, GTC (tới khi hủy), IOC / fill-or-kill (khớp ngay hoặc hủy), good-on-close.
-- Hidden / iceberg order | Lệnh ẩn | Hidden: chỉ broker/sàn biết. Iceberg: chỉ hiện một phần khối lượng.
+- Market order | Lệnh thị trường | Executes immediately at the best available price; execution is certain but the price is not. | Khớp ngay ở giá tốt nhất có sẵn; chắc khớp, không chắc giá.
+- Limit order | Lệnh giới hạn | Executes only at the limit price or better; it may not be filled. | Chỉ khớp ở giá giới hạn hoặc tốt hơn; có thể không khớp.
+- Stop order | Lệnh dừng | Becomes active only when the price reaches the stop price. A stop-loss sell order is placed below the current price to limit losses. | Chỉ có hiệu lực khi giá chạm stop price. Stop-loss sell đặt dưới giá hiện tại để hạn chế lỗ.
+- Validity instructions | Hiệu lực lệnh | Day, GTC (good till cancelled), IOC / fill-or-kill (fill immediately or cancel), and good-on-close. | Day, GTC (tới khi hủy), IOC / fill-or-kill (khớp ngay hoặc hủy), good-on-close.
+- Hidden / iceberg order | Lệnh ẩn | Hidden: known only to the broker or exchange. Iceberg: shows only part of the order size. | Hidden: chỉ broker/sàn biết. Iceberg: chỉ hiện một phần khối lượng.
 # Primary & Secondary Markets | Sơ cấp và thứ cấp | 61
-- Primary market | Thị trường sơ cấp | Tổ chức phát hành bán chứng khoán mới: IPO, seasoned offering, private placement, shelf registration, rights offering.
-- Underwritten vs best efforts | Bảo lãnh và cố gắng tối đa | Underwritten: ngân hàng đầu tư cam kết mua phần ế. Best efforts: chỉ làm môi giới.
-- Secondary market | Thị trường thứ cấp | Nhà đầu tư mua bán với nhau; thanh khoản tốt giúp công ty huy động vốn dễ, rẻ hơn.
-- Call vs continuous market | Khớp định kỳ và liên tục | Call: khớp tại một số thời điểm, một giá. Continuous: khớp bất cứ lúc nào.
-- Quote-driven / order-driven / brokered | Ba cơ chế giao dịch | Quote-driven: giao dịch với dealer. Order-driven: khớp theo luật ưu tiên giá, thời gian. Brokered: môi giới tìm đối tác cho tài sản đặc thù.
+- Primary market | Thị trường sơ cấp | Issuers sell new securities: IPO, seasoned offering, private placement, shelf registration, rights offering. | Tổ chức phát hành bán chứng khoán mới: IPO, seasoned offering, private placement, shelf registration, rights offering.
+- Underwritten vs best efforts | Bảo lãnh và cố gắng tối đa | Underwritten: the investment bank commits to buy any unsold securities. Best efforts: it acts only as a broker. | Underwritten: ngân hàng đầu tư cam kết mua phần ế. Best efforts: chỉ làm môi giới.
+- Secondary market | Thị trường thứ cấp | Investors trade with one another; a liquid market lets companies raise capital more easily and cheaply. | Nhà đầu tư mua bán với nhau; thanh khoản tốt giúp công ty huy động vốn dễ, rẻ hơn.
+- Call vs continuous market | Khớp định kỳ và liên tục | Call: trades occur at set times at a single price. Continuous: trades can occur at any time. | Call: khớp tại một số thời điểm, một giá. Continuous: khớp bất cứ lúc nào.
+- Quote-driven / order-driven / brokered | Ba cơ chế giao dịch | Quote-driven: trade with dealers. Order-driven: matched by price and time priority rules. Brokered: brokers find counterparties for unique assets. | Quote-driven: giao dịch với dealer. Order-driven: khớp theo luật ưu tiên giá, thời gian. Brokered: môi giới tìm đối tác cho tài sản đặc thù.
 # Well-Functioning & Regulation | Vận hành tốt và quản lý | 70
-- Complete markets | Thị trường đầy đủ | Có sẵn các tài sản, hợp đồng cần thiết cho mục đích của người dùng.
-- Operational & informational efficiency | Hiệu quả vận hành và thông tin | Vận hành: chi phí giao dịch thấp. Thông tin: giá phản ánh giá trị cơ bản.
-- Objectives of regulation | Mục tiêu quản lý | Chống gian lận, kiểm soát đại diện, công bằng, chuẩn hóa báo cáo, ngăn khai thác thông tin nội bộ, bảo đảm vốn an toàn.
+- Complete markets | Thị trường đầy đủ | The assets and contracts that users need are available. | Có sẵn các tài sản, hợp đồng cần thiết cho mục đích của người dùng.
+- Operational & informational efficiency | Hiệu quả vận hành và thông tin | Operational: low trading costs. Informational: prices reflect fundamental value. | Vận hành: chi phí giao dịch thấp. Thông tin: giá phản ánh giá trị cơ bản.
+- Objectives of regulation | Mục tiêu quản lý | Prevent fraud, control agency problems, promote fairness, standardize reporting, prevent insider exploitation, and ensure adequate capital. | Chống gian lận, kiểm soát đại diện, công bằng, chuẩn hóa báo cáo, ngăn khai thác thông tin nội bộ, bảo đảm vốn an toàn.
 = 2 | Security Market Indexes | Chỉ số thị trường | 91
 # Index Value & Return | Giá trị và lợi suất | 92
-- Security market index | Chỉ số thị trường | Đại diện cho một thị trường, phân khúc hoặc loại tài sản, gồm các chứng khoán thành phần.
-- Price return index | Chỉ số lợi suất giá | Chỉ phản ánh thay đổi giá. | PR = (V₁ − V₀) / V₀
-- Total return index | Chỉ số lợi suất tổng | Gồm giá và thu nhập tái đầu tư; luôn ≥ price index theo thời gian.
+- Security market index | Chỉ số thị trường | Represents a market, segment, or asset class and is made up of constituent securities. | Đại diện cho một thị trường, phân khúc hoặc loại tài sản, gồm các chứng khoán thành phần.
+- Price return index | Chỉ số lợi suất giá | Reflects price changes only. | Chỉ phản ánh thay đổi giá. | PR = (V₁ − V₀) / V₀
+- Total return index | Chỉ số lợi suất tổng | Includes price changes and reinvested income; over time it is at least equal to the price index. | Gồm giá và thu nhập tái đầu tư; luôn ≥ price index theo thời gian.
 # Weighting | Cách gán trọng số | 97
-- Price weighting | Theo giá | Trọng số theo giá cổ phiếu; cổ phiếu giá cao ảnh hưởng lớn; phải chỉnh divisor khi chia tách. | Index = Σ Giá / Divisor
-- Equal weighting | Bằng nhau | Mỗi cổ phiếu cùng tỷ trọng; thiên về công ty nhỏ, phải rebalance thường xuyên.
-- Market-cap weighting | Theo vốn hóa | Trọng số theo vốn hóa; cổ phiếu tăng giá chiếm tỷ trọng lớn hơn, có tính momentum. | wᵢ = Vốn hóaᵢ / Tổng vốn hóa
-- Float-adjusted weighting | Theo vốn hóa tự do | Chỉ tính cổ phiếu sẵn sàng giao dịch với công chúng.
-- Fundamental weighting | Theo yếu tố cơ bản | Dùng doanh thu, lợi nhuận, cổ tức…; nghiêng về value và có hiệu ứng contrarian.
+- Price weighting | Theo giá | Weights depend on share price; high-priced shares have more influence, and the divisor must be adjusted for stock splits. | Trọng số theo giá cổ phiếu; cổ phiếu giá cao ảnh hưởng lớn; phải chỉnh divisor khi chia tách. | Index = Σ Prices / Divisor
+- Equal weighting | Bằng nhau | Every share has the same weight; tilts toward small companies and needs frequent rebalancing. | Mỗi cổ phiếu cùng tỷ trọng; thiên về công ty nhỏ, phải rebalance thường xuyên.
+- Market-cap weighting | Theo vốn hóa | Weights depend on market capitalization; shares that have risen gain weight, giving a momentum tilt. | Trọng số theo vốn hóa; cổ phiếu tăng giá chiếm tỷ trọng lớn hơn, có tính momentum. | wᵢ = Market capᵢ / Total market cap
+- Float-adjusted weighting | Theo vốn hóa tự do | Counts only shares available for public trading. | Chỉ tính cổ phiếu sẵn sàng giao dịch với công chúng.
+- Fundamental weighting | Theo yếu tố cơ bản | Uses revenue, earnings, dividends, and similar measures; tilts toward value and has a contrarian effect. | Dùng doanh thu, lợi nhuận, cổ tức…; nghiêng về value và có hiệu ứng contrarian.
 # Management & Uses | Quản lý và công dụng | 105
-- Rebalancing | Tái cân bằng | Điều chỉnh TRỌNG SỐ về mục tiêu; quan trọng nhất với equal-weighted.
-- Reconstitution | Tái cơ cấu | Thay đổi THÀNH PHẦN của chỉ số.
-- Uses of indexes | Công dụng | Đo tâm lý thị trường, đại diện cho lợi suất và rủi ro hệ thống, benchmark, mô hình phân bổ tài sản, cơ sở cho quỹ chỉ số.
+- Rebalancing | Tái cân bằng | Adjusts weights back to target; most important for equal-weighted indexes. | Điều chỉnh TRỌNG SỐ về mục tiêu; quan trọng nhất với equal-weighted.
+- Reconstitution | Tái cơ cấu | Changes the constituent securities of the index. | Thay đổi THÀNH PHẦN của chỉ số.
+- Uses of indexes | Công dụng | Gauge market sentiment, proxy for market return and systematic risk, act as benchmarks, support asset allocation models, and underlie index funds. | Đo tâm lý thị trường, đại diện cho lợi suất và rủi ro hệ thống, benchmark, mô hình phân bổ tài sản, cơ sở cho quỹ chỉ số.
 # Index Types | Loại chỉ số | 109
-- Equity indexes | Chỉ số cổ phiếu | Broad market, multi-market, sector, style (value/growth, quy mô).
-- Fixed-income indexes | Chỉ số trái phiếu | Khó xây, khó mô phỏng: số lượng chứng khoán lớn, kém thanh khoản, thay đổi liên tục, giá do dealer ước lượng.
-- Commodity indexes | Chỉ số hàng hóa | Dựa trên hợp đồng futures, lợi suất gồm phi rủi ro, thay đổi giá và roll yield; khác giá giao ngay.
-- REIT & hedge fund indexes | Chỉ số REIT và hedge fund | Hedge fund tự nguyện báo cáo nên chỉ số thường thiên lệch lên do survivorship bias.
+- Equity indexes | Chỉ số cổ phiếu | Broad market, multi-market, sector, and style (value/growth, size). | Broad market, multi-market, sector, style (value/growth, quy mô).
+- Fixed-income indexes | Chỉ số trái phiếu | Hard to build and replicate: many securities, low liquidity, constant turnover, and prices estimated by dealers. | Khó xây, khó mô phỏng: số lượng chứng khoán lớn, kém thanh khoản, thay đổi liên tục, giá do dealer ước lượng.
+- Commodity indexes | Chỉ số hàng hóa | Based on futures contracts; returns include the risk-free rate, price changes, and roll yield, so they differ from spot price returns. | Dựa trên hợp đồng futures, lợi suất gồm phi rủi ro, thay đổi giá và roll yield; khác giá giao ngay.
+- REIT & hedge fund indexes | Chỉ số REIT và hedge fund | Hedge funds report voluntarily, so index returns are often biased upward by survivorship bias. | Hedge fund tự nguyện báo cáo nên chỉ số thường thiên lệch lên do survivorship bias.
 = 3 | Market Efficiency | Hiệu quả thị trường | 133
 # Concept | Khái niệm | 135
-- Informationally efficient market | Thị trường hiệu quả về thông tin | Giá phản ánh nhanh và hợp lý thông tin mới; chỉ tin BẤT NGỜ mới làm giá đổi.
-- Market value vs intrinsic value | Giá thị trường và giá trị nội tại | Market value là giá đang giao dịch. Intrinsic value là giá trị khi hiểu đầy đủ đặc tính tài sản.
-- Factors affecting efficiency | Yếu tố ảnh hưởng | Nhiều người tham gia, thông tin sẵn có và ít giới hạn giao dịch (bán khống) thì hiệu quả cao hơn; chi phí giao dịch và chi phí thông tin thì cản trở.
+- Informationally efficient market | Thị trường hiệu quả về thông tin | Prices reflect new information quickly and rationally; only unexpected news moves prices. | Giá phản ánh nhanh và hợp lý thông tin mới; chỉ tin BẤT NGỜ mới làm giá đổi.
+- Market value vs intrinsic value | Giá thị trường và giá trị nội tại | Market value is the current trading price. Intrinsic value is what the asset is worth given full understanding of its characteristics. | Market value là giá đang giao dịch. Intrinsic value là giá trị khi hiểu đầy đủ đặc tính tài sản.
+- Factors affecting efficiency | Yếu tố ảnh hưởng | Many participants, available information, and few trading limits (such as on short selling) raise efficiency; transaction and information costs reduce it. | Nhiều người tham gia, thông tin sẵn có và ít giới hạn giao dịch (bán khống) thì hiệu quả cao hơn; chi phí giao dịch và chi phí thông tin thì cản trở.
 # Three Forms | Ba dạng hiệu quả | 142
-- Weak form | Dạng yếu | Giá phản ánh mọi dữ liệu THỊ TRƯỜNG quá khứ (giá, khối lượng). Phân tích kỹ thuật không tạo lợi nhuận vượt trội.
-- Semi-strong form | Dạng bán mạnh | Giá phản ánh mọi thông tin CÔNG KHAI. Cả phân tích cơ bản dựa trên tin công khai cũng không đem lại lợi nhuận vượt trội.
-- Strong form | Dạng mạnh | Giá phản ánh mọi thông tin, cả NỘI BỘ. Thực nghiệm không ủng hộ dạng này.
-- Event study | Nghiên cứu sự kiện | Kiểm định dạng bán mạnh bằng lợi suất bất thường quanh ngày công bố.
-- Implication for portfolio management | Hàm ý | Nếu hiệu quả bán mạnh, quản lý thụ động (chỉ số) tốt hơn chủ động sau chi phí. Nhà quản lý vẫn cần đa dạng hóa, phân bổ, thuế.
+- Weak form | Dạng yếu | Prices reflect all past market data (prices and volume). Technical analysis does not earn abnormal returns. | Giá phản ánh mọi dữ liệu THỊ TRƯỜNG quá khứ (giá, khối lượng). Phân tích kỹ thuật không tạo lợi nhuận vượt trội.
+- Semi-strong form | Dạng bán mạnh | Prices reflect all public information. Fundamental analysis based on public information does not earn abnormal returns either. | Giá phản ánh mọi thông tin CÔNG KHAI. Cả phân tích cơ bản dựa trên tin công khai cũng không đem lại lợi nhuận vượt trội.
+- Strong form | Dạng mạnh | Prices reflect all information, including private information. The evidence does not support this form. | Giá phản ánh mọi thông tin, cả NỘI BỘ. Thực nghiệm không ủng hộ dạng này.
+- Event study | Nghiên cứu sự kiện | Tests the semi-strong form using abnormal returns around an announcement date. | Kiểm định dạng bán mạnh bằng lợi suất bất thường quanh ngày công bố.
+- Implication for portfolio management | Hàm ý | If markets are semi-strong efficient, passive (index) management beats active management after costs. Managers still add value through diversification, allocation, and tax management. | Nếu hiệu quả bán mạnh, quản lý thụ động (chỉ số) tốt hơn chủ động sau chi phí. Nhà quản lý vẫn cần đa dạng hóa, phân bổ, thuế.
 # Anomalies | Dị thường | 149
-- January effect | Hiệu ứng tháng Giêng | Cổ phiếu, nhất là công ty nhỏ, tăng bất thường đầu tháng Một; có thể do tax-loss selling, window dressing.
-- Momentum & overreaction | Quán tính và phản ứng thái quá | Ngắn hạn thắng tiếp tục thắng; dài hạn người thua có thể vượt người thắng (đảo chiều).
-- Size & value effects | Hiệu ứng quy mô và giá trị | Cổ phiếu nhỏ và cổ phiếu P/E, P/B thấp từng có lợi suất cao hơn theo mô hình CAPM.
-- Closed-end fund discount | Chiết khấu quỹ đóng | Quỹ đóng giao dịch dưới NAV.
-- Earnings surprise | Lợi nhuận bất ngờ | Giá tiếp tục trôi theo hướng bất ngờ sau công bố.
-- IPO underpricing | IPO định giá thấp | Giá tăng mạnh ngày đầu nhưng dài hạn thường kém thị trường.
+- January effect | Hiệu ứng tháng Giêng | Shares, especially small caps, earn unusually high returns early in January; tax-loss selling and window dressing are possible reasons. | Cổ phiếu, nhất là công ty nhỏ, tăng bất thường đầu tháng Một; có thể do tax-loss selling, window dressing.
+- Momentum & overreaction | Quán tính và phản ứng thái quá | In the short run winners keep winning; in the long run past losers may outperform winners (reversal). | Ngắn hạn thắng tiếp tục thắng; dài hạn người thua có thể vượt người thắng (đảo chiều).
+- Size & value effects | Hiệu ứng quy mô và giá trị | Small-cap shares and shares with low P/E or P/B have earned higher returns than the CAPM predicts. | Cổ phiếu nhỏ và cổ phiếu P/E, P/B thấp từng có lợi suất cao hơn theo mô hình CAPM.
+- Closed-end fund discount | Chiết khấu quỹ đóng | Closed-end funds trade below their NAV. | Quỹ đóng giao dịch dưới NAV.
+- Earnings surprise | Lợi nhuận bất ngờ | Prices continue to drift in the direction of the surprise after the announcement. | Giá tiếp tục trôi theo hướng bất ngờ sau công bố.
+- IPO underpricing | IPO định giá thấp | Prices jump on the first day, but long-run performance is often below the market. | Giá tăng mạnh ngày đầu nhưng dài hạn thường kém thị trường.
 # Behavioral Finance | Tài chính hành vi | 156
-- Loss aversion | Sợ lỗ | Không thích lỗ nhiều hơn thích lãi cùng mức.
-- Herding | Bầy đàn | Giao dịch theo người khác, bỏ qua phân tích riêng.
-- Information cascade | Thác thông tin | Người thiếu thông tin bắt chước người đi trước được cho là biết nhiều hơn; có thể hợp lý.
+- Loss aversion | Sợ lỗ | People dislike losses more than they like equal gains. | Không thích lỗ nhiều hơn thích lãi cùng mức.
+- Herding | Bầy đàn | Trading with the crowd while ignoring one's own analysis. | Giao dịch theo người khác, bỏ qua phân tích riêng.
+- Information cascade | Thác thông tin | Less informed traders imitate earlier traders thought to know more; this can be rational. | Người thiếu thông tin bắt chước người đi trước được cho là biết nhiều hơn; có thể hợp lý.
 = 4 | Overview of Equity Securities | Tổng quan chứng khoán vốn | 169
 # Common Shares | Cổ phiếu thường | 175
-- Common shares | Cổ phiếu thường | Quyền sở hữu, quyền biểu quyết và quyền với phần tài sản còn lại; cổ tức không bắt buộc.
-- Statutory vs cumulative voting | Bầu theo luật và dồn phiếu | Statutory: mỗi cổ phiếu một phiếu cho mỗi vị trí. Cumulative: dồn phiếu cho một ứng viên.
-- Callable / putable common shares | Cổ phiếu thường có quyền mua/bán lại | Callable: công ty có quyền mua lại, lợi cho công ty. Putable: nhà đầu tư có quyền bán lại, lợi cho nhà đầu tư.
+- Common shares | Cổ phiếu thường | Ownership, voting rights, and a residual claim on assets; dividends are not mandatory. | Quyền sở hữu, quyền biểu quyết và quyền với phần tài sản còn lại; cổ tức không bắt buộc.
+- Statutory vs cumulative voting | Bầu theo luật và dồn phiếu | Statutory: one vote per share for each position. Cumulative: votes can be concentrated on one candidate. | Statutory: mỗi cổ phiếu một phiếu cho mỗi vị trí. Cumulative: dồn phiếu cho một ứng viên.
+- Callable / putable common shares | Cổ phiếu thường có quyền mua/bán lại | Callable: the company may buy the shares back, which benefits the company. Putable: the investor may sell them back, which benefits the investor. | Callable: công ty có quyền mua lại, lợi cho công ty. Putable: nhà đầu tư có quyền bán lại, lợi cho nhà đầu tư.
 # Preference Shares | Cổ phiếu ưu đãi | 178
-- Preference shares | Cổ phiếu ưu đãi | Ưu tiên nhận cổ tức và tài sản trước cổ phiếu thường, thường không có biểu quyết; lai giữa nợ và vốn.
-- Cumulative vs non-cumulative | Cộng dồn và không cộng dồn | Cumulative: cổ tức chưa trả được cộng dồn, phải trả trước cổ tức thường.
-- Participating | Tham gia | Được chia thêm khi lợi nhuận vượt ngưỡng hoặc khi thanh lý.
-- Convertible preference | Ưu đãi chuyển đổi | Có thể đổi thành cổ phiếu thường theo tỷ lệ định trước.
+- Preference shares | Cổ phiếu ưu đãi | Rank ahead of common shares for dividends and assets and usually carry no votes; a hybrid of debt and equity. | Ưu tiên nhận cổ tức và tài sản trước cổ phiếu thường, thường không có biểu quyết; lai giữa nợ và vốn.
+- Cumulative vs non-cumulative | Cộng dồn và không cộng dồn | Cumulative: unpaid dividends accumulate and must be paid before any common dividend. | Cumulative: cổ tức chưa trả được cộng dồn, phải trả trước cổ tức thường.
+- Participating | Tham gia | Receive an extra dividend when profits exceed a threshold, or an extra share on liquidation. | Được chia thêm khi lợi nhuận vượt ngưỡng hoặc khi thanh lý.
+- Convertible preference | Ưu đãi chuyển đổi | Can be exchanged for common shares at a preset ratio. | Có thể đổi thành cổ phiếu thường theo tỷ lệ định trước.
 # Private & Non-Domestic | Tư nhân và nước ngoài | 180
-- Private equity | Vốn cổ phần tư nhân | Venture capital, LBO, PIPE; kém thanh khoản, giá thương lượng, ít công bố nhưng tập trung dài hạn.
-- Direct investing | Đầu tư trực tiếp | Mua cổ phiếu trên sàn nước ngoài bằng ngoại tệ; chịu rủi ro tỷ giá và quy định địa phương.
-- Depository receipts (GDR, ADR) | Chứng chỉ lưu ký | Chứng khoán trên sàn nội địa đại diện cho cổ phiếu nước ngoài. Sponsored: có công ty tham gia, người giữ có biểu quyết. Unsponsored: ngân hàng lưu ký giữ quyền biểu quyết.
+- Private equity | Vốn cổ phần tư nhân | Venture capital, LBOs, PIPEs; illiquid, with negotiated prices and little disclosure, but able to focus on the long term. | Venture capital, LBO, PIPE; kém thanh khoản, giá thương lượng, ít công bố nhưng tập trung dài hạn.
+- Direct investing | Đầu tư trực tiếp | Buying shares on a foreign exchange in foreign currency; exposes the investor to currency risk and local rules. | Mua cổ phiếu trên sàn nước ngoài bằng ngoại tệ; chịu rủi ro tỷ giá và quy định địa phương.
+- Depository receipts (GDR, ADR) | Chứng chỉ lưu ký | Domestically traded securities representing foreign shares. Sponsored: the company is involved and holders can vote. Unsponsored: the depository keeps the voting rights. | Chứng khoán trên sàn nội địa đại diện cho cổ phiếu nước ngoài. Sponsored: có công ty tham gia, người giữ có biểu quyết. Unsponsored: ngân hàng lưu ký giữ quyền biểu quyết.
 # Risk, Return & Value | Rủi ro, lợi suất, giá trị | 187
-- Sources of equity return | Nguồn lợi suất | Lãi vốn, cổ tức, tái đầu tư cổ tức và tỷ giá (nếu đầu tư nước ngoài).
-- Relative risk | Rủi ro tương đối | Ưu đãi ít rủi ro hơn thường; putable ít rủi ro hơn, callable nhiều rủi ro hơn; cumulative ít rủi ro hơn non-cumulative.
-- Book vs market value of equity | Giá trị sổ sách và thị trường | Ban quản lý tác động trực tiếp tới sổ sách, chỉ gián tiếp tới thị trường. P/B cao phản ánh kỳ vọng tăng trưởng.
-- ROE vs cost of equity | ROE và chi phí vốn cổ phần | ROE là lợi suất kế toán; cost of equity là lợi suất tối thiểu nhà đầu tư yêu cầu. | ROEₜ = NIₜ / Average BVE
+- Sources of equity return | Nguồn lợi suất | Capital gains, dividends, reinvested dividends, and currency gains (for foreign investments). | Lãi vốn, cổ tức, tái đầu tư cổ tức và tỷ giá (nếu đầu tư nước ngoài).
+- Relative risk | Rủi ro tương đối | Preference shares are less risky than common; putable shares are less risky and callable more risky; cumulative is less risky than non-cumulative. | Ưu đãi ít rủi ro hơn thường; putable ít rủi ro hơn, callable nhiều rủi ro hơn; cumulative ít rủi ro hơn non-cumulative.
+- Book vs market value of equity | Giá trị sổ sách và thị trường | Management affects book value directly and market value only indirectly. A high P/B reflects growth expectations. | Ban quản lý tác động trực tiếp tới sổ sách, chỉ gián tiếp tới thị trường. P/B cao phản ánh kỳ vọng tăng trưởng.
+- ROE vs cost of equity | ROE và chi phí vốn cổ phần | ROE is an accounting return; the cost of equity is the minimum return investors require. | ROE là lợi suất kế toán; cost of equity là lợi suất tối thiểu nhà đầu tư yêu cầu. | ROEₜ = NIₜ / Average BVE
 = 5 | Company Analysis: Past and Present | Phân tích công ty: quá khứ và hiện tại | 207
 # Research Report & Business Model | Báo cáo và mô hình kinh doanh | 211
-- Company research report | Báo cáo phân tích | Khuyến nghị, tóm tắt, mô tả công ty, ngành và cạnh tranh, phân tích tài chính, dự báo, định giá, rủi ro và ESG.
-- Initial vs subsequent report | Báo cáo đầu và cập nhật | Initial coverage đầy đủ; báo cáo sau tập trung tin mới và thay đổi dự báo.
+- Company research report | Báo cáo phân tích | Recommendation, summary, company description, industry and competition, financial analysis, forecasts, valuation, risks, and ESG. | Khuyến nghị, tóm tắt, mô tả công ty, ngành và cạnh tranh, phân tích tài chính, dự báo, định giá, rủi ro và ESG.
+- Initial vs subsequent report | Báo cáo đầu và cập nhật | An initial report is comprehensive; later reports focus on news and forecast changes. | Initial coverage đầy đủ; báo cáo sau tập trung tin mới và thay đổi dự báo.
 # Revenue Analysis | Phân tích doanh thu | 227
-- Bottom-up drivers | Yếu tố từ dưới lên | Giá × lượng, theo sản phẩm, khu vực, phân khúc.
-- Top-down drivers | Yếu tố từ trên xuống | Quy mô thị trường × thị phần, hoặc tăng trưởng so với GDP.
-- Pricing power | Quyền định giá | Khả năng tăng giá mà không mất khách; phụ thuộc cấu trúc ngành và mức khác biệt sản phẩm.
+- Bottom-up drivers | Yếu tố từ dưới lên | Price × volume, by product, region, or segment. | Giá × lượng, theo sản phẩm, khu vực, phân khúc.
+- Top-down drivers | Yếu tố từ trên xuống | Market size × market share, or growth relative to GDP. | Quy mô thị trường × thị phần, hoặc tăng trưởng so với GDP.
+- Pricing power | Quyền định giá | The ability to raise prices without losing customers; depends on industry structure and product differentiation. | Khả năng tăng giá mà không mất khách; phụ thuộc cấu trúc ngành và mức khác biệt sản phẩm.
 # Profitability & Working Capital | Sinh lời và vốn lưu động | 234
-- Contribution margin | Lãi góp đơn vị | Phần mỗi sản phẩm góp để bù chi phí cố định. | Price − Variable cost per unit
-- Degree of operating leverage (DOL) | Độ bẩy hoạt động | Độ nhạy của lợi nhuận hoạt động với doanh số; cao khi chi phí cố định lớn. | DOL = %Δ Operating income / %Δ Sales
-- EBITDA & EBIT margins | Biên EBITDA, EBIT | EBITDA giúp so sánh công ty khác chính sách khấu hao.
-- Economies of scale & scope | Lợi thế quy mô và phạm vi | Scale: chi phí đơn vị giảm theo sản lượng. Scope: dùng chung nguồn lực cho nhiều sản phẩm.
+- Contribution margin | Lãi góp đơn vị | The amount each unit contributes toward covering fixed costs. | Phần mỗi sản phẩm góp để bù chi phí cố định. | Price − Variable cost per unit
+- Degree of operating leverage (DOL) | Độ bẩy hoạt động | The sensitivity of operating income to sales; high when fixed costs are large. | Độ nhạy của lợi nhuận hoạt động với doanh số; cao khi chi phí cố định lớn. | DOL = %Δ Operating income / %Δ Sales
+- EBITDA & EBIT margins | Biên EBITDA, EBIT | EBITDA helps compare companies with different depreciation policies. | EBITDA giúp so sánh công ty khác chính sách khấu hao.
+- Economies of scale & scope | Lợi thế quy mô và phạm vi | Scale: unit cost falls as output rises. Scope: resources are shared across several products. | Scale: chi phí đơn vị giảm theo sản lượng. Scope: dùng chung nguồn lực cho nhiều sản phẩm.
 # Capital | Vốn | 246
-- Sources & uses of capital | Nguồn và sử dụng vốn | Nguồn: CFO, nợ, cổ phần, bán tài sản. Dùng: capex, M&A, trả nợ, cổ tức, mua lại.
-- Degree of financial leverage (DFL) | Độ bẩy tài chính | Độ nhạy của lợi nhuận ròng với lợi nhuận hoạt động. | DFL = %Δ Net income / %Δ Operating income
-- ROIC vs WACC | So ROIC và WACC | ROIC > WACC bền vững nghĩa là đầu tư tạo giá trị.
+- Sources & uses of capital | Nguồn và sử dụng vốn | Sources: CFO, debt, equity, asset sales. Uses: capex, M&A, debt repayment, dividends, buybacks. | Nguồn: CFO, nợ, cổ phần, bán tài sản. Dùng: capex, M&A, trả nợ, cổ tức, mua lại.
+- Degree of financial leverage (DFL) | Độ bẩy tài chính | The sensitivity of net income to operating income. | Độ nhạy của lợi nhuận ròng với lợi nhuận hoạt động. | DFL = %Δ Net income / %Δ Operating income
+- ROIC vs WACC | So ROIC và WACC | ROIC persistently above WACC means that investments create value. | ROIC > WACC bền vững nghĩa là đầu tư tạo giá trị.
 = 6 | Industry and Competitive Analysis | Phân tích ngành và cạnh tranh | 255
 # Classification | Phân loại ngành | 261
-- Uses of industry analysis | Công dụng | Hiểu công ty, cải thiện dự báo, tìm cơ hội đầu tư.
-- GICS, ICB, TRBC | Hệ thống phân loại thương mại | Phân công ty theo hoạt động chính, nhiều tầng từ sector tới sub-industry.
-- Limitations | Hạn chế | Công ty đa ngành chỉ vào một nhóm, nhóm thay đổi theo thời gian, khu vực địa lý khác nhau.
-- Alternative groupings | Cách nhóm khác | Theo độ nhạy chu kỳ (cyclical, defensive), tương quan thống kê, hoặc đặc điểm như vòng đời.
+- Uses of industry analysis | Công dụng | Understand the company, improve forecasts, and find investment opportunities. | Hiểu công ty, cải thiện dự báo, tìm cơ hội đầu tư.
+- GICS, ICB, TRBC | Hệ thống phân loại thương mại | Group companies by main business activity in several tiers, from sector to sub-industry. | Phân công ty theo hoạt động chính, nhiều tầng từ sector tới sub-industry.
+- Limitations | Hạn chế | A diversified company fits in only one group, groupings change over time, and regions differ. | Công ty đa ngành chỉ vào một nhóm, nhóm thay đổi theo thời gian, khu vực địa lý khác nhau.
+- Alternative groupings | Cách nhóm khác | By cyclical sensitivity (cyclical, defensive), statistical correlation, or characteristics such as life-cycle stage. | Theo độ nhạy chu kỳ (cyclical, defensive), tương quan thống kê, hoặc đặc điểm như vòng đời.
 # Industry Survey | Khảo sát ngành | 268
-- Industry size & growth | Quy mô và tăng trưởng | Tổng doanh số năm và tốc độ tăng trưởng lịch sử; so với GDP để biết độ trưởng thành, tính chu kỳ.
-- Growth / defensive / cyclical | Kiểu tăng trưởng | Growth: tăng bất kể chu kỳ. Defensive: ổn định. Cyclical: biến động mạnh theo kinh tế.
-- Market share trends | Xu hướng thị phần | Đo mức tập trung (HHI, concentration ratio) và độ ổn định; thị phần ổn định thường ít cạnh tranh hơn.
+- Industry size & growth | Quy mô và tăng trưởng | Total annual sales and the historical growth rate; compare with GDP to judge maturity and cyclicality. | Tổng doanh số năm và tốc độ tăng trưởng lịch sử; so với GDP để biết độ trưởng thành, tính chu kỳ.
+- Growth / defensive / cyclical | Kiểu tăng trưởng | Growth: expands regardless of the cycle. Defensive: stable. Cyclical: moves strongly with the economy. | Growth: tăng bất kể chu kỳ. Defensive: ổn định. Cyclical: biến động mạnh theo kinh tế.
+- Market share trends | Xu hướng thị phần | Measure concentration (HHI, concentration ratio) and stability; stable shares usually mean less competition. | Đo mức tập trung (HHI, concentration ratio) và độ ổn định; thị phần ổn định thường ít cạnh tranh hơn.
 # Porter & PESTLE | Porter và PESTLE | 275
-- Threat of new entrants | Nguy cơ đối thủ mới | Thấp khi rào cản cao: vốn lớn, quy mô, thương hiệu, giấy phép.
-- Threat of substitutes | Nguy cơ thay thế | Cao khi khách có sản phẩm khác đáp ứng cùng nhu cầu và chi phí chuyển đổi thấp.
-- Bargaining power of customers | Sức mạnh khách hàng | Cao khi khách mua tập trung, khối lượng lớn, dễ chuyển nhà cung cấp.
-- Bargaining power of suppliers | Sức mạnh nhà cung cấp | Cao khi ít nhà cung cấp, đầu vào đặc thù, chi phí đổi cao.
-- Rivalry among competitors | Cạnh tranh nội ngành | Mạnh khi ngành phân mảnh, tăng trưởng chậm, chi phí cố định cao, sản phẩm giống nhau, khó rời ngành.
-- PESTLE | PESTLE | Political, Economic, Social, Technological, Legal, Environmental: các tác động bên ngoài tới ngành.
+- Threat of new entrants | Nguy cơ đối thủ mới | Low when barriers are high: large capital needs, scale, brands, licenses. | Thấp khi rào cản cao: vốn lớn, quy mô, thương hiệu, giấy phép.
+- Threat of substitutes | Nguy cơ thay thế | High when other products meet the same need and switching costs are low. | Cao khi khách có sản phẩm khác đáp ứng cùng nhu cầu và chi phí chuyển đổi thấp.
+- Bargaining power of customers | Sức mạnh khách hàng | High when buyers are concentrated, buy in large volumes, and can switch suppliers easily. | Cao khi khách mua tập trung, khối lượng lớn, dễ chuyển nhà cung cấp.
+- Bargaining power of suppliers | Sức mạnh nhà cung cấp | High when suppliers are few, inputs are specialized, and switching is costly. | Cao khi ít nhà cung cấp, đầu vào đặc thù, chi phí đổi cao.
+- Rivalry among competitors | Cạnh tranh nội ngành | Strong when the industry is fragmented, growth is slow, fixed costs are high, products are similar, and exit is difficult. | Mạnh khi ngành phân mảnh, tăng trưởng chậm, chi phí cố định cao, sản phẩm giống nhau, khó rời ngành.
+- PESTLE | PESTLE | Political, Economic, Social, Technological, Legal, Environmental: the external influences on an industry. | Political, Economic, Social, Technological, Legal, Environmental: các tác động bên ngoài tới ngành.
 # Competitive Strategy | Chiến lược cạnh tranh | 286
-- Cost leadership | Dẫn đầu chi phí | Chi phí thấp nhất ngành, bán giá thấp giành thị phần; cần hiệu quả, quy mô, kiểm soát chặt.
-- Differentiation | Khác biệt hóa | Sản phẩm độc đáo cho phép giá cao hơn chi phí tạo khác biệt.
-- Focus | Tập trung | Dùng chi phí hoặc khác biệt cho một phân khúc hẹp.
+- Cost leadership | Dẫn đầu chi phí | The lowest costs in the industry, with low prices to win market share; requires efficiency, scale, and tight control. | Chi phí thấp nhất ngành, bán giá thấp giành thị phần; cần hiệu quả, quy mô, kiểm soát chặt.
+- Differentiation | Khác biệt hóa | A unique product earns a price premium greater than the cost of differentiation. | Sản phẩm độc đáo cho phép giá cao hơn chi phí tạo khác biệt.
+- Focus | Tập trung | Applies cost leadership or differentiation to a narrow segment. | Dùng chi phí hoặc khác biệt cho một phân khúc hẹp.
 = 7 | Company Analysis: Forecasting | Phân tích công ty: dự báo | 295
 # Principles | Nguyên tắc | 299
-- Forecast objects | Đối tượng dự báo | Drivers, từng dòng BCTC, chỉ tiêu tổng hợp (EBITDA, FCF), và ad hoc (kiện tụng). Nên chọn thứ công bố đều.
-- Historical results approach | Theo lịch sử | Giả định quá khứ tiếp diễn; hợp với ngành ổn định, không hợp ngành chu kỳ hoặc đang đổi cấu trúc.
-- Base rates & convergence | Tỷ lệ cơ sở và hội tụ | Giả định chỉ tiêu hội tụ về trung bình ngành hoặc GDP.
-- Management guidance | Định hướng của lãnh đạo | Dùng mục tiêu công ty công bố; cần kiểm tra độ tin cậy.
-- Analyst discretion | Xét đoán của nhà phân tích | Dùng mô hình, khảo sát riêng khi ba cách kia không phù hợp.
+- Forecast objects | Đối tượng dự báo | Drivers, individual line items, summary measures (EBITDA, FCF), and ad hoc items (lawsuits). Choose items that are disclosed regularly. | Drivers, từng dòng BCTC, chỉ tiêu tổng hợp (EBITDA, FCF), và ad hoc (kiện tụng). Nên chọn thứ công bố đều.
+- Historical results approach | Theo lịch sử | Assumes the past continues; suits stable industries, not cyclical ones or those changing structurally. | Giả định quá khứ tiếp diễn; hợp với ngành ổn định, không hợp ngành chu kỳ hoặc đang đổi cấu trúc.
+- Base rates & convergence | Tỷ lệ cơ sở và hội tụ | Assumes a metric converges to the industry average or GDP growth. | Giả định chỉ tiêu hội tụ về trung bình ngành hoặc GDP.
+- Management guidance | Định hướng của lãnh đạo | Uses targets published by the company; check how reliable they have been. | Dùng mục tiêu công ty công bố; cần kiểm tra độ tin cậy.
+- Analyst discretion | Xét đoán của nhà phân tích | Uses the analyst's own models and surveys when the other three approaches do not fit. | Dùng mô hình, khảo sát riêng khi ba cách kia không phù hợp.
 # Revenue, Costs, Working Capital | Doanh thu, chi phí, vốn lưu động | 305
-- Top-down vs bottom-up revenue | Dự báo doanh thu hai hướng | Kết hợp cả hai giúp phát hiện giả định ngầm và sai sót.
-- Gross margin forecast | Dự báo biên gộp | Thường dự báo COGS theo % doanh thu, xem xét giá đầu vào, hedge, cạnh tranh.
-- SG&A forecast | Dự báo SG&A | Tách phần cố định và phần thay đổi theo doanh thu.
-- Working capital forecast | Dự báo vốn lưu động | Dùng các chỉ số ngày (DSO, DOH, DPO) với doanh thu và giá vốn dự báo.
+- Top-down vs bottom-up revenue | Dự báo doanh thu hai hướng | Using both helps reveal implicit assumptions and errors. | Kết hợp cả hai giúp phát hiện giả định ngầm và sai sót.
+- Gross margin forecast | Dự báo biên gộp | COGS is usually forecast as a percentage of revenue, taking account of input prices, hedging, and competition. | Thường dự báo COGS theo % doanh thu, xem xét giá đầu vào, hedge, cạnh tranh.
+- SG&A forecast | Dự báo SG&A | Separate the fixed part from the part that varies with revenue. | Tách phần cố định và phần thay đổi theo doanh thu.
+- Working capital forecast | Dự báo vốn lưu động | Apply days ratios (DSO, DOH, DPO) to forecast revenue and COGS. | Dùng các chỉ số ngày (DSO, DOH, DPO) với doanh thu và giá vốn dự báo.
 # Capital & Scenarios | Vốn và kịch bản | 321
-- Maintenance vs growth capex | Capex duy trì và tăng trưởng | Duy trì: thường dựa trên khấu hao cộng lạm phát. Tăng trưởng: theo chiến lược mở rộng.
-- Capital structure forecast | Dự báo cấu trúc vốn | Dựa trên tỷ lệ đòn bẩy lịch sử, mục tiêu của ban quản lý, kế hoạch capex.
-- Scenario analysis | Phân tích kịch bản | Đặt nhiều bộ giả định (cơ sở, lạc quan, bi quan) để có khoảng giá trị thay vì một con số.
+- Maintenance vs growth capex | Capex duy trì và tăng trưởng | Maintenance: usually based on depreciation plus inflation. Growth: follows the expansion strategy. | Duy trì: thường dựa trên khấu hao cộng lạm phát. Tăng trưởng: theo chiến lược mở rộng.
+- Capital structure forecast | Dự báo cấu trúc vốn | Based on historical leverage ratios, management targets, and capex plans. | Dựa trên tỷ lệ đòn bẩy lịch sử, mục tiêu của ban quản lý, kế hoạch capex.
+- Scenario analysis | Phân tích kịch bản | Sets several groups of assumptions (base, optimistic, pessimistic) to give a range of values rather than one number. | Đặt nhiều bộ giả định (cơ sở, lạc quan, bi quan) để có khoảng giá trị thay vì một con số.
 = 8 | Equity Valuation: Concepts and Basic Tools | Định giá cổ phiếu | 345
 # Value vs Price | Giá trị và giá | 347
-- Overvalued / fairly / undervalued | Đắt / hợp lý / rẻ | So giá trị nội tại ước tính với giá thị trường: giá trị > giá là undervalued. Cần đủ tin cậy vào mô hình.
-- Three model categories | Ba nhóm mô hình | Present value (DDM, FCFE), Multiplier (P/E, EV/EBITDA), Asset-based.
+- Overvalued / fairly / undervalued | Đắt / hợp lý / rẻ | Compares estimated intrinsic value with the market price: value > price means undervalued. Requires enough confidence in the model. | So giá trị nội tại ước tính với giá thị trường: giá trị > giá là undervalued. Cần đủ tin cậy vào mô hình.
+- Three model categories | Ba nhóm mô hình | Present value (DDM, FCFE), multiplier (P/E, EV/EBITDA), and asset-based. | Present value (DDM, FCFE), Multiplier (P/E, EV/EBITDA), Asset-based.
 # Dividends | Cổ tức | 351
-- Cash, extra, stock dividends | Các loại cổ tức | Tiền mặt đều đặn, đặc biệt, hoặc bằng cổ phiếu (không đổi của cải cổ đông).
-- Stock split / reverse split | Chia tách / gộp | Đổi số lượng và giá cổ phiếu, không đổi vốn hóa.
-- Share repurchase | Mua lại cổ phiếu | Trả tiền cho cổ đông bằng mua lại; linh hoạt, có thể lợi về thuế, báo hiệu cổ phiếu rẻ.
-- Dividend chronology | Trình tự cổ tức | Declaration date → Ex-dividend date → Holder-of-record date → Payment date. Mua từ ngày ex-dividend trở đi thì KHÔNG nhận cổ tức.
+- Cash, extra, stock dividends | Các loại cổ tức | Regular cash, special cash, or additional shares (which do not change shareholder wealth). | Tiền mặt đều đặn, đặc biệt, hoặc bằng cổ phiếu (không đổi của cải cổ đông).
+- Stock split / reverse split | Chia tách / gộp | Change the number and price of shares but not market capitalization. | Đổi số lượng và giá cổ phiếu, không đổi vốn hóa.
+- Share repurchase | Mua lại cổ phiếu | Returns cash to shareholders by buying back shares; flexible, possibly tax-efficient, and may signal that the shares are cheap. | Trả tiền cho cổ đông bằng mua lại; linh hoạt, có thể lợi về thuế, báo hiệu cổ phiếu rẻ.
+- Dividend chronology | Trình tự cổ tức | Declaration date → Ex-dividend date → Holder-of-record date → Payment date. Buyers on or after the ex-dividend date do not receive the dividend. | Declaration date → Ex-dividend date → Holder-of-record date → Payment date. Mua từ ngày ex-dividend trở đi thì KHÔNG nhận cổ tức.
 # Present Value Models | Mô hình giá trị hiện tại | 353
-- Dividend discount model (DDM) | Chiết khấu cổ tức | Giá trị là PV của mọi cổ tức tương lai. | V₀ = Σ Dₜ/(1+r)ᵗ + P_n/(1+r)ⁿ
-- FCFE model | Mô hình FCFE | Chiết khấu khả năng trả cổ tức; dùng khi công ty không trả hoặc cổ tức không phản ánh năng lực. | V₀ = Σ FCFEₜ/(1+r)ᵗ
-- Preferred stock valuation | Định giá cổ phiếu ưu đãi | Với loại không thu hồi, không chuyển đổi, cổ tức cố định. | V₀ = D₀ / r
-- Gordon growth model | Mô hình Gordon | Công ty ổn định, trưởng thành, g < r; rất nhạy với r và g. | V₀ = D₁ / (r − g)
-- Sustainable growth rate | Tốc độ tăng trưởng bền vững | Tăng trưởng không cần thêm vốn cổ phần. | g = b × ROE, b = 1 − payout ratio
-- Multistage DDM | DDM nhiều giai đoạn | Hai giai đoạn cho công ty tăng nhanh rồi ổn định; ba giai đoạn cho công ty trẻ: tăng trưởng, chuyển tiếp, trưởng thành.
+- Dividend discount model (DDM) | Chiết khấu cổ tức | Value is the PV of all future dividends. | Giá trị là PV của mọi cổ tức tương lai. | V₀ = Σ Dₜ/(1+r)ᵗ + P_n/(1+r)ⁿ
+- FCFE model | Mô hình FCFE | Discounts dividend-paying capacity; used when a company pays no dividends or its dividends do not reflect that capacity. | Chiết khấu khả năng trả cổ tức; dùng khi công ty không trả hoặc cổ tức không phản ánh năng lực. | V₀ = Σ FCFEₜ/(1+r)ᵗ
+- Preferred stock valuation | Định giá cổ phiếu ưu đãi | For non-callable, non-convertible preferred shares with a fixed dividend. | Với loại không thu hồi, không chuyển đổi, cổ tức cố định. | V₀ = D₀ / r
+- Gordon growth model | Mô hình Gordon | For stable, mature companies with g < r; very sensitive to r and g. | Công ty ổn định, trưởng thành, g < r; rất nhạy với r và g. | V₀ = D₁ / (r − g)
+- Sustainable growth rate | Tốc độ tăng trưởng bền vững | The growth rate achievable without issuing new equity. | Tăng trưởng không cần thêm vốn cổ phần. | g = b × ROE, b = 1 − payout ratio
+- Multistage DDM | DDM nhiều giai đoạn | Two stages suit companies that grow fast and then stabilize; three stages suit young companies: growth, transition, maturity. | Hai giai đoạn cho công ty tăng nhanh rồi ổn định; ba giai đoạn cho công ty trẻ: tăng trưởng, chuyển tiếp, trưởng thành.
 # Multiples | Bội số | 369
-- Justified forward P/E | P/E hợp lý | Từ mô hình Gordon: tăng theo tăng trưởng, giảm theo lợi suất yêu cầu. | P₀/E₁ = Payout / (r − g)
-- P/E, P/CF, P/S, P/B | Các bội số giá | P/S hữu ích khi lỗ; P/B hợp với tài chính; P/CF khó bị thao túng hơn P/E.
-- Method of comparables | So sánh tương đương | So bội số với công ty, ngành tương tự, theo law of one price.
-- EV/EBITDA | Bội số giá trị doanh nghiệp | Hợp khi so sánh công ty khác cấu trúc vốn hoặc lỗ ròng. | EV = Vốn hóa + Ưu đãi + Nợ − Tiền và đầu tư ngắn hạn
+- Justified forward P/E | P/E hợp lý | From the Gordon model: rises with growth and falls with the required return. | Từ mô hình Gordon: tăng theo tăng trưởng, giảm theo lợi suất yêu cầu. | P₀/E₁ = Payout / (r − g)
+- P/E, P/CF, P/S, P/B | Các bội số giá | P/S is useful when earnings are negative; P/B suits financial companies; P/CF is harder to manipulate than P/E. | P/S hữu ích khi lỗ; P/B hợp với tài chính; P/CF khó bị thao túng hơn P/E.
+- Method of comparables | So sánh tương đương | Compares multiples with similar companies or the industry, based on the law of one price. | So bội số với công ty, ngành tương tự, theo law of one price.
+- EV/EBITDA | Bội số giá trị doanh nghiệp | Useful for comparing companies with different capital structures or with net losses. | Hợp khi so sánh công ty khác cấu trúc vốn hoặc lỗ ròng. | EV = Market cap + Preferred + Debt − Cash and ST investments
 # Asset-Based | Dựa trên tài sản | 381
-- Asset-based valuation | Định giá theo tài sản | Giá trị = FV tài sản − FV nợ. Hợp công ty ít vô hình, nhiều tài sản ngắn hạn, hoặc sắp thanh lý; kém chính xác với công ty nhiều tài sản vô hình.
+- Asset-based valuation | Định giá theo tài sản | Value = FV of assets − FV of liabilities. Suits companies with few intangibles and many current assets, or those being liquidated; less accurate when intangibles are significant. | Giá trị = FV tài sản − FV nợ. Hợp công ty ít vô hình, nhiều tài sản ngắn hạn, hoặc sắp thanh lý; kém chính xác với công ty nhiều tài sản vô hình.

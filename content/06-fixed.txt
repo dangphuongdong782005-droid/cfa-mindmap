@@ -1,272 +1,272 @@
 @ 6 | Fixed Income | Thu nhập cố định | 47
 = 1 | Fixed-Income Instrument Features | Đặc điểm công cụ nợ | 13
 # Basic Features | Đặc điểm cơ bản | 16
-- Issuer | Tổ chức phát hành | Chính phủ, doanh nghiệp, tổ chức siêu quốc gia, SPE; quyết định rủi ro tín dụng.
-- Maturity / tenor | Ngày đáo hạn / kỳ hạn còn lại | ≤ 1 năm là money market, > 1 năm là capital market, không có đáo hạn là perpetual bond.
-- Par (face) value | Mệnh giá | Số tiền gốc người phát hành cam kết trả khi đáo hạn.
-- Coupon rate & frequency | Lãi suất coupon và tần suất | Lãi hằng năm theo % mệnh giá. Cố định, thả nổi (MRR + spread) hoặc zero-coupon.
-- Seniority | Thứ tự ưu tiên | Senior được trả trước junior (subordinated) khi vỡ nợ.
-- Contingency provisions | Điều khoản tùy chọn | Quyền chọn gắn kèm: call, put, conversion.
-- Current yield vs YTM | Lợi suất hiện hành và YTM | Current yield chỉ xét coupon; YTM là IRR khi giữ tới đáo hạn. | Current yield = Annual coupon / Price
-- Yield curve | Đường cong lợi suất | Lợi suất theo kỳ hạn của cùng người phát hành; thường dốc lên.
+- Issuer | Tổ chức phát hành | Governments, corporations, supranational organizations, and SPEs; the issuer determines the credit risk. | Chính phủ, doanh nghiệp, tổ chức siêu quốc gia, SPE; quyết định rủi ro tín dụng.
+- Maturity / tenor | Ngày đáo hạn / kỳ hạn còn lại | One year or less: money market. More than one year: capital market. No maturity: perpetual bond. | ≤ 1 năm là money market, > 1 năm là capital market, không có đáo hạn là perpetual bond.
+- Par (face) value | Mệnh giá | The principal amount the issuer promises to repay at maturity. | Số tiền gốc người phát hành cam kết trả khi đáo hạn.
+- Coupon rate & frequency | Lãi suất coupon và tần suất | Annual interest as a percentage of par. Can be fixed, floating (MRR + spread), or zero-coupon. | Lãi hằng năm theo % mệnh giá. Cố định, thả nổi (MRR + spread) hoặc zero-coupon.
+- Seniority | Thứ tự ưu tiên | Senior debt is paid before junior (subordinated) debt in a default. | Senior được trả trước junior (subordinated) khi vỡ nợ.
+- Contingency provisions | Điều khoản tùy chọn | Embedded options: call, put, and conversion. | Quyền chọn gắn kèm: call, put, conversion.
+- Current yield vs YTM | Lợi suất hiện hành và YTM | Current yield considers only the coupon; the YTM is the IRR if the bond is held to maturity. | Current yield chỉ xét coupon; YTM là IRR khi giữ tới đáo hạn. | Current yield = Annual coupon / Price
+- Yield curve | Đường cong lợi suất | Yields by maturity for the same issuer; usually upward sloping. | Lợi suất theo kỳ hạn của cùng người phát hành; thường dốc lên.
 # Indenture & Covenants | Khế ước và cam kết | 24
-- Bond indenture (trust deed) | Khế ước trái phiếu | Hợp đồng pháp lý nêu đặc điểm, nghĩa vụ, nguồn trả nợ, tài sản bảo đảm, cam kết.
-- Sources of repayment | Nguồn trả nợ | Sovereign: thuế, in tiền. Revenue bond: thu từ dự án. Secured: dòng tiền và tài sản bảo đảm. Unsecured: dòng tiền hoạt động. ABS: dòng tiền của nhóm tài sản.
-- Affirmative covenants | Cam kết khẳng định | Việc PHẢI làm: trả đúng hạn, nộp báo cáo, tuân thủ luật, cross-default, pari passu.
-- Negative covenants | Cam kết phủ định | Việc KHÔNG được làm: hạn chế nợ thêm, chia cổ tức, bán tài sản, negative pledge.
-- Incurrence test | Kiểm tra khi phát sinh | Chỉ cho hành động như vay thêm nếu đạt tỷ số tài chính nhất định.
+- Bond indenture (trust deed) | Khế ước trái phiếu | The legal contract setting out the bond's features, obligations, sources of repayment, collateral, and covenants. | Hợp đồng pháp lý nêu đặc điểm, nghĩa vụ, nguồn trả nợ, tài sản bảo đảm, cam kết.
+- Sources of repayment | Nguồn trả nợ | Sovereign: taxes and money creation. Revenue bond: project income. Secured: cash flow plus collateral. Unsecured: operating cash flow. ABS: cash flow from the asset pool. | Sovereign: thuế, in tiền. Revenue bond: thu từ dự án. Secured: dòng tiền và tài sản bảo đảm. Unsecured: dòng tiền hoạt động. ABS: dòng tiền của nhóm tài sản.
+- Affirmative covenants | Cam kết khẳng định | What the issuer must do: pay on time, file reports, comply with laws, and honor cross-default and pari passu clauses. | Việc PHẢI làm: trả đúng hạn, nộp báo cáo, tuân thủ luật, cross-default, pari passu.
+- Negative covenants | Cam kết phủ định | What the issuer must not do: limits on additional debt, dividends, and asset sales, plus the negative pledge. | Việc KHÔNG được làm: hạn chế nợ thêm, chia cổ tức, bán tài sản, negative pledge.
+- Incurrence test | Kiểm tra khi phát sinh | Allows an action such as taking on more debt only if certain financial ratios are met. | Chỉ cho hành động như vay thêm nếu đạt tỷ số tài chính nhất định.
 = 2 | Fixed-Income Cash Flows and Types | Dòng tiền và loại trái phiếu | 33
 # Cash Flow Structures | Cấu trúc dòng tiền | 36
-- Bullet bond | Trái phiếu trả gốc một lần | Trả coupon định kỳ, toàn bộ gốc khi đáo hạn.
-- Fully / partially amortizing | Trả dần toàn phần / một phần | Fully: mỗi kỳ trả đều gồm lãi và gốc, hết nợ khi đáo hạn. Partially: còn balloon payment cuối kỳ.
-- Sinking fund | Quỹ chìm | Trả bớt gốc theo lịch trước đáo hạn: giảm rủi ro tín dụng nhưng tăng rủi ro tái đầu tư.
-- Waterfall structure | Cấu trúc thác nước | Dòng tiền trả theo thứ tự các tranche, thường thấy ở ABS, MBS.
-- Floating-rate note (FRN) | Trái phiếu lãi suất thả nổi | Coupon = MRR + spread; ít rủi ro lãi suất. Có thể có cap (trần) lợi cho người phát hành, floor (sàn) lợi cho nhà đầu tư.
-- Step-up / credit-linked / PIK | Coupon thay đổi | Step-up: tăng theo lịch. Credit-linked: đổi theo xếp hạng. PIK: trả lãi bằng nợ thêm.
-- Index-linked (capital-indexed) bond | Trái phiếu gắn lạm phát | Gốc hoặc coupon điều chỉnh theo chỉ số, ví dụ TIPS điều chỉnh gốc theo CPI.
-- Zero-coupon & deferred coupon | Không coupon và hoãn coupon | Zero: bán chiết khấu, không có rủi ro tái đầu tư. Deferred: không trả coupon vài năm đầu.
+- Bullet bond | Trái phiếu trả gốc một lần | Pays periodic coupons and repays all principal at maturity. | Trả coupon định kỳ, toàn bộ gốc khi đáo hạn.
+- Fully / partially amortizing | Trả dần toàn phần / một phần | Fully: equal payments of interest and principal that retire the debt by maturity. Partially: leaves a balloon payment at the end. | Fully: mỗi kỳ trả đều gồm lãi và gốc, hết nợ khi đáo hạn. Partially: còn balloon payment cuối kỳ.
+- Sinking fund | Quỹ chìm | Repays part of the principal on a schedule before maturity: lowers credit risk but raises reinvestment risk. | Trả bớt gốc theo lịch trước đáo hạn: giảm rủi ro tín dụng nhưng tăng rủi ro tái đầu tư.
+- Waterfall structure | Cấu trúc thác nước | Cash flows are paid to tranches in order of priority; common in ABS and MBS. | Dòng tiền trả theo thứ tự các tranche, thường thấy ở ABS, MBS.
+- Floating-rate note (FRN) | Trái phiếu lãi suất thả nổi | Coupon = MRR + spread; little interest rate risk. May have a cap (benefits the issuer) or a floor (benefits the investor). | Coupon = MRR + spread; ít rủi ro lãi suất. Có thể có cap (trần) lợi cho người phát hành, floor (sàn) lợi cho nhà đầu tư.
+- Step-up / credit-linked / PIK | Coupon thay đổi | Step-up: the coupon rises on a schedule. Credit-linked: it changes with the credit rating. PIK: interest is paid with additional debt. | Step-up: tăng theo lịch. Credit-linked: đổi theo xếp hạng. PIK: trả lãi bằng nợ thêm.
+- Index-linked (capital-indexed) bond | Trái phiếu gắn lạm phát | Principal or coupons are adjusted to an index; TIPS, for example, adjust principal to the CPI. | Gốc hoặc coupon điều chỉnh theo chỉ số, ví dụ TIPS điều chỉnh gốc theo CPI.
+- Zero-coupon & deferred coupon | Không coupon và hoãn coupon | Zero: sold at a discount, with no reinvestment risk. Deferred: pays no coupons for the first few years. | Zero: bán chiết khấu, không có rủi ro tái đầu tư. Deferred: không trả coupon vài năm đầu.
 # Contingency Provisions | Điều khoản quyền chọn | 49
-- Callable bond | Trái phiếu thu hồi được | Người phát hành có quyền mua lại sớm khi lãi suất giảm; lợi suất cao hơn để bù cho nhà đầu tư. | P_callable = P_straight − Call option
-- Putable bond | Trái phiếu bán lại được | Nhà đầu tư có quyền bán lại ở giá định trước khi lãi suất tăng; lợi suất thấp hơn. | P_putable = P_straight + Put option
-- Convertible bond | Trái phiếu chuyển đổi | Đổi được thành cổ phiếu. Conversion ratio = Mệnh giá / Conversion price. | Conversion value = Giá cổ phiếu × Conversion ratio
-- CoCo bond | Trái phiếu chuyển đổi có điều kiện | TỰ ĐỘNG chuyển hoặc ghi giảm khi vốn ngân hàng xuống dưới ngưỡng.
-- Warrant | Chứng quyền | Quyền mua cổ phiếu ở giá cố định, tách khỏi trái phiếu, khiến coupon thấp hơn.
+- Callable bond | Trái phiếu thu hồi được | The issuer may redeem the bond early when rates fall; a higher yield compensates investors. | Người phát hành có quyền mua lại sớm khi lãi suất giảm; lợi suất cao hơn để bù cho nhà đầu tư. | P_callable = P_straight − Call option
+- Putable bond | Trái phiếu bán lại được | The investor may sell the bond back at a preset price when rates rise; the yield is lower. | Nhà đầu tư có quyền bán lại ở giá định trước khi lãi suất tăng; lợi suất thấp hơn. | P_putable = P_straight + Put option
+- Convertible bond | Trái phiếu chuyển đổi | Can be exchanged for shares. Conversion ratio = Par value / Conversion price. | Đổi được thành cổ phiếu. Conversion ratio = Mệnh giá / Conversion price. | Conversion value = Share price × Conversion ratio
+- CoCo bond | Trái phiếu chuyển đổi có điều kiện | Converts to equity or is written down automatically when a bank's capital falls below a trigger. | TỰ ĐỘNG chuyển hoặc ghi giảm khi vốn ngân hàng xuống dưới ngưỡng.
+- Warrant | Chứng quyền | A detachable right to buy shares at a fixed price, which allows a lower coupon. | Quyền mua cổ phiếu ở giá cố định, tách khỏi trái phiếu, khiến coupon thấp hơn.
 # Legal & Tax | Pháp lý và thuế | 54
-- Domestic, foreign, Eurobond | Nội địa, nước ngoài, Eurobond | Eurobond phát hành ngoài thẩm quyền của nước có đồng tiền ghi nợ. Foreign bond do tổ chức nước ngoài phát hành trên thị trường nội địa.
-- Original issue discount (OID) | Chiết khấu phát hành | Phần chiết khấu có thể bị đánh thuế dần như thu nhập lãi dù chưa nhận tiền.
-- Tax-exempt bonds | Trái phiếu miễn thuế | Ví dụ municipal bond ở Mỹ; lợi suất thấp hơn nhưng lãi được miễn thuế.
+- Domestic, foreign, Eurobond | Nội địa, nước ngoài, Eurobond | A Eurobond is issued outside the jurisdiction of the currency in which it is denominated. A foreign bond is sold in a domestic market by a foreign issuer. | Eurobond phát hành ngoài thẩm quyền của nước có đồng tiền ghi nợ. Foreign bond do tổ chức nước ngoài phát hành trên thị trường nội địa.
+- Original issue discount (OID) | Chiết khấu phát hành | The discount may be taxed gradually as interest income even though no cash has been received. | Phần chiết khấu có thể bị đánh thuế dần như thu nhập lãi dù chưa nhận tiền.
+- Tax-exempt bonds | Trái phiếu miễn thuế | For example, US municipal bonds; yields are lower but interest is tax-free. | Ví dụ municipal bond ở Mỹ; lợi suất thấp hơn nhưng lãi được miễn thuế.
 = 3 | Fixed-Income Issuance and Trading | Phát hành và giao dịch | 65
 # Segments | Phân khúc | 67
-- Investment grade vs high yield | Hạng đầu tư và lợi suất cao | IG: BBB−/Baa3 trở lên. HY: dưới mức đó.
-- Fallen angel | Thiên thần sa ngã | Tổ chức từng hạng đầu tư bị hạ xuống high yield.
-- Investor types | Loại nhà đầu tư | Ngân hàng trung ương, tổ chức tài chính chuộng ngắn hạn; quỹ hưu, bảo hiểm chuộng dài hạn để khớp nghĩa vụ.
+- Investment grade vs high yield | Hạng đầu tư và lợi suất cao | IG: BBB−/Baa3 or higher. HY: below that level. | IG: BBB−/Baa3 trở lên. HY: dưới mức đó.
+- Fallen angel | Thiên thần sa ngã | A formerly investment-grade issuer that has been downgraded to high yield. | Tổ chức từng hạng đầu tư bị hạ xuống high yield.
+- Investor types | Loại nhà đầu tư | Central banks and financial institutions prefer short maturities; pension funds and insurers prefer long ones to match liabilities. | Ngân hàng trung ương, tổ chức tài chính chuộng ngắn hạn; quỹ hưu, bảo hiểm chuộng dài hạn để khớp nghĩa vụ.
 # Indexes | Chỉ số | 76
-- Bond index features | Đặc điểm chỉ số trái phiếu | Nhiều chứng khoán, thay đổi thường xuyên do đáo hạn và phát hành mới; trọng số vốn hóa nên tổ chức nợ nhiều chiếm tỷ trọng lớn.
-- Aggregate vs narrow index | Chỉ số tổng hợp và hẹp | Aggregate bao trùm toàn thị trường; narrow theo ngành, kỳ hạn, xếp hạng, ESG.
+- Bond index features | Đặc điểm chỉ số trái phiếu | Many securities with frequent changes as bonds mature and are issued; value weighting gives the largest borrowers the largest weights. | Nhiều chứng khoán, thay đổi thường xuyên do đáo hạn và phát hành mới; trọng số vốn hóa nên tổ chức nợ nhiều chiếm tỷ trọng lớn.
+- Aggregate vs narrow index | Chỉ số tổng hợp và hẹp | An aggregate index covers the whole market; narrower indexes focus on sector, maturity, rating, or ESG. | Aggregate bao trùm toàn thị trường; narrow theo ngành, kỳ hạn, xếp hạng, ESG.
 # Primary & Secondary | Sơ cấp và thứ cấp | 81
-- Underwritten / best efforts / shelf / auction | Cách phát hành | Bảo lãnh, cố gắng tối đa, đăng ký một lần bán nhiều đợt, đấu thầu (chính phủ).
-- Private placement | Phát hành riêng lẻ | Bán cho số ít nhà đầu tư đủ điều kiện, ít thanh khoản.
-- OTC dealer market | Thị trường OTC | Trái phiếu chủ yếu giao dịch qua dealer; on-the-run sovereign có bid–offer hẹp nhất.
-- Distressed debt | Nợ kiệt quệ | Nợ của tổ chức gần hoặc đang phá sản, giao dịch thấp hơn nhiều so với mệnh giá.
+- Underwritten / best efforts / shelf / auction | Cách phát hành | Underwritten offering, best efforts, one registration covering several sales, and auction (governments). | Bảo lãnh, cố gắng tối đa, đăng ký một lần bán nhiều đợt, đấu thầu (chính phủ).
+- Private placement | Phát hành riêng lẻ | Sold to a small number of qualified investors and less liquid. | Bán cho số ít nhà đầu tư đủ điều kiện, ít thanh khoản.
+- OTC dealer market | Thị trường OTC | Bonds trade mainly through dealers; on-the-run sovereign bonds have the narrowest bid–offer spreads. | Trái phiếu chủ yếu giao dịch qua dealer; on-the-run sovereign có bid–offer hẹp nhất.
+- Distressed debt | Nợ kiệt quệ | Debt of issuers in or near bankruptcy, trading far below par. | Nợ của tổ chức gần hoặc đang phá sản, giao dịch thấp hơn nhiều so với mệnh giá.
 = 4 | Fixed-Income Markets for Corporate Issuers | Thị trường nợ doanh nghiệp | 89
 # Short-Term Funding | Vốn ngắn hạn | 92
-- Lines of credit | Hạn mức tín dụng | Uncommitted: ngân hàng có thể từ chối. Committed: cam kết chính thức, có phí. Revolving: nhiều năm, đáng tin nhất.
-- Secured loans & factoring | Vay có bảo đảm và bao thanh toán | Thế chấp phải thu, tồn kho. Factoring là BÁN khoản phải thu cho factor.
-- Commercial paper (CP) | Thương phiếu | Nợ ngắn hạn không bảo đảm của tổ chức tốt; rủi ro rollover nên cần backup line.
-- Bank funding | Vốn của ngân hàng | Deposits, interbank, certificates of deposit, ABCP, repo.
+- Lines of credit | Hạn mức tín dụng | Uncommitted: the bank can refuse to lend. Committed: a formal commitment with a fee. Revolving: multi-year and the most reliable. | Uncommitted: ngân hàng có thể từ chối. Committed: cam kết chính thức, có phí. Revolving: nhiều năm, đáng tin nhất.
+- Secured loans & factoring | Vay có bảo đảm và bao thanh toán | Borrowing against receivables or inventory. Factoring is the sale of receivables to a factor. | Thế chấp phải thu, tồn kho. Factoring là BÁN khoản phải thu cho factor.
+- Commercial paper (CP) | Thương phiếu | Short-term unsecured debt of strong issuers; rollover risk makes a backup credit line necessary. | Nợ ngắn hạn không bảo đảm của tổ chức tốt; rủi ro rollover nên cần backup line.
+- Bank funding | Vốn của ngân hàng | Deposits, interbank loans, certificates of deposit, ABCP, and repos. | Deposits, interbank, certificates of deposit, ABCP, repo.
 # Repos | Hợp đồng mua lại | 98
-- Repurchase agreement (repo) | Repo | Bán chứng khoán kèm cam kết mua lại giá cao hơn; bản chất là vay có tài sản bảo đảm. | Repurchase price = Purchase price × (1 + repo rate × days/360)
-- Repo rate determinants | Yếu tố của repo rate | Cao hơn khi kỳ hạn dài, tài sản bảo đảm kém hoặc không giao cho người cho vay, lãi suất khác cao.
-- Initial margin & haircut | Ký quỹ và cắt giảm | Haircut là phần giá trị bảo đảm vượt khoản vay. | Haircut = (Market price − Purchase price) / Market price
-- Reverse repo | Repo ngược | Góc nhìn của bên cho vay tiền; dùng để mượn chứng khoán bán khống hoặc đầu tư tiền ngắn hạn.
-- Repo risks | Rủi ro repo | Default, collateral, margining, legal, netting và settlement risk. Tri-party repo dùng đại lý thứ ba giảm chi phí vận hành.
+- Repurchase agreement (repo) | Repo | The sale of a security with a commitment to buy it back at a higher price; in substance a collateralized loan. | Bán chứng khoán kèm cam kết mua lại giá cao hơn; bản chất là vay có tài sản bảo đảm. | Repurchase price = Purchase price × (1 + repo rate × days/360)
+- Repo rate determinants | Yếu tố của repo rate | Higher for longer terms, when collateral is of lower quality or is not delivered to the lender, and when other rates are high. | Cao hơn khi kỳ hạn dài, tài sản bảo đảm kém hoặc không giao cho người cho vay, lãi suất khác cao.
+- Initial margin & haircut | Ký quỹ và cắt giảm | The haircut is the amount by which the collateral value exceeds the loan. | Haircut là phần giá trị bảo đảm vượt khoản vay. | Haircut = (Market price − Purchase price) / Market price
+- Reverse repo | Repo ngược | A repo from the cash lender's side; used to borrow securities for short sales or to invest cash short term. | Góc nhìn của bên cho vay tiền; dùng để mượn chứng khoán bán khống hoặc đầu tư tiền ngắn hạn.
+- Repo risks | Rủi ro repo | Default, collateral, margining, legal, and netting and settlement risk. In a tri-party repo, a third-party agent lowers operating costs. | Default, collateral, margining, legal, netting và settlement risk. Tri-party repo dùng đại lý thứ ba giảm chi phí vận hành.
 # Long-Term Debt | Nợ dài hạn | 107
-- IG vs HY issuance | Phát hành IG và HY | IG: ít covenant, kỳ hạn đa dạng, chủ yếu theo lãi suất chuẩn. HY: nhiều covenant, kỳ hạn ngắn hơn, có call, spread chiếm phần lớn lợi suất, giống cổ phiếu hơn.
-- Leveraged loans | Vay đòn bẩy | Khoản vay cho người vay hạng thấp, thường có bảo đảm, lãi suất thả nổi.
+- IG vs HY issuance | Phát hành IG và HY | IG: few covenants, varied maturities, yields driven mainly by benchmark rates. HY: more covenants, shorter maturities, call features, spread as a large share of yield, and more equity-like behavior. | IG: ít covenant, kỳ hạn đa dạng, chủ yếu theo lãi suất chuẩn. HY: nhiều covenant, kỳ hạn ngắn hơn, có call, spread chiếm phần lớn lợi suất, giống cổ phiếu hơn.
+- Leveraged loans | Vay đòn bẩy | Loans to lower-rated borrowers, usually secured and floating rate. | Khoản vay cho người vay hạng thấp, thường có bảo đảm, lãi suất thả nổi.
 = 5 | Fixed-Income Markets for Government Issuers | Thị trường nợ chính phủ | 117
 # Sovereign Debt | Nợ quốc gia | 119
-- Sovereign debt | Nợ quốc gia | Bảo đảm bằng quyền thu thuế; thường không có tài sản bảo đảm. Ở nước phát triển được coi gần như phi rủi ro vỡ nợ.
-- Developed vs emerging market sovereigns | Nước phát triển và mới nổi | Phát triển: kinh tế đa dạng, đồng tiền dự trữ. Mới nổi: phụ thuộc hàng hóa, hay vay bằng ngoại tệ nên rủi ro tỷ giá.
-- Maturity distribution | Phân bổ kỳ hạn | Chính phủ phát hành nhiều kỳ hạn để giảm rủi ro rollover và tạo lãi suất chuẩn.
+- Sovereign debt | Nợ quốc gia | Backed by the power to tax; usually unsecured. In developed countries it is regarded as nearly free of default risk. | Bảo đảm bằng quyền thu thuế; thường không có tài sản bảo đảm. Ở nước phát triển được coi gần như phi rủi ro vỡ nợ.
+- Developed vs emerging market sovereigns | Nước phát triển và mới nổi | Developed: diversified economies and reserve currencies. Emerging: reliant on commodities and often borrowing in foreign currency, which adds currency risk. | Phát triển: kinh tế đa dạng, đồng tiền dự trữ. Mới nổi: phụ thuộc hàng hóa, hay vay bằng ngoại tệ nên rủi ro tỷ giá.
+- Maturity distribution | Phân bổ kỳ hạn | Governments issue across maturities to reduce rollover risk and provide benchmark rates. | Chính phủ phát hành nhiều kỳ hạn để giảm rủi ro rollover và tạo lãi suất chuẩn.
 # Issuance & Trading | Phát hành và giao dịch | 126
-- Auction: competitive vs noncompetitive bid | Đấu thầu | Competitive: ghi mức giá, có thể không trúng. Noncompetitive: chấp nhận giá trúng thầu, luôn được phân bổ.
-- Single-price vs multiple-price | Một giá và nhiều giá | Một giá: mọi người trúng trả cùng giá. Nhiều giá: trả theo giá mình đặt.
-- Primary dealer | Đại lý sơ cấp | Tổ chức buộc tham gia đấu thầu và tạo lập thị trường.
-- On-the-run | Trái phiếu mới nhất | Đợt phát hành gần nhất, thanh khoản cao nhất, làm benchmark.
+- Auction: competitive vs noncompetitive bid | Đấu thầu | Competitive: the bidder states a price and may not be filled. Noncompetitive: the bidder accepts the auction price and is always filled. | Competitive: ghi mức giá, có thể không trúng. Noncompetitive: chấp nhận giá trúng thầu, luôn được phân bổ.
+- Single-price vs multiple-price | Một giá và nhiều giá | Single-price: all winning bidders pay the same price. Multiple-price: each pays its own bid price. | Một giá: mọi người trúng trả cùng giá. Nhiều giá: trả theo giá mình đặt.
+- Primary dealer | Đại lý sơ cấp | An institution required to bid at auctions and make markets. | Tổ chức buộc tham gia đấu thầu và tạo lập thị trường.
+- On-the-run | Trái phiếu mới nhất | The most recent issue, the most liquid, and the one used as the benchmark. | Đợt phát hành gần nhất, thanh khoản cao nhất, làm benchmark.
 # Non-Sovereign | Phi quốc gia | 130
-- Agency (quasi-government) bonds | Trái phiếu cơ quan bán chính phủ | Phát hành cho mục đích cụ thể, có bảo đảm ngầm hoặc rõ của chính phủ.
-- General obligation vs revenue bonds | GO và revenue bond | GO: trả bằng thuế chung của địa phương. Revenue: trả bằng thu từ dự án, rủi ro cao hơn.
-- Supranational bonds | Trái phiếu siêu quốc gia | World Bank, IMF…; chất lượng tín dụng cao nhờ các nước thành viên.
+- Agency (quasi-government) bonds | Trái phiếu cơ quan bán chính phủ | Issued for a specific purpose with an implicit or explicit government guarantee. | Phát hành cho mục đích cụ thể, có bảo đảm ngầm hoặc rõ của chính phủ.
+- General obligation vs revenue bonds | GO và revenue bond | GO: repaid from general local taxes. Revenue: repaid from project income, with higher risk. | GO: trả bằng thuế chung của địa phương. Revenue: trả bằng thu từ dự án, rủi ro cao hơn.
+- Supranational bonds | Trái phiếu siêu quốc gia | World Bank, IMF, and others; high credit quality thanks to support from member countries. | World Bank, IMF…; chất lượng tín dụng cao nhờ các nước thành viên.
 = 6 | Fixed-Income Bond Valuation: Prices and Yields | Định giá: giá và lợi suất | 137
 # Bond Pricing | Định giá trái phiếu | 141
-- Price with market discount rate | Giá theo lãi suất chiết khấu | PV của coupon và gốc theo lợi suất yêu cầu. | PV = Σ PMT/(1+r)ᵗ + FV/(1+r)ᴺ
-- Premium / par / discount | Trên mệnh giá / bằng / dưới | Coupon > YTM: premium. Coupon = YTM: par. Coupon < YTM: discount.
-- Yield-to-maturity | Lợi suất đáo hạn | IRR của dòng tiền. Nhà đầu tư chỉ đạt YTM nếu giữ tới đáo hạn, không vỡ nợ và tái đầu tư coupon ở YTM.
-- Full (dirty) price | Giá đầy đủ | Giá người mua thực trả, gồm lãi tích lũy. | PV_Full = PV × (1 + r)^(t/T) = Flat + AI
-- Flat (clean) price | Giá yết | Giá được yết, không gồm lãi tích lũy, tránh hiểu nhầm giá tăng mỗi ngày.
-- Accrued interest | Lãi tích lũy | Phần coupon thuộc về người bán. | AI = (t/T) × PMT ; 30/360 hoặc actual/actual
+- Price with market discount rate | Giá theo lãi suất chiết khấu | The PV of coupons and principal at the required yield. | PV của coupon và gốc theo lợi suất yêu cầu. | PV = Σ PMT/(1+r)ᵗ + FV/(1+r)ᴺ
+- Premium / par / discount | Trên mệnh giá / bằng / dưới | Coupon > YTM: premium. Coupon = YTM: par. Coupon < YTM: discount. | Coupon > YTM: premium. Coupon = YTM: par. Coupon < YTM: discount.
+- Yield-to-maturity | Lợi suất đáo hạn | The IRR of the cash flows. Investors earn it only if they hold to maturity, there is no default, and coupons are reinvested at the YTM. | IRR của dòng tiền. Nhà đầu tư chỉ đạt YTM nếu giữ tới đáo hạn, không vỡ nợ và tái đầu tư coupon ở YTM.
+- Full (dirty) price | Giá đầy đủ | The price the buyer actually pays, including accrued interest. | Giá người mua thực trả, gồm lãi tích lũy. | PV_Full = PV × (1 + r)^(t/T) = Flat + AI
+- Flat (clean) price | Giá yết | The quoted price, excluding accrued interest, so that prices do not misleadingly appear to rise each day. | Giá được yết, không gồm lãi tích lũy, tránh hiểu nhầm giá tăng mỗi ngày.
+- Accrued interest | Lãi tích lũy | The part of the next coupon that belongs to the seller. | Phần coupon thuộc về người bán. | AI = (t/T) × PMT ; 30/360 or actual/actual
 # Price–Yield Relationships | Quan hệ giá và lợi suất | 153
-- Inverse relationship | Nghịch chiều | Giá giảm khi lợi suất tăng.
-- Convexity effect | Hiệu ứng lồi | Cùng mức thay đổi lợi suất, giá tăng nhiều hơn giá giảm.
-- Coupon effect | Hiệu ứng coupon | Coupon thấp thì % thay đổi giá lớn hơn.
-- Maturity effect | Hiệu ứng kỳ hạn | Kỳ hạn dài thì % thay đổi giá lớn hơn (ngoại lệ hiếm: coupon thấp, chiết khấu, rất dài hạn).
-- Constant-yield price trajectory (pull to par) | Kéo về mệnh giá | Lợi suất không đổi thì giá tiến dần về mệnh giá khi gần đáo hạn.
+- Inverse relationship | Nghịch chiều | Price falls when yield rises. | Giá giảm khi lợi suất tăng.
+- Convexity effect | Hiệu ứng lồi | For the same change in yield, price rises by more than it falls. | Cùng mức thay đổi lợi suất, giá tăng nhiều hơn giá giảm.
+- Coupon effect | Hiệu ứng coupon | The lower the coupon, the larger the percentage price change. | Coupon thấp thì % thay đổi giá lớn hơn.
+- Maturity effect | Hiệu ứng kỳ hạn | The longer the maturity, the larger the percentage price change (a rare exception: very long-term, low-coupon discount bonds). | Kỳ hạn dài thì % thay đổi giá lớn hơn (ngoại lệ hiếm: coupon thấp, chiết khấu, rất dài hạn).
+- Constant-yield price trajectory (pull to par) | Kéo về mệnh giá | With an unchanged yield, the price moves toward par as maturity approaches. | Lợi suất không đổi thì giá tiến dần về mệnh giá khi gần đáo hạn.
 # Matrix Pricing | Định giá ma trận | 158
-- Matrix pricing | Định giá ma trận | Ước lượng lợi suất trái phiếu ít giao dịch bằng nội suy tuyến tính từ trái phiếu tương tự về kỳ hạn, tín dụng.
+- Matrix pricing | Định giá ma trận | Estimates the yield on a thinly traded bond by linear interpolation from bonds with similar maturity and credit quality. | Ước lượng lợi suất trái phiếu ít giao dịch bằng nội suy tuyến tính từ trái phiếu tương tự về kỳ hạn, tín dụng.
 = 7 | Yield and Yield Spread Measures for Fixed-Rate Bonds | Lợi suất và chênh lệch: lãi cố định | 167
 # Annualized Yields | Lợi suất quy năm | 170
-- Periodicity | Số kỳ ghép lãi | Số lần trả lãi mỗi năm; phải đưa về cùng periodicity trước khi so sánh. | (1 + APR_m/m)^m = (1 + APR_n/n)^n
-- Effective annual rate | Lãi suất hiệu dụng năm | Lợi suất với một kỳ ghép lãi mỗi năm.
-- Semiannual bond equivalent yield | Lợi suất tương đương nửa năm | Lợi suất nửa năm nhân 2.
+- Periodicity | Số kỳ ghép lãi | The number of compounding periods per year; convert yields to the same periodicity before comparing them. | Số lần trả lãi mỗi năm; phải đưa về cùng periodicity trước khi so sánh. | (1 + APR_m/m)^m = (1 + APR_n/n)^n
+- Effective annual rate | Lãi suất hiệu dụng năm | The yield with one compounding period per year. | Lợi suất với một kỳ ghép lãi mỗi năm.
+- Semiannual bond equivalent yield | Lợi suất tương đương nửa năm | The semiannual yield multiplied by 2. | Lợi suất nửa năm nhân 2.
 # Other Yield Measures | Thước đo khác | 175
-- Street convention vs true yield | Quy ước thị trường và lợi suất thực | Street: bỏ qua ngày nghỉ. True yield tính ngày trả thực nên ≤ street.
-- Government equivalent yield | Lợi suất tương đương chính phủ | Chuyển lợi suất từ 30/360 sang actual/actual.
-- Simple yield | Lợi suất đơn | Coupon cộng phân bổ đường thẳng phần chiết khấu/premium, chia flat price.
-- Yield-to-call / yield-to-worst | Lợi suất tới thu hồi / thấp nhất | YTW là mức thấp nhất trong các YTC và YTM; thước đo thận trọng cho callable bond.
-- Option-adjusted yield | Lợi suất điều chỉnh quyền chọn | Cộng giá trị quyền call vào giá rồi tính lại YTM; thấp hơn YTM của callable bond.
+- Street convention vs true yield | Quy ước thị trường và lợi suất thực | Street convention ignores weekends and holidays. The true yield uses actual payment dates, so it is never higher. | Street: bỏ qua ngày nghỉ. True yield tính ngày trả thực nên ≤ street.
+- Government equivalent yield | Lợi suất tương đương chính phủ | Converts a yield from a 30/360 to an actual/actual day count. | Chuyển lợi suất từ 30/360 sang actual/actual.
+- Simple yield | Lợi suất đơn | The coupon plus the straight-line amortized share of the discount or premium, divided by the flat price. | Coupon cộng phân bổ đường thẳng phần chiết khấu/premium, chia flat price.
+- Yield-to-call / yield-to-worst | Lợi suất tới thu hồi / thấp nhất | YTW is the lowest of the yields-to-call and the YTM; a conservative measure for callable bonds. | YTW là mức thấp nhất trong các YTC và YTM; thước đo thận trọng cho callable bond.
+- Option-adjusted yield | Lợi suất điều chỉnh quyền chọn | Adds the value of the call option to the price and recalculates the yield; lower than the callable bond's YTM. | Cộng giá trị quyền call vào giá rồi tính lại YTM; thấp hơn YTM của callable bond.
 # Yield Spreads | Chênh lệch lợi suất | 183
-- Benchmark vs spread | Chuẩn và chênh lệch | Benchmark phản ánh yếu tố vĩ mô; spread phản ánh yếu tố riêng: tín dụng, thanh khoản, thuế.
-- G-spread | G-spread | Chênh lệch YTM so với trái phiếu CHÍNH PHỦ (thực hoặc nội suy) cùng kỳ hạn.
-- I-spread | I-spread | Chênh lệch so với lãi suất SWAP cùng kỳ hạn.
-- Z-spread | Z-spread | Mức cộng không đổi vào MỌI spot rate để PV bằng giá thị trường. | PV = Σ PMT/(1 + zₜ + Z)ᵗ + FV/(1 + z_N + Z)ᴺ
-- Option-adjusted spread (OAS) | OAS | Z-spread đã trừ giá trị quyền chọn; dùng để so sánh trái phiếu có quyền chọn. | OAS = Z-spread − Option value (bps/năm)
+- Benchmark vs spread | Chuẩn và chênh lệch | The benchmark reflects macroeconomic factors; the spread reflects issuer-specific ones: credit, liquidity, and tax. | Benchmark phản ánh yếu tố vĩ mô; spread phản ánh yếu tố riêng: tín dụng, thanh khoản, thuế.
+- G-spread | G-spread | The YTM spread over an actual or interpolated government bond of the same maturity. | Chênh lệch YTM so với trái phiếu CHÍNH PHỦ (thực hoặc nội suy) cùng kỳ hạn.
+- I-spread | I-spread | The yield spread over the swap rate of the same maturity. | Chênh lệch so với lãi suất SWAP cùng kỳ hạn.
+- Z-spread | Z-spread | The constant spread added to every spot rate that makes the PV equal the market price. | Mức cộng không đổi vào MỌI spot rate để PV bằng giá thị trường. | PV = Σ PMT/(1 + zₜ + Z)ᵗ + FV/(1 + z_N + Z)ᴺ
+- Option-adjusted spread (OAS) | OAS | The Z-spread minus the value of the embedded option; used to compare bonds with options. | Z-spread đã trừ giá trị quyền chọn; dùng để so sánh trái phiếu có quyền chọn. | OAS = Z-spread − Option value (bps/year)
 = 8 | Yield and Yield Spread Measures for Floating-Rate Instruments | Lợi suất: lãi thả nổi | 197
 # Floating-Rate Notes | FRN | 200
-- Market reference rate (MRR) | Lãi suất tham chiếu | Lãi suất làm cơ sở cho coupon, ví dụ SOFR; đặt lại định kỳ.
-- Quoted margin | Biên yết | Mức cộng cố định trên MRR theo hợp đồng.
-- Discount (required) margin | Biên yêu cầu | Mức cộng mà thị trường đòi để FRN có giá bằng mệnh giá tại ngày đặt lại.
-- Price vs par of FRN | Giá FRN so với mệnh giá | Quoted = discount margin: par. Quoted < discount: dưới mệnh giá (tín dụng xấu đi). Quoted > discount: trên mệnh giá.
+- Market reference rate (MRR) | Lãi suất tham chiếu | The rate on which the coupon is based, such as SOFR; reset periodically. | Lãi suất làm cơ sở cho coupon, ví dụ SOFR; đặt lại định kỳ.
+- Quoted margin | Biên yết | The fixed spread over the MRR set in the contract. | Mức cộng cố định trên MRR theo hợp đồng.
+- Discount (required) margin | Biên yêu cầu | The spread the market requires for the FRN to be priced at par on a reset date. | Mức cộng mà thị trường đòi để FRN có giá bằng mệnh giá tại ngày đặt lại.
+- Price vs par of FRN | Giá FRN so với mệnh giá | Quoted = discount margin: at par. Quoted < discount: below par (credit has weakened). Quoted > discount: above par. | Quoted = discount margin: par. Quoted < discount: dưới mệnh giá (tín dụng xấu đi). Quoted > discount: trên mệnh giá.
 # Money Market Yields | Lợi suất thị trường tiền tệ | 207
-- Money market conventions | Quy ước | Lãi suất năm nhưng KHÔNG ghép lãi; năm 360 hoặc 365 ngày; yết discount hoặc add-on.
-- Discount rate basis | Yết theo chiết khấu | T-bill, CP. Đánh giá thấp lợi suất thật vì chia cho FV. | PV = FV × (1 − Days/Year × DR)
-- Add-on rate basis | Yết theo cộng thêm | CD, repo, MRR. | PV = FV / (1 + Days/Year × AOR)
-- Bond equivalent yield (BEY) | Lợi suất tương đương trái phiếu | Lợi suất add-on theo năm 365 ngày, dùng so sánh các công cụ.
+- Money market conventions | Quy ước | Annualized but not compounded; 360- or 365-day year; quoted on a discount or add-on basis. | Lãi suất năm nhưng KHÔNG ghép lãi; năm 360 hoặc 365 ngày; yết discount hoặc add-on.
+- Discount rate basis | Yết theo chiết khấu | T-bills, CP. Understates the true return because it divides by FV. | T-bill, CP. Đánh giá thấp lợi suất thật vì chia cho FV. | PV = FV × (1 − Days/Year × DR)
+- Add-on rate basis | Yết theo cộng thêm | CDs, repos, MRR. | CD, repo, MRR. | PV = FV / (1 + Days/Year × AOR)
+- Bond equivalent yield (BEY) | Lợi suất tương đương trái phiếu | An add-on yield on a 365-day year, used to compare instruments. | Lợi suất add-on theo năm 365 ngày, dùng so sánh các công cụ.
 = 9 | The Term Structure of Interest Rates: Spot, Par, and Forward Curves | Cấu trúc kỳ hạn | 221
 # Spot Rates | Lãi suất giao ngay | 224
-- Term structure | Cấu trúc kỳ hạn | Quan hệ giữa lãi suất và kỳ hạn của trái phiếu cùng rủi ro, thanh khoản, thuế.
-- Spot rate (zero rate) | Lãi suất giao ngay | YTM của trái phiếu zero-coupon chính phủ theo từng kỳ hạn.
-- Pricing with spot rates | Định giá bằng spot | Chiết khấu từng dòng tiền theo spot rate tương ứng; cho giá không arbitrage. | PV = PMT/(1+z₁) + PMT/(1+z₂)² + … + (PMT+FV)/(1+z_N)ᴺ
+- Term structure | Cấu trúc kỳ hạn | The relationship between interest rates and maturity for bonds with the same risk, liquidity, and tax treatment. | Quan hệ giữa lãi suất và kỳ hạn của trái phiếu cùng rủi ro, thanh khoản, thuế.
+- Spot rate (zero rate) | Lãi suất giao ngay | The YTM on a zero-coupon government bond for each maturity. | YTM của trái phiếu zero-coupon chính phủ theo từng kỳ hạn.
+- Pricing with spot rates | Định giá bằng spot | Discounts each cash flow at the spot rate for its maturity; gives a no-arbitrage price. | Chiết khấu từng dòng tiền theo spot rate tương ứng; cho giá không arbitrage. | PV = PMT/(1+z₁) + PMT/(1+z₂)² + … + (PMT+FV)/(1+z_N)ᴺ
 # Par & Forward Rates | Lãi suất par và kỳ hạn | 231
-- Par rate | Lãi suất par | YTM (và coupon) khiến trái phiếu có giá đúng bằng mệnh giá với đường spot hiện tại. | PMT = [100 − DF_N × 100] / Σ DFₜ
-- Forward rate (2y1y) | Lãi suất kỳ hạn | Lãi suất thỏa thuận hôm nay cho khoản vay tương lai. 2y1y là lãi suất 1 năm, bắt đầu sau 2 năm.
-- Implied forward rate | Lãi suất kỳ hạn hàm ý | Lãi suất hòa vốn giữa đầu tư dài hạn và ngắn rồi tái đầu tư. | (1 + z_A)^A × (1 + IFR_{A,B−A})^(B−A) = (1 + z_B)^B
-- Spot from forwards | Spot từ forward | Spot là trung bình nhân của các forward. | (1 + z₃)³ = (1 + 0y1y)(1 + 1y1y)(1 + 2y1y)
+- Par rate | Lãi suất par | The YTM (and coupon) at which a bond would be priced exactly at par given the current spot curve. | YTM (và coupon) khiến trái phiếu có giá đúng bằng mệnh giá với đường spot hiện tại. | PMT = [100 − DF_N × 100] / Σ DFₜ
+- Forward rate (2y1y) | Lãi suất kỳ hạn | A rate agreed today for a future loan. 2y1y is the one-year rate starting in two years. | Lãi suất thỏa thuận hôm nay cho khoản vay tương lai. 2y1y là lãi suất 1 năm, bắt đầu sau 2 năm.
+- Implied forward rate | Lãi suất kỳ hạn hàm ý | The breakeven rate between a longer investment and a shorter one that is reinvested. | Lãi suất hòa vốn giữa đầu tư dài hạn và ngắn rồi tái đầu tư. | (1 + z_A)^A × (1 + IFR_{A,B−A})^(B−A) = (1 + z_B)^B
+- Spot from forwards | Spot từ forward | A spot rate is the geometric average of forward rates. | Spot là trung bình nhân của các forward. | (1 + z₃)³ = (1 + 0y1y)(1 + 1y1y)(1 + 2y1y)
 # Curve Relationships | Quan hệ các đường cong | 238
-- Upward-sloping curve | Đường dốc lên | Forward > Spot > Par (par chỉ thấp hơn spot một chút).
-- Downward-sloping (inverted) | Đường dốc xuống | Forward < Spot < Par.
-- Flat curve | Đường phẳng | Ba đường bằng nhau.
+- Upward-sloping curve | Đường dốc lên | Forward > Spot > Par (par is only slightly below spot). | Forward > Spot > Par (par chỉ thấp hơn spot một chút).
+- Downward-sloping (inverted) | Đường dốc xuống | Forward < Spot < Par. | Forward < Spot < Par.
+- Flat curve | Đường phẳng | All three curves are the same. | Ba đường bằng nhau.
 = 10 | Interest Rate Risk and Return | Rủi ro lãi suất và lợi suất | 249
 # Sources of Return | Nguồn lợi suất | 253
-- Three sources | Ba nguồn | Coupon và gốc đúng hạn, tái đầu tư coupon, lãi/lỗ vốn khi bán trước hạn.
-- Horizon yield | Lợi suất kỳ nắm giữ | IRR giữa tổng lợi nhuận (coupon tái đầu tư + giá bán) và giá mua. | r = (Total return / Purchase price)^(1/T) − 1
-- Carrying value & capital gains | Giá trị ghi sổ và lãi vốn | Lãi vốn so với đường giá YTM không đổi; bán đúng trên đường đó thì không có lãi/lỗ vốn.
+- Three sources | Ba nguồn | Timely coupons and principal, reinvestment of coupons, and capital gains or losses on a sale before maturity. | Coupon và gốc đúng hạn, tái đầu tư coupon, lãi/lỗ vốn khi bán trước hạn.
+- Horizon yield | Lợi suất kỳ nắm giữ | The IRR between the total return (reinvested coupons + sale price) and the purchase price. | IRR giữa tổng lợi nhuận (coupon tái đầu tư + giá bán) và giá mua. | r = (Total return / Purchase price)^(1/T) − 1
+- Carrying value & capital gains | Giá trị ghi sổ và lãi vốn | Capital gains are measured against the constant-yield price trajectory; selling at a price on it gives no capital gain or loss. | Lãi vốn so với đường giá YTM không đổi; bán đúng trên đường đó thì không có lãi/lỗ vốn.
 # Horizon & Risk | Kỳ đầu tư và rủi ro | 259
-- Reinvestment risk | Rủi ro tái đầu tư | Lãi suất giảm làm thu từ tái đầu tư giảm; chi phối khi kỳ đầu tư DÀI.
-- Market price risk | Rủi ro giá | Lãi suất tăng làm giá bán giảm; chi phối khi kỳ đầu tư NGẮN.
-- Duration gap | Khe hở duration | Dương: rủi ro lãi suất tăng. Âm: rủi ro lãi suất giảm. Bằng 0: hai rủi ro bù nhau. | Duration gap = Macaulay duration − Investment horizon
+- Reinvestment risk | Rủi ro tái đầu tư | Falling rates reduce income from reinvestment; this dominates for long investment horizons. | Lãi suất giảm làm thu từ tái đầu tư giảm; chi phối khi kỳ đầu tư DÀI.
+- Market price risk | Rủi ro giá | Rising rates lower the sale price; this dominates for short investment horizons. | Lãi suất tăng làm giá bán giảm; chi phối khi kỳ đầu tư NGẮN.
+- Duration gap | Khe hở duration | Positive: exposed to rising rates. Negative: exposed to falling rates. Zero: the two risks offset each other. | Dương: rủi ro lãi suất tăng. Âm: rủi ro lãi suất giảm. Bằng 0: hai rủi ro bù nhau. | Duration gap = Macaulay duration − Investment horizon
 # Macaulay Duration | Duration Macaulay | 265
-- Macaulay duration | Duration Macaulay | Thời gian bình quân nhận dòng tiền, trọng số theo PV; là kỳ đầu tư làm rủi ro giá và tái đầu tư triệt tiêu. | MacDur = Σ t × PV(CFₜ) / Price
+- Macaulay duration | Duration Macaulay | The PV-weighted average time to receive the cash flows; the investment horizon at which price risk and reinvestment risk offset each other. | Thời gian bình quân nhận dòng tiền, trọng số theo PV; là kỳ đầu tư làm rủi ro giá và tái đầu tư triệt tiêu. | MacDur = Σ t × PV(CFₜ) / Price
 = 11 | Yield-Based Bond Duration Measures and Properties | Duration theo lợi suất | 277
 # Modified Duration | Duration điều chỉnh | 280
-- Modified duration | Modified duration | % thay đổi giá khi YTM đổi 1%. | ModDur = MacDur / (1 + r) ; %ΔPV ≈ −ModDur × ΔYield
-- Approximate modified duration | Ước lượng ModDur | Tính lại giá khi lợi suất tăng, giảm một lượng. | (PV₋ − PV₊) / (2 × ΔYield × PV₀)
+- Modified duration | Modified duration | The percentage price change for a 1% change in YTM. | % thay đổi giá khi YTM đổi 1%. | ModDur = MacDur / (1 + r) ; %ΔPV ≈ −ModDur × ΔYield
+- Approximate modified duration | Ước lượng ModDur | Reprices the bond after raising and lowering the yield by a set amount. | Tính lại giá khi lợi suất tăng, giảm một lượng. | (PV₋ − PV₊) / (2 × ΔYield × PV₀)
 # Money Duration & PVBP | Duration theo tiền | 291
-- Money duration | Duration theo tiền | Thay đổi giá tính bằng TIỀN. | MoneyDur = ModDur × PV_Full ; ΔPV ≈ −MoneyDur × ΔYield
-- Price value of a basis point (PVBP) | Giá trị 1 điểm cơ bản | Thay đổi giá khi lợi suất đổi 1 bp. | PVBP = (PV₋ − PV₊) / 2
-- Zero-coupon & perpetual duration | Duration đặc biệt | Zero: MacDur = kỳ hạn. Perpetuity: MacDur = (1 + r)/r.
-- FRN duration | Duration của FRN | Rất thấp, xấp xỉ thời gian tới lần đặt lại coupon kế tiếp.
+- Money duration | Duration theo tiền | The price change measured in units of currency. | Thay đổi giá tính bằng TIỀN. | MoneyDur = ModDur × PV_Full ; ΔPV ≈ −MoneyDur × ΔYield
+- Price value of a basis point (PVBP) | Giá trị 1 điểm cơ bản | The price change for a 1 bp change in yield. | Thay đổi giá khi lợi suất đổi 1 bp. | PVBP = (PV₋ − PV₊) / 2
+- Zero-coupon & perpetual duration | Duration đặc biệt | Zero: MacDur = maturity. Perpetuity: MacDur = (1 + r)/r. | Zero: MacDur = kỳ hạn. Perpetuity: MacDur = (1 + r)/r.
+- FRN duration | Duration của FRN | Very low, approximately the time to the next coupon reset. | Rất thấp, xấp xỉ thời gian tới lần đặt lại coupon kế tiếp.
 # Properties | Tính chất | 298
-- Maturity | Theo kỳ hạn | Kỳ hạn dài hơn thường duration cao hơn.
-- Coupon rate | Theo coupon | Coupon cao hơn thì duration thấp hơn.
-- Yield level | Theo lợi suất | YTM cao hơn thì duration thấp hơn.
-- Time within coupon period | Trong kỳ coupon | Duration giảm dần rồi nhảy lên sau khi trả coupon.
+- Maturity | Theo kỳ hạn | A longer maturity usually means higher duration. | Kỳ hạn dài hơn thường duration cao hơn.
+- Coupon rate | Theo coupon | A higher coupon means lower duration. | Coupon cao hơn thì duration thấp hơn.
+- Yield level | Theo lợi suất | A higher YTM means lower duration. | YTM cao hơn thì duration thấp hơn.
+- Time within coupon period | Trong kỳ coupon | Duration declines steadily and then jumps after a coupon is paid. | Duration giảm dần rồi nhảy lên sau khi trả coupon.
 = 12 | Yield-Based Bond Convexity and Portfolio Properties | Convexity và danh mục | 307
 # Convexity | Độ lồi | 311
-- Convexity | Độ lồi | Hiệu ứng bậc hai, bắt phần cong của quan hệ giá và lợi suất mà duration bỏ sót. Lồi cao có lợi cho nhà đầu tư.
-- Approximate convexity | Ước lượng convexity | Tính từ ba mức giá: hiện tại, khi lợi suất giảm và khi lợi suất tăng cùng một lượng. | (PV₋ + PV₊ − 2PV₀) / [(ΔYield)² × PV₀]
-- Drivers of convexity | Yếu tố của convexity | Tăng khi kỳ hạn dài, coupon thấp, lợi suất thấp, và khi dòng tiền PHÂN TÁN hơn với cùng duration.
+- Convexity | Độ lồi | A second-order effect that captures the curvature of the price–yield relationship that duration misses. Higher convexity benefits the investor. | Hiệu ứng bậc hai, bắt phần cong của quan hệ giá và lợi suất mà duration bỏ sót. Lồi cao có lợi cho nhà đầu tư.
+- Approximate convexity | Ước lượng convexity | Calculated from three prices: the current price and the prices after equal decreases and increases in yield. | Tính từ ba mức giá: hiện tại, khi lợi suất giảm và khi lợi suất tăng cùng một lượng. | (PV₋ + PV₊ − 2PV₀) / [(ΔYield)² × PV₀]
+- Drivers of convexity | Yếu tố của convexity | Rises with longer maturity, lower coupon, lower yield, and more dispersed cash flows for the same duration. | Tăng khi kỳ hạn dài, coupon thấp, lợi suất thấp, và khi dòng tiền PHÂN TÁN hơn với cùng duration.
 # Price Change | Thay đổi giá | 317
-- Duration + convexity estimate | Ước lượng đầy đủ | Convexity adjustment luôn dương với trái phiếu thường. | %ΔPV ≈ −ModDur × ΔY + ½ × Convexity × (ΔY)²
-- Money convexity | Convexity theo tiền | Hiệu ứng bậc hai tính bằng tiền, bằng convexity nhân với giá đầy đủ của vị thế. | ΔPV ≈ −MoneyDur × ΔY + ½ × MoneyCon × (ΔY)²
+- Duration + convexity estimate | Ước lượng đầy đủ | The convexity adjustment is always positive for option-free bonds. | Convexity adjustment luôn dương với trái phiếu thường. | %ΔPV ≈ −ModDur × ΔY + ½ × Convexity × (ΔY)²
+- Money convexity | Convexity theo tiền | The second-order effect in currency units, equal to convexity times the full price of the position. | Hiệu ứng bậc hai tính bằng tiền, bằng convexity nhân với giá đầy đủ của vị thế. | ΔPV ≈ −MoneyDur × ΔY + ½ × MoneyCon × (ΔY)²
 # Portfolio | Danh mục | 321
-- Portfolio duration / convexity | Duration, convexity danh mục | Cách thực hành: bình quân gia quyền theo giá trị thị trường của từng trái phiếu.
-- Limitation | Hạn chế | Giả định đường cong lợi suất dịch chuyển SONG SONG, mọi lợi suất đổi cùng mức.
+- Portfolio duration / convexity | Duration, convexity danh mục | In practice, the average of the individual bonds' statistics weighted by market value. | Cách thực hành: bình quân gia quyền theo giá trị thị trường của từng trái phiếu.
+- Limitation | Hạn chế | Assumes a parallel shift in the yield curve, with all yields changing by the same amount. | Giả định đường cong lợi suất dịch chuyển SONG SONG, mọi lợi suất đổi cùng mức.
 = 13 | Curve-Based and Empirical Fixed-Income Risk Measures | Rủi ro theo đường cong và thực nghiệm | 331
 # Effective Measures | Thước đo hiệu dụng | 335
-- Effective duration | Duration hiệu dụng | Độ nhạy theo thay đổi song song của ĐƯỜNG CONG CHUẨN; cần cho trái phiếu có quyền chọn vì dòng tiền không chắc. | EffDur = (PV₋ − PV₊) / (2 × ΔCurve × PV₀)
-- Effective convexity | Convexity hiệu dụng | Callable có thể có convexity ÂM khi lãi suất thấp; putable luôn dương. | (PV₋ + PV₊ − 2PV₀) / [(ΔCurve)² × PV₀]
-- Callable vs putable behavior | Hành vi callable và putable | Callable: lãi suất giảm thì giá bị chặn, duration giảm. Putable: lãi suất tăng thì giá được đỡ, duration giảm.
+- Effective duration | Duration hiệu dụng | Sensitivity to a parallel shift in the benchmark curve; needed for bonds with embedded options because their cash flows are uncertain. | Độ nhạy theo thay đổi song song của ĐƯỜNG CONG CHUẨN; cần cho trái phiếu có quyền chọn vì dòng tiền không chắc. | EffDur = (PV₋ − PV₊) / (2 × ΔCurve × PV₀)
+- Effective convexity | Convexity hiệu dụng | Callable bonds can have negative convexity when rates are low; putable bonds always have positive convexity. | Callable có thể có convexity ÂM khi lãi suất thấp; putable luôn dương. | (PV₋ + PV₊ − 2PV₀) / [(ΔCurve)² × PV₀]
+- Callable vs putable behavior | Hành vi callable và putable | Callable: when rates fall, the price is capped and duration declines. Putable: when rates rise, the price is supported and duration declines. | Callable: lãi suất giảm thì giá bị chặn, duration giảm. Putable: lãi suất tăng thì giá được đỡ, duration giảm.
 # Key Rate & Empirical | Key rate và thực nghiệm | 343
-- Key rate duration | Duration theo điểm kỳ hạn | Độ nhạy với thay đổi lãi suất ở MỘT kỳ hạn cụ thể; đo rủi ro đường cong đổi hình dạng (shaping risk). Tổng key rate = effective duration.
-- Analytical vs empirical duration | Duration lý thuyết và thực nghiệm | Analytical: theo công thức. Empirical: ước lượng từ dữ liệu, tính cả tương quan giữa lợi suất chuẩn và spread.
-- Flight to quality | Chạy về tài sản an toàn | Khi khủng hoảng, lợi suất chuẩn giảm còn spread tăng, nên empirical duration của trái phiếu rủi ro THẤP hơn analytical.
+- Key rate duration | Duration theo điểm kỳ hạn | Sensitivity to a change in the rate at one specific maturity; measures the risk of a change in the curve's shape (shaping risk). Key rate durations sum to effective duration. | Độ nhạy với thay đổi lãi suất ở MỘT kỳ hạn cụ thể; đo rủi ro đường cong đổi hình dạng (shaping risk). Tổng key rate = effective duration.
+- Analytical vs empirical duration | Duration lý thuyết và thực nghiệm | Analytical: derived from formulas. Empirical: estimated from data, capturing the correlation between benchmark yields and spreads. | Analytical: theo công thức. Empirical: ước lượng từ dữ liệu, tính cả tương quan giữa lợi suất chuẩn và spread.
+- Flight to quality | Chạy về tài sản an toàn | In a crisis, benchmark yields fall while spreads widen, so the empirical duration of risky bonds is lower than their analytical duration. | Khi khủng hoảng, lợi suất chuẩn giảm còn spread tăng, nên empirical duration của trái phiếu rủi ro THẤP hơn analytical.
 = 14 | Credit Risk | Rủi ro tín dụng | 355
 # Sources & Measurement | Nguồn và đo lường | 358
-- Credit risk | Rủi ro tín dụng | Rủi ro tổn thất do người vay không trả đủ, đúng hạn.
-- 5 Cs of credit | 5C tín dụng | Capacity, Capital, Collateral, Covenants, Character.
-- Probability of default (POD) | Xác suất vỡ nợ | Khả năng người vay không trả được trong một kỳ.
-- Loss given default (LGD) | Tổn thất khi vỡ nợ | Phần mất khi vỡ nợ. | LGD = 1 − Recovery rate (RR)
-- Expected loss (EL) | Tổn thất kỳ vọng | Mức mất trung bình dự kiến trong kỳ, kết hợp khả năng vỡ nợ và mức độ mất khi vỡ nợ. | EL = POD × LGD
-- Credit spread rule | Quy tắc spread | Spread công bằng xấp xỉ tổn thất kỳ vọng; spread cao hơn thì nhà đầu tư được bù thêm. | Credit spread ≈ POD × LGD
+- Credit risk | Rủi ro tín dụng | The risk of loss because a borrower fails to pay in full and on time. | Rủi ro tổn thất do người vay không trả đủ, đúng hạn.
+- 5 Cs of credit | 5C tín dụng | Capacity, Capital, Collateral, Covenants, Character. | Capacity, Capital, Collateral, Covenants, Character.
+- Probability of default (POD) | Xác suất vỡ nợ | The likelihood that the borrower fails to pay within a period. | Khả năng người vay không trả được trong một kỳ.
+- Loss given default (LGD) | Tổn thất khi vỡ nợ | The share lost if a default occurs. | Phần mất khi vỡ nợ. | LGD = 1 − Recovery rate (RR)
+- Expected loss (EL) | Tổn thất kỳ vọng | The average loss expected over a period, combining the likelihood of default with the loss if it happens. | Mức mất trung bình dự kiến trong kỳ, kết hợp khả năng vỡ nợ và mức độ mất khi vỡ nợ. | EL = POD × LGD
+- Credit spread rule | Quy tắc spread | A fair spread is approximately equal to the expected loss; a higher spread provides extra compensation. | Spread công bằng xấp xỉ tổn thất kỳ vọng; spread cao hơn thì nhà đầu tư được bù thêm. | Credit spread ≈ POD × LGD
 # Credit Ratings | Xếp hạng tín dụng | 369
-- Credit rating agencies | Tổ chức xếp hạng | Moody's, S&P, Fitch; đánh giá độ tin cậy tương đối của tổ chức và đợt phát hành.
-- Limitations of ratings | Hạn chế | Chậm hơn thị trường, khó đánh giá rủi ro khó lường (kiện tụng, sáp nhập), có thể khác nhau hoặc sai.
+- Credit rating agencies | Tổ chức xếp hạng | Moody's, S&P, Fitch; assess the relative creditworthiness of issuers and issues. | Moody's, S&P, Fitch; đánh giá độ tin cậy tương đối của tổ chức và đợt phát hành.
+- Limitations of ratings | Hạn chế | Lag the market, struggle with hard-to-predict risks (litigation, mergers), and may disagree or be wrong. | Chậm hơn thị trường, khó đánh giá rủi ro khó lường (kiện tụng, sáp nhập), có thể khác nhau hoặc sai.
 # Spread Factors | Yếu tố của spread | 375
-- Macroeconomic factors | Vĩ mô | Spread hẹp khi mở rộng, giãn khi suy thoái; HY biến động mạnh hơn IG.
-- Market factors | Thị trường | Thanh khoản, năng lực của dealer, cung trái phiếu mới; spread gồm phần tín dụng và phần thanh khoản.
-- Issuer-specific factors | Riêng tổ chức | Lợi nhuận, đòn bẩy, khả năng trả nợ so với nhóm.
-- Price impact of spread change | Tác động giá của spread | Spread giãn làm giá trái phiếu giảm, spread hẹp làm giá tăng; ước lượng bằng duration và convexity. | %ΔPV ≈ −AnnModDur × ΔSpread + ½ × AnnConvexity × (ΔSpread)²
+- Macroeconomic factors | Vĩ mô | Spreads narrow in expansions and widen in recessions; HY spreads move more than IG spreads. | Spread hẹp khi mở rộng, giãn khi suy thoái; HY biến động mạnh hơn IG.
+- Market factors | Thị trường | Liquidity, dealer capacity, and new bond supply; spreads contain a credit and a liquidity component. | Thanh khoản, năng lực của dealer, cung trái phiếu mới; spread gồm phần tín dụng và phần thanh khoản.
+- Issuer-specific factors | Riêng tổ chức | Profitability, leverage, and debt-servicing ability relative to peers. | Lợi nhuận, đòn bẩy, khả năng trả nợ so với nhóm.
+- Price impact of spread change | Tác động giá của spread | Wider spreads lower bond prices and narrower spreads raise them; estimated with duration and convexity. | Spread giãn làm giá trái phiếu giảm, spread hẹp làm giá tăng; ước lượng bằng duration và convexity. | %ΔPV ≈ −AnnModDur × ΔSpread + ½ × AnnConvexity × (ΔSpread)²
 = 15 | Credit Analysis for Government Issuers | Phân tích tín dụng chính phủ | 393
 # Sovereign | Quốc gia | 396
-- Ability & willingness to pay | Khả năng và thiện chí trả | Nhà nước có miễn trừ chủ quyền nên chủ nợ khó cưỡng chế; thiện chí rất quan trọng.
-- Qualitative factors | Yếu tố định tính | Thể chế và chính sách, linh hoạt tài khóa, hiệu quả tiền tệ, linh hoạt kinh tế, vị thế đối ngoại (đồng tiền dự trữ).
-- Quantitative factors | Yếu tố định lượng | Nợ/GDP, lãi/thu ngân sách, tăng trưởng và biến động GDP, dự trữ ngoại hối/GDP, nợ nước ngoài ngắn hạn.
+- Ability & willingness to pay | Khả năng và thiện chí trả | Governments have sovereign immunity, so creditors can hardly force payment; willingness to pay matters a great deal. | Nhà nước có miễn trừ chủ quyền nên chủ nợ khó cưỡng chế; thiện chí rất quan trọng.
+- Qualitative factors | Yếu tố định tính | Institutions and policy, fiscal flexibility, monetary effectiveness, economic flexibility, and external status (reserve currency). | Thể chế và chính sách, linh hoạt tài khóa, hiệu quả tiền tệ, linh hoạt kinh tế, vị thế đối ngoại (đồng tiền dự trữ).
+- Quantitative factors | Yếu tố định lượng | Debt/GDP, interest/revenue, GDP growth and volatility, FX reserves/GDP, and short-term external debt. | Nợ/GDP, lãi/thu ngân sách, tăng trưởng và biến động GDP, dự trữ ngoại hối/GDP, nợ nước ngoài ngắn hạn.
 # Non-Sovereign | Phi quốc gia | 409
-- Agencies, development banks, supranationals | Cơ quan, ngân hàng phát triển, siêu quốc gia | Xếp hạng thường gần với quốc gia bảo trợ hoặc nhờ cam kết của nhiều nước.
-- General obligation analysis | Phân tích GO bond | Xem cơ sở thuế, kinh tế địa phương, nợ, nghĩa vụ hưu trí.
-- Revenue bond analysis (DSCR) | Phân tích revenue bond | Giống phân tích doanh nghiệp; chỉ tiêu chính là tỷ lệ bao phủ nợ. | DSCR = Thu ròng dự án / Nghĩa vụ trả nợ
+- Agencies, development banks, supranationals | Cơ quan, ngân hàng phát triển, siêu quốc gia | Ratings are usually close to the sponsoring sovereign's or rest on the commitment of many countries. | Xếp hạng thường gần với quốc gia bảo trợ hoặc nhờ cam kết của nhiều nước.
+- General obligation analysis | Phân tích GO bond | Consider the tax base, the local economy, debt, and pension obligations. | Xem cơ sở thuế, kinh tế địa phương, nợ, nghĩa vụ hưu trí.
+- Revenue bond analysis (DSCR) | Phân tích revenue bond | Similar to corporate analysis; the key measure is the debt service coverage ratio. | Giống phân tích doanh nghiệp; chỉ tiêu chính là tỷ lệ bao phủ nợ. | DSCR = Net project revenue / Debt service
 = 16 | Credit Analysis for Corporate Issuers | Phân tích tín dụng doanh nghiệp | 421
 # Qualitative | Định tính | 424
-- Business model, industry, competition | Mô hình, ngành, cạnh tranh | Cầu ổn định, biên tốt, vị thế mạnh thì rủi ro thấp.
-- Business, macro, industry risk | Các rủi ro kinh doanh | Doanh thu biến động, chu kỳ kinh tế, thay đổi cấu trúc ngành.
-- Corporate governance | Quản trị | Lịch sử trả nợ, covenant, kế toán tích cực, vi phạm thuế là dấu hiệu.
+- Business model, industry, competition | Mô hình, ngành, cạnh tranh | Stable demand, good margins, and a strong position mean lower risk. | Cầu ổn định, biên tốt, vị thế mạnh thì rủi ro thấp.
+- Business, macro, industry risk | Các rủi ro kinh doanh | Volatile revenue, economic cycles, and structural changes in the industry. | Doanh thu biến động, chu kỳ kinh tế, thay đổi cấu trúc ngành.
+- Corporate governance | Quản trị | Watch the repayment record, covenants, aggressive accounting, and tax violations. | Lịch sử trả nợ, covenant, kế toán tích cực, vi phạm thuế là dấu hiệu.
 # Credit Ratios | Tỷ số tín dụng | 431
-- Profitability | Sinh lời | EBIT margin cao, ổn định thì tốt. | Operating income / Revenue
-- Coverage | Bao phủ lãi | Lợi nhuận hoạt động gấp bao nhiêu lần chi phí lãi; cao thì tín dụng tốt hơn. | EBIT / Interest expense (hoặc EBITDA)
-- Leverage | Đòn bẩy | So nợ với lợi nhuận hoặc dòng tiền. Debt/EBITDA thấp, FFO/Debt và RCF/Net debt cao là tốt. | Debt / EBITDA ; RCF / Net debt ; FFO / Debt
+- Profitability | Sinh lời | A high and stable EBIT margin is favorable. | EBIT margin cao, ổn định thì tốt. | Operating income / Revenue
+- Coverage | Bao phủ lãi | How many times operating income covers interest expense; higher means better credit quality. | Lợi nhuận hoạt động gấp bao nhiêu lần chi phí lãi; cao thì tín dụng tốt hơn. | EBIT / Interest expense (or EBITDA)
+- Leverage | Đòn bẩy | Compares debt with earnings or cash flow. Low Debt/EBITDA and high FFO/Debt and RCF/Net debt are favorable. | So nợ với lợi nhuận hoặc dòng tiền. Debt/EBITDA thấp, FFO/Debt và RCF/Net debt cao là tốt. | Debt / EBITDA ; RCF / Net debt ; FFO / Debt
 # Seniority & Recovery | Ưu tiên và thu hồi | 438
-- Priority of claims | Thứ tự thanh toán | First lien → second lien → senior unsecured → senior subordinated → subordinated → junior subordinated.
-- Secured vs unsecured | Có và không bảo đảm | Secured có quyền trên tài sản thế chấp; unsecured có quyền chung trên phần còn lại.
-- Recovery rate | Tỷ lệ thu hồi | Cao hơn với nợ ưu tiên cao; khác nhau theo ngành và chu kỳ. Absolute priority không phải lúc nào cũng được tôn trọng.
-- Issuer vs issue rating | Xếp hạng tổ chức và đợt phát hành | Issuer rating theo nợ senior unsecured; issue rating có thể chênh bậc (notching).
-- Structural subordination | Phụ thuộc cấu trúc | Nợ của công ty mẹ đứng sau nợ của công ty con đối với tài sản của công ty con.
-- Cross-default | Vỡ nợ chéo | Vỡ nợ một khoản kích hoạt vỡ nợ các khoản khác, nên xác suất vỡ nợ như nhau.
+- Priority of claims | Thứ tự thanh toán | First lien → second lien → senior unsecured → senior subordinated → subordinated → junior subordinated. | First lien → second lien → senior unsecured → senior subordinated → subordinated → junior subordinated.
+- Secured vs unsecured | Có và không bảo đảm | Secured debt has a claim on collateral; unsecured debt has a general claim on what remains. | Secured có quyền trên tài sản thế chấp; unsecured có quyền chung trên phần còn lại.
+- Recovery rate | Tỷ lệ thu hồi | Higher for more senior debt; varies by industry and cycle. Absolute priority is not always followed. | Cao hơn với nợ ưu tiên cao; khác nhau theo ngành và chu kỳ. Absolute priority không phải lúc nào cũng được tôn trọng.
+- Issuer vs issue rating | Xếp hạng tổ chức và đợt phát hành | The issuer rating applies to senior unsecured debt; an issue rating may be higher or lower (notching). | Issuer rating theo nợ senior unsecured; issue rating có thể chênh bậc (notching).
+- Structural subordination | Phụ thuộc cấu trúc | Parent company debt ranks behind subsidiary debt in claims on the subsidiary's assets. | Nợ của công ty mẹ đứng sau nợ của công ty con đối với tài sản của công ty con.
+- Cross-default | Vỡ nợ chéo | Default on one obligation triggers default on the others, so they all have the same probability of default. | Vỡ nợ một khoản kích hoạt vỡ nợ các khoản khác, nên xác suất vỡ nợ như nhau.
 = 17 | Fixed-Income Securitization | Chứng khoán hóa | 453
 # Benefits | Lợi ích | 456
-- Securitization | Chứng khoán hóa | Gom khoản vay, khoản phải thu, chuyển cho SPE để phát hành chứng khoán được trả bằng dòng tiền của nhóm đó.
-- Issuer benefits | Lợi ích bên phát hành | Giải phóng vốn, tăng cho vay, thu phí, giảm vốn yêu cầu.
-- Investor benefits | Lợi ích nhà đầu tư | Tiếp cận tài sản vốn khó mua trực tiếp, chọn mức rủi ro và kỳ hạn theo tranche.
-- Economic benefits | Lợi ích nền kinh tế | Giảm chi phí vốn, tăng thanh khoản, hiệu quả thị trường. Mặt trái: rủi ro lan truyền nếu lạm dụng.
+- Securitization | Chứng khoán hóa | Pools loans or receivables and transfers them to an SPE, which issues securities repaid from the pool's cash flows. | Gom khoản vay, khoản phải thu, chuyển cho SPE để phát hành chứng khoán được trả bằng dòng tiền của nhóm đó.
+- Issuer benefits | Lợi ích bên phát hành | Frees up capital, increases lending, earns fees, and lowers capital requirements. | Giải phóng vốn, tăng cho vay, thu phí, giảm vốn yêu cầu.
+- Investor benefits | Lợi ích nhà đầu tư | Access to assets that are hard to buy directly, with a choice of risk and maturity by tranche. | Tiếp cận tài sản vốn khó mua trực tiếp, chọn mức rủi ro và kỳ hạn theo tranche.
+- Economic benefits | Lợi ích nền kinh tế | Lower funding costs, more liquidity, and market efficiency. The downside is the spread of risk if it is misused. | Giảm chi phí vốn, tăng thanh khoản, hiệu quả thị trường. Mặt trái: rủi ro lan truyền nếu lạm dụng.
 # Process & Parties | Quy trình và các bên | 462
-- Originator / depositor | Bên khởi tạo | Cho vay ban đầu và bán tài sản cho SPE.
-- Special purpose entity (SPE) | Pháp nhân mục đích riêng | Mua tài sản, phát hành ABS; cách ly phá sản (bankruptcy remote) với bên bán.
-- Servicer | Bên quản lý khoản vay | Thu tiền, xử lý nợ quá hạn.
-- Trustee | Người ủy thác | Giữ tài sản, giám sát tuân thủ, bảo vệ nhà đầu tư.
+- Originator / depositor | Bên khởi tạo | Makes the original loans and sells the assets to the SPE. | Cho vay ban đầu và bán tài sản cho SPE.
+- Special purpose entity (SPE) | Pháp nhân mục đích riêng | Buys the assets and issues the ABS; it is bankruptcy remote from the seller. | Mua tài sản, phát hành ABS; cách ly phá sản (bankruptcy remote) với bên bán.
+- Servicer | Bên quản lý khoản vay | Collects payments and handles delinquent loans. | Thu tiền, xử lý nợ quá hạn.
+- Trustee | Người ủy thác | Holds the assets, monitors compliance, and protects investors. | Giữ tài sản, giám sát tuân thủ, bảo vệ nhà đầu tư.
 = 18 | Asset-Backed Security (ABS) Instrument and Market Features | Chứng khoán bảo đảm bằng tài sản | 475
 # Covered Bonds | Trái phiếu được bảo đảm | 478
-- Covered bond | Trái phiếu được bảo đảm | Nợ cấp cao của ngân hàng, tài sản bảo đảm (cover pool) vẫn trên BẢNG CÂN ĐỐI ngân hàng; nhà đầu tư có dual recourse nên rủi ro thấp hơn ABS.
-- Hard / soft bullet, pass-through | Cơ chế đáo hạn | Hard: trễ trả là vỡ nợ. Soft: cho gia hạn. Conditional pass-through: chuyển sang trả theo dòng tiền.
+- Covered bond | Trái phiếu được bảo đảm | Senior bank debt whose collateral (the cover pool) stays on the bank's balance sheet; investors have dual recourse, so risk is lower than for ABS. | Nợ cấp cao của ngân hàng, tài sản bảo đảm (cover pool) vẫn trên BẢNG CÂN ĐỐI ngân hàng; nhà đầu tư có dual recourse nên rủi ro thấp hơn ABS.
+- Hard / soft bullet, pass-through | Cơ chế đáo hạn | Hard: a missed payment is a default. Soft: maturity can be extended. Conditional pass-through: switches to paying as cash comes in. | Hard: trễ trả là vỡ nợ. Soft: cho gia hạn. Conditional pass-through: chuyển sang trả theo dòng tiền.
 # Credit Enhancement | Tăng cường tín dụng | 482
-- Overcollateralization | Bảo đảm vượt mức | Giá trị tài sản lớn hơn mệnh giá trái phiếu phát hành.
-- Excess spread | Lãi vượt | Lãi thu từ tài sản cao hơn lãi trả trái phiếu, hấp thụ tổn thất đầu tiên.
-- Subordination / credit tranching | Phân tầng tín dụng | Tranche junior (equity) chịu lỗ trước, bảo vệ tranche senior.
+- Overcollateralization | Bảo đảm vượt mức | The collateral is worth more than the face value of the bonds issued. | Giá trị tài sản lớn hơn mệnh giá trái phiếu phát hành.
+- Excess spread | Lãi vượt | Interest earned on the collateral exceeds interest paid on the bonds; it absorbs losses first. | Lãi thu từ tài sản cao hơn lãi trả trái phiếu, hấp thụ tổn thất đầu tiên.
+- Subordination / credit tranching | Phân tầng tín dụng | Junior (equity) tranches absorb losses first, protecting senior tranches. | Tranche junior (equity) chịu lỗ trước, bảo vệ tranche senior.
 # Non-Mortgage ABS | ABS ngoài thế chấp nhà | 489
-- Credit card receivable ABS | ABS thẻ tín dụng | Tài sản không trả dần. Trong lockout (revolving) period chỉ trả lãi, gốc thu về mua khoản mới; early amortization kích hoạt khi chất lượng giảm.
-- Solar ABS | ABS điện mặt trời | Khoản vay lắp pin mặt trời; hấp dẫn nhà đầu tư ESG, thường có pre-funding period.
+- Credit card receivable ABS | ABS thẻ tín dụng | Non-amortizing assets. During the lockout (revolving) period only interest is paid and principal buys new receivables; early amortization is triggered if quality declines. | Tài sản không trả dần. Trong lockout (revolving) period chỉ trả lãi, gốc thu về mua khoản mới; early amortization kích hoạt khi chất lượng giảm.
+- Solar ABS | ABS điện mặt trời | Loans for installing solar panels; attract ESG investors and often have a pre-funding period. | Khoản vay lắp pin mặt trời; hấp dẫn nhà đầu tư ESG, thường có pre-funding period.
 # CDO / CLO | CDO và CLO | 495
-- Collateralized debt obligation (CDO) | CDO | Chứng khoán bảo đảm bằng nhóm nợ đa dạng, có collateral manager quản lý chủ động.
-- CLO | CLO | CDO dựa trên khoản vay đòn bẩy. Loại: cash flow, market value, synthetic.
-- Coverage tests | Kiểm tra bao phủ | Nếu vi phạm overcollateralization hoặc interest coverage test, tiền được chuyển trả tranche senior trước.
+- Collateralized debt obligation (CDO) | CDO | A security backed by a diversified pool of debt and actively run by a collateral manager. | Chứng khoán bảo đảm bằng nhóm nợ đa dạng, có collateral manager quản lý chủ động.
+- CLO | CLO | A CDO backed by leveraged loans. Types: cash flow, market value, and synthetic. | CDO dựa trên khoản vay đòn bẩy. Loại: cash flow, market value, synthetic.
+- Coverage tests | Kiểm tra bao phủ | If an overcollateralization or interest coverage test fails, cash is redirected to pay senior tranches first. | Nếu vi phạm overcollateralization hoặc interest coverage test, tiền được chuyển trả tranche senior trước.
 = 19 | Mortgage-Backed Security (MBS) Instrument and Market Features | Chứng khoán bảo đảm bằng thế chấp | 507
 # Prepayment & Time Tranching | Trả trước và phân tầng thời gian | 512
-- Prepayment risk | Rủi ro trả trước | Người vay trả sớm hoặc muộn hơn dự kiến làm dòng tiền bất định.
-- Contraction risk | Rủi ro rút ngắn | Lãi suất GIẢM, trả trước nhanh, nhà đầu tư nhận gốc sớm, phải tái đầu tư lãi thấp.
-- Extension risk | Rủi ro kéo dài | Lãi suất TĂNG, trả trước chậm, vốn bị kẹt ở lãi suất thấp.
-- Time tranching | Phân tầng thời gian | Chia dòng tiền thành lớp có kỳ hạn khác nhau để phân bổ lại rủi ro trả trước.
+- Prepayment risk | Rủi ro trả trước | Borrowers repay earlier or later than expected, making cash flows uncertain. | Người vay trả sớm hoặc muộn hơn dự kiến làm dòng tiền bất định.
+- Contraction risk | Rủi ro rút ngắn | Rates fall and prepayments speed up, so investors get principal back early and must reinvest at lower rates. | Lãi suất GIẢM, trả trước nhanh, nhà đầu tư nhận gốc sớm, phải tái đầu tư lãi thấp.
+- Extension risk | Rủi ro kéo dài | Rates rise and prepayments slow, so capital is locked in at below-market rates. | Lãi suất TĂNG, trả trước chậm, vốn bị kẹt ở lãi suất thấp.
+- Time tranching | Phân tầng thời gian | Divides cash flows into classes with different maturities to redistribute prepayment risk. | Chia dòng tiền thành lớp có kỳ hạn khác nhau để phân bổ lại rủi ro trả trước.
 # Mortgage Loans | Khoản vay thế chấp | 516
-- Loan-to-value (LTV) | Tỷ lệ vay trên giá trị | Thấp thì an toàn hơn cho bên cho vay. | LTV = Loan / Property value
-- Debt-to-income (DTI) | Nợ trên thu nhập | Thấp thì người vay dễ trả hơn. | DTI = Trả nợ hằng tháng / Thu nhập gộp hằng tháng
-- Recourse vs non-recourse | Truy đòi và không truy đòi | Non-recourse: chỉ thu được tài sản thế chấp, tăng rủi ro strategic default.
-- Agency vs non-agency RMBS | RMBS cơ quan và tư nhân | Agency được chính phủ hoặc tổ chức bán chính phủ bảo lãnh. Non-agency cần tăng cường tín dụng.
-- Prime vs subprime | Chuẩn và dưới chuẩn | Prime: người vay tín dụng tốt, LTV thấp. Subprime: tín dụng yếu.
+- Loan-to-value (LTV) | Tỷ lệ vay trên giá trị | A lower ratio is safer for the lender. | Thấp thì an toàn hơn cho bên cho vay. | LTV = Loan / Property value
+- Debt-to-income (DTI) | Nợ trên thu nhập | A lower ratio means the borrower can repay more easily. | Thấp thì người vay dễ trả hơn. | DTI = Monthly debt payment / Monthly gross income
+- Recourse vs non-recourse | Truy đòi và không truy đòi | Non-recourse: the lender can claim only the property, which raises the risk of strategic default. | Non-recourse: chỉ thu được tài sản thế chấp, tăng rủi ro strategic default.
+- Agency vs non-agency RMBS | RMBS cơ quan và tư nhân | Agency RMBS are guaranteed by the government or a quasi-government entity. Non-agency RMBS need credit enhancement. | Agency được chính phủ hoặc tổ chức bán chính phủ bảo lãnh. Non-agency cần tăng cường tín dụng.
+- Prime vs subprime | Chuẩn và dưới chuẩn | Prime: borrowers with good credit and low LTVs. Subprime: borrowers with weak credit. | Prime: người vay tín dụng tốt, LTV thấp. Subprime: tín dụng yếu.
 # RMBS | RMBS | 522
-- Mortgage pass-through | Pass-through | Nhà đầu tư nhận phần tỷ lệ của dòng tiền sau phí. | Pass-through rate < WAC do phí dịch vụ, bảo lãnh
-- WAC & WAM | Lãi suất và kỳ hạn bình quân | Trung bình có trọng số theo dư nợ của lãi suất (WAC) và kỳ hạn còn lại (WAM) trong pool.
-- Sequential-pay CMO | CMO trả tuần tự | Gốc trả hết tranche đầu rồi mới tới tranche sau: tranche đầu chịu contraction risk, tranche cuối chịu extension risk.
-- PAC & support tranche | PAC và tranche hỗ trợ | PAC có lịch trả ổn định trong một dải tốc độ trả trước; support tranche hấp thụ biến động.
-- Z, PO, IO, floater tranches | Các tranche khác | Z (accrual): cộng dồn lãi. PO: chỉ gốc. IO: chỉ lãi. Floater / inverse floater: lãi thả nổi.
+- Mortgage pass-through | Pass-through | Investors receive a proportional share of the pool's cash flows after fees. | Nhà đầu tư nhận phần tỷ lệ của dòng tiền sau phí. | Pass-through rate < WAC because of servicing and guarantee fees
+- WAC & WAM | Lãi suất và kỳ hạn bình quân | Averages weighted by outstanding balance of the mortgage rates (WAC) and remaining maturities (WAM) in the pool. | Trung bình có trọng số theo dư nợ của lãi suất (WAC) và kỳ hạn còn lại (WAM) trong pool.
+- Sequential-pay CMO | CMO trả tuần tự | Principal repays the first tranche fully before the next: the first bears contraction risk and the last bears extension risk. | Gốc trả hết tranche đầu rồi mới tới tranche sau: tranche đầu chịu contraction risk, tranche cuối chịu extension risk.
+- PAC & support tranche | PAC và tranche hỗ trợ | A PAC has a stable payment schedule within a range of prepayment speeds; the support tranche absorbs the variability. | PAC có lịch trả ổn định trong một dải tốc độ trả trước; support tranche hấp thụ biến động.
+- Z, PO, IO, floater tranches | Các tranche khác | Z (accrual): accrues interest. PO: principal only. IO: interest only. Floater / inverse floater: floating-rate interest. | Z (accrual): cộng dồn lãi. PO: chỉ gốc. IO: chỉ lãi. Floater / inverse floater: lãi thả nổi.
 # CMBS | CMBS | 530
-- CMBS | CMBS | Bảo đảm bằng bất động sản thương mại, trả bằng thu nhập cho thuê; khoản vay thường non-recourse.
-- DSCR (CMBS) | Tỷ lệ bao phủ nợ | Chỉ tiêu tín dụng chính cùng với LTV. | DSCR = Net operating income / Debt service
-- Call protection | Bảo vệ trả trước | Cấp khoản vay: lockout, phí trả trước, yield maintenance, defeasance. Cấp cấu trúc: tranche tuần tự.
-- Balloon risk | Rủi ro balloon | Người vay không tái tài trợ được khoản gốc lớn khi đáo hạn; là một dạng extension risk.
+- CMBS | CMBS | Backed by commercial property and repaid from rental income; the loans are usually non-recourse. | Bảo đảm bằng bất động sản thương mại, trả bằng thu nhập cho thuê; khoản vay thường non-recourse.
+- DSCR (CMBS) | Tỷ lệ bao phủ nợ | A key credit measure along with LTV. | Chỉ tiêu tín dụng chính cùng với LTV. | DSCR = Net operating income / Debt service
+- Call protection | Bảo vệ trả trước | Loan level: lockout, prepayment penalties, yield maintenance, defeasance. Structure level: sequential tranches. | Cấp khoản vay: lockout, phí trả trước, yield maintenance, defeasance. Cấp cấu trúc: tranche tuần tự.
+- Balloon risk | Rủi ro balloon | The borrower cannot refinance the large principal payment due at maturity; a form of extension risk. | Người vay không tái tài trợ được khoản gốc lớn khi đáo hạn; là một dạng extension risk.

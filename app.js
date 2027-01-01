@@ -51,12 +51,11 @@
   let tx = 0, ty = 0, scale = 1, raf = 0, camera = 0;
 
   const label = (en, vi) => `${esc(en)}<small>${esc(vi)}</small>`;
-  function html(d, item, key) {
+  function html(d, item) {
     if (d === 1) return `<span class="no">${item.n}</span>${label(item.en, item.vi)}`;
     if (d < 4) return label(item.en, item.vi);
-    const [m, t] = key.split('/').map(Number), s = DATA[cur], mod = s.c[m];
-    return `<h3>${esc(item.en)}</h3><p>${math(item.d)}</p>${item.f ? `<div class="f">${math(item.f)}</div>` : ''}` +
-      `<footer>Curriculum: trang ${mod.c[t].p} của file PDF. Question Bank: Reading ${s.r0 + mod.n - 1}.</footer>`;
+    return `<h3 lang="en">${esc(item.en)}</h3><p lang="en">${math(item.d)}</p><p class="vi">${math(item.dv)}</p>` +
+      (item.f ? `<div class="f" lang="en">${math(item.f)}</div>` : '');
   }
 
   function visible() {
@@ -84,7 +83,7 @@
       if (!n) {
         const el = document.createElement(v.depth === 4 ? 'div' : 'button');
         el.className = 'node n' + v.depth;
-        el.innerHTML = html(v.depth, v.item, v.key);
+        el.innerHTML = html(v.depth, v.item);
         el.dataset.key = v.key;
         n = { el, fresh: true };
         if (v.parent) {
@@ -320,7 +319,7 @@
     index.push({ i, key: `${a}`, en: m.en, vi: m.vi, path: 'Bài ' + m.n, name: plain(m.en + ' ' + m.vi), body: '' });
     m.c.forEach((t, b) => {
       index.push({ i, key: `${a}/${b}`, en: t.en, vi: t.vi, path: m.en, name: plain(t.en + ' ' + t.vi), body: '' });
-      t.c.forEach((x, c) => index.push({ i, key: `${a}/${b}/${c}`, en: x.en, vi: x.vi, path: m.en, name: plain(x.en + ' ' + x.vi), body: plain(x.d) }));
+      t.c.forEach((x, c) => index.push({ i, key: `${a}/${b}/${c}`, en: x.en, vi: x.vi, path: m.en, name: plain(x.en + ' ' + x.vi), body: plain(x.d + ' ' + x.dv) }));
     });
   }));
   const q = $('q'), hits = $('hits');

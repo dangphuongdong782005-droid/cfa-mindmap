@@ -1,111 +1,111 @@
 @ 8 | Alternative Investments | Đầu tư thay thế | 76
 = 1 | Alternative Investment Features, Methods, and Structures | Đặc điểm, cách đầu tư và cấu trúc | 11
 # Features & Categories | Đặc điểm và nhóm | 14
-- Alternative investments | Đầu tư thay thế | Ngoài cổ phiếu, trái phiếu, tiền mặt truyền thống. Cần kiến thức chuyên sâu, tương quan thấp, kém thanh khoản, kỳ dài, vốn lớn.
-- Private capital | Vốn tư nhân | Private equity và private debt: vốn cấp trực tiếp cho công ty, không qua thị trường công khai.
-- Real assets | Tài sản thực | Bất động sản, hạ tầng, tài nguyên thiên nhiên và tài sản khác như tài sản số, nghệ thuật, sở hữu trí tuệ.
-- Hedge funds | Quỹ phòng hộ | Quỹ tư nhân dùng đòn bẩy, phái sinh, bán khống, có thể đầu tư nhiều loại tài sản.
+- Alternative investments | Đầu tư thay thế | Investments outside traditional stocks, bonds, and cash. They need specialized knowledge, have low correlations, are illiquid, and require long horizons and large capital outlays. | Ngoài cổ phiếu, trái phiếu, tiền mặt truyền thống. Cần kiến thức chuyên sâu, tương quan thấp, kém thanh khoản, kỳ dài, vốn lớn.
+- Private capital | Vốn tư nhân | Private equity and private debt: capital provided directly to companies rather than through public markets. | Private equity và private debt: vốn cấp trực tiếp cho công ty, không qua thị trường công khai.
+- Real assets | Tài sản thực | Real estate, infrastructure, natural resources, and other assets such as digital assets, art, and intellectual property. | Bất động sản, hạ tầng, tài nguyên thiên nhiên và tài sản khác như tài sản số, nghệ thuật, sở hữu trí tuệ.
+- Hedge funds | Quỹ phòng hộ | Private funds that use leverage, derivatives, and short selling and can invest across many asset types. | Quỹ tư nhân dùng đòn bẩy, phái sinh, bán khống, có thể đầu tư nhiều loại tài sản.
 # Investment Methods | Cách đầu tư | 20
-- Fund investing | Đầu tư qua quỹ | Góp vốn cho quỹ do GP quản lý: ít cần chuyên môn nhưng phí cao nhất, ít kiểm soát.
-- Co-investing | Đồng đầu tư | Vừa vào quỹ, vừa đầu tư trực tiếp cùng quỹ: phí thấp hơn, học hỏi được, nhưng có rủi ro adverse selection.
-- Direct investing | Đầu tư trực tiếp | Tự mua, quản lý tài sản: kiểm soát cao, không phí quản lý, nhưng đòi hỏi chuyên môn và vốn lớn.
+- Fund investing | Đầu tư qua quỹ | Contributing capital to a fund run by a GP: needs less expertise but has the highest fees and little control. | Góp vốn cho quỹ do GP quản lý: ít cần chuyên môn nhưng phí cao nhất, ít kiểm soát.
+- Co-investing | Đồng đầu tư | Investing in a fund and also alongside it in specific deals: lower fees and a chance to learn, but with adverse selection risk. | Vừa vào quỹ, vừa đầu tư trực tiếp cùng quỹ: phí thấp hơn, học hỏi được, nhưng có rủi ro adverse selection.
+- Direct investing | Đầu tư trực tiếp | Buying and managing assets oneself: high control and no management fees, but requires expertise and large capital. | Tự mua, quản lý tài sản: kiểm soát cao, không phí quản lý, nhưng đòi hỏi chuyên môn và vốn lớn.
 # Structures & Fees | Cấu trúc và phí | 27
-- GP & LP | Đối tác chung và hữu hạn | GP điều hành, chịu trách nhiệm vô hạn. LP góp vốn, trách nhiệm hữu hạn, không điều hành.
-- Management fee | Phí quản lý | Thường 1%–2%. PE tính trên vốn CAM KẾT (committed), hedge fund tính trên AUM.
-- Performance fee (carried interest) | Phí hiệu quả | Phần lợi nhuận của GP, hay gặp 20%.
-- Hurdle rate: hard vs soft | Mức sàn lợi suất | Hard: chỉ tính phí trên phần VƯỢT sàn. Soft: vượt sàn thì tính phí trên toàn bộ lợi nhuận.
-- Catch-up clause | Điều khoản bắt kịp | Sau khi LP đạt hurdle, GP nhận phần lớn lợi nhuận tiếp theo tới khi đủ tỷ lệ phí thỏa thuận.
-- High-water mark | Mốc giá trị cao nhất | Chỉ tính phí hiệu quả trên lợi nhuận vượt giá trị cao nhất trước đó, tránh thu phí hai lần.
-- Waterfall: deal-by-deal vs whole-of-fund | Thứ tự chia lợi nhuận | American (từng thương vụ): lợi cho GP. European (toàn quỹ): LP nhận lại vốn và hurdle trước, lợi cho LP.
-- Clawback | Thu hồi | LP đòi lại phí hiệu quả đã trả nếu sau đó quỹ lỗ.
+- GP & LP | Đối tác chung và hữu hạn | The GP runs the fund and has unlimited liability. LPs contribute capital, have limited liability, and do not manage. | GP điều hành, chịu trách nhiệm vô hạn. LP góp vốn, trách nhiệm hữu hạn, không điều hành.
+- Management fee | Phí quản lý | Typically 1%–2%. In private equity it is based on committed capital; in hedge funds, on AUM. | Thường 1%–2%. PE tính trên vốn CAM KẾT (committed), hedge fund tính trên AUM.
+- Performance fee (carried interest) | Phí hiệu quả | The GP's share of profits, commonly 20%. | Phần lợi nhuận của GP, hay gặp 20%.
+- Hurdle rate: hard vs soft | Mức sàn lợi suất | Hard: the fee applies only to returns above the hurdle. Soft: once the hurdle is cleared, the fee applies to the entire return. | Hard: chỉ tính phí trên phần VƯỢT sàn. Soft: vượt sàn thì tính phí trên toàn bộ lợi nhuận.
+- Catch-up clause | Điều khoản bắt kịp | After LPs earn the hurdle rate, the GP receives most of the next profits until it reaches the agreed fee share. | Sau khi LP đạt hurdle, GP nhận phần lớn lợi nhuận tiếp theo tới khi đủ tỷ lệ phí thỏa thuận.
+- High-water mark | Mốc giá trị cao nhất | Performance fees apply only to gains above the previous highest value, so investors do not pay twice for the same gains. | Chỉ tính phí hiệu quả trên lợi nhuận vượt giá trị cao nhất trước đó, tránh thu phí hai lần.
+- Waterfall: deal-by-deal vs whole-of-fund | Thứ tự chia lợi nhuận | American (deal by deal): favors the GP. European (whole fund): LPs first recover their capital and the hurdle return, which favors LPs. | American (từng thương vụ): lợi cho GP. European (toàn quỹ): LP nhận lại vốn và hurdle trước, lợi cho LP.
+- Clawback | Thu hồi | LPs can reclaim performance fees already paid if the fund later incurs losses. | LP đòi lại phí hiệu quả đã trả nếu sau đó quỹ lỗ.
 = 2 | Alternative Investment Performance and Returns | Hiệu quả và lợi suất | 41
 # Performance Appraisal | Đánh giá hiệu quả | 44
-- J-curve effect | Hiệu ứng đường J | Lợi suất âm giai đoạn đầu do gọi vốn và phí, sau đó tăng khi đầu tư sinh lời và thoái vốn.
-- Capital commitment → deployment → distribution | Ba giai đoạn vốn | Cam kết và gọi vốn → giải ngân và quản lý → thu hồi, phân phối.
-- MOIC | Bội số trên vốn | Đơn giản nhưng bỏ qua thời gian. | MOIC = (Giá trị thực hiện + Chưa thực hiện) / Vốn đầu tư
-- IRR for alternatives | IRR | Phù hợp vì GP kiểm soát thời điểm dòng tiền, nhưng phụ thuộc giả định tái đầu tư, tài trợ.
-- Leverage | Đòn bẩy | Khuếch đại lãi lỗ; margin call có thể buộc bán tài sản. | R_L = R + (V_b/V_c)(R − r_b)
-- Fair value hierarchy | Thứ bậc giá trị hợp lý | Level 1: giá niêm yết. Level 2: dữ liệu quan sát được khác. Level 3: dựa mô hình, không quan sát được, hay làm biến động trông thấp giả tạo.
-- Redemption terms | Điều khoản rút vốn | Lockup period, notice period, gate (giới hạn rút), redemption fee.
+- J-curve effect | Hiệu ứng đường J | Returns are negative early on because of capital calls and fees, then rise as investments mature and are sold. | Lợi suất âm giai đoạn đầu do gọi vốn và phí, sau đó tăng khi đầu tư sinh lời và thoái vốn.
+- Capital commitment → deployment → distribution | Ba giai đoạn vốn | Commit and call capital → invest and manage → realize and distribute. | Cam kết và gọi vốn → giải ngân và quản lý → thu hồi, phân phối.
+- MOIC | Bội số trên vốn | Simple, but ignores timing. | Đơn giản nhưng bỏ qua thời gian. | MOIC = (Realized value + Unrealized value) / Invested capital
+- IRR for alternatives | IRR | Suitable because the GP controls the timing of cash flows, but it depends on reinvestment and financing assumptions. | Phù hợp vì GP kiểm soát thời điểm dòng tiền, nhưng phụ thuộc giả định tái đầu tư, tài trợ.
+- Leverage | Đòn bẩy | Magnifies gains and losses; margin calls may force asset sales. | Khuếch đại lãi lỗ; margin call có thể buộc bán tài sản. | R_L = R + (V_b/V_c)(R − r_b)
+- Fair value hierarchy | Thứ bậc giá trị hợp lý | Level 1: quoted prices. Level 2: other observable inputs. Level 3: model-based and unobservable, often making volatility look artificially low. | Level 1: giá niêm yết. Level 2: dữ liệu quan sát được khác. Level 3: dựa mô hình, không quan sát được, hay làm biến động trông thấp giả tạo.
+- Redemption terms | Điều khoản rút vốn | Lockup period, notice period, gate (limit on withdrawals), and redemption fee. | Lockup period, notice period, gate (giới hạn rút), redemption fee.
 # Return Calculation | Tính lợi suất | 52
-- Return after fees | Lợi suất sau phí | Cần biết phí hiệu quả tính trước hay sau phí quản lý. | r_i = (P₁ − P₀ − R_GP) / P₀
-- 2 and 20 | Cấu trúc 2 và 20 | 2% phí quản lý và 20% phí hiệu quả trên lợi nhuận. | R_GP = P₁·r_m + max[0, (P₁ − P₀)·p]
-- Founders' shares & either/or fees | Ưu đãi phí | Founders' shares: phí thấp cho nhà đầu tư sớm. Either/or: trả khoản CAO hơn giữa phí quản lý và phí hiệu quả.
-- Survivorship & backfill bias | Thiên lệch sống sót và bổ sung | Chỉ số loại quỹ đã đóng, hoặc thêm lịch sử tốt của quỹ mới, khiến lợi suất trông cao hơn.
-- Vintage year | Năm khởi đầu | Năm quỹ đầu tư lần đầu; nên so sánh quỹ cùng vintage.
+- Return after fees | Lợi suất sau phí | Check whether the performance fee is calculated before or after the management fee. | Cần biết phí hiệu quả tính trước hay sau phí quản lý. | r_i = (P₁ − P₀ − R_GP) / P₀
+- 2 and 20 | Cấu trúc 2 và 20 | A 2% management fee and a 20% performance fee on profits. | 2% phí quản lý và 20% phí hiệu quả trên lợi nhuận. | R_GP = P₁·r_m + max[0, (P₁ − P₀)·p]
+- Founders' shares & either/or fees | Ưu đãi phí | Founders' shares: lower fees for early investors. Either/or: pay the higher of the management fee and the performance fee. | Founders' shares: phí thấp cho nhà đầu tư sớm. Either/or: trả khoản CAO hơn giữa phí quản lý và phí hiệu quả.
+- Survivorship & backfill bias | Thiên lệch sống sót và bổ sung | Indexes drop closed funds or add the good past returns of new funds, which makes returns look higher. | Chỉ số loại quỹ đã đóng, hoặc thêm lịch sử tốt của quỹ mới, khiến lợi suất trông cao hơn.
+- Vintage year | Năm khởi đầu | The year a fund makes its first investment; compare funds of the same vintage. | Năm quỹ đầu tư lần đầu; nên so sánh quỹ cùng vintage.
 = 3 | Investments in Private Capital: Equity and Debt | Vốn tư nhân: cổ phần và nợ | 73
 # Private Equity | Vốn cổ phần tư nhân | 76
-- Leveraged buyout (LBO) | Mua lại dùng đòn bẩy | Mua công ty đại chúng hoặc tư nhân chủ yếu bằng nợ, cải tổ rồi bán. MBO: ban quản lý hiện tại mua. MBI: đội quản lý mới thay.
-- Venture capital stages | Các giai đoạn VC | Pre-seed (angel) → Seed → Early stage → Later (expansion) → Mezzanine (chuẩn bị IPO).
-- Growth (minority) equity | Vốn tăng trưởng | Mua cổ phần thiểu số của công ty đã vận hành để mở rộng, không nắm kiểm soát.
-- Exit strategies | Cách thoái vốn | Trade sale (bán cho đối tác chiến lược), IPO, SPAC, recapitalization, secondary sale, write-off.
-- PE risk–return | Rủi ro và lợi suất PE | Lợi suất kỳ vọng cao nhưng đòn bẩy, kém thanh khoản; chỉ số dễ bị thổi phồng do survivorship bias.
+- Leveraged buyout (LBO) | Mua lại dùng đòn bẩy | Buying a public or private company mainly with debt, improving it, and selling it. MBO: current managers buy. MBI: a new management team takes over. | Mua công ty đại chúng hoặc tư nhân chủ yếu bằng nợ, cải tổ rồi bán. MBO: ban quản lý hiện tại mua. MBI: đội quản lý mới thay.
+- Venture capital stages | Các giai đoạn VC | Pre-seed (angel) → Seed → Early stage → Later (expansion) → Mezzanine (preparing for an IPO). | Pre-seed (angel) → Seed → Early stage → Later (expansion) → Mezzanine (chuẩn bị IPO).
+- Growth (minority) equity | Vốn tăng trưởng | Buying a minority stake in an established company to fund expansion, without taking control. | Mua cổ phần thiểu số của công ty đã vận hành để mở rộng, không nắm kiểm soát.
+- Exit strategies | Cách thoái vốn | Trade sale (to a strategic buyer), IPO, SPAC, recapitalization, secondary sale, or write-off. | Trade sale (bán cho đối tác chiến lược), IPO, SPAC, recapitalization, secondary sale, write-off.
+- PE risk–return | Rủi ro và lợi suất PE | High expected returns but with leverage and illiquidity; indexes are easily inflated by survivorship bias. | Lợi suất kỳ vọng cao nhưng đòn bẩy, kém thanh khoản; chỉ số dễ bị thổi phồng do survivorship bias.
 # Private Debt | Nợ tư nhân | 87
-- Direct lending | Cho vay trực tiếp | Cho vay thẳng doanh nghiệp, thường senior secured, lãi cao hơn; nếu quỹ vay thêm để cho vay thì là leveraged loan.
-- Mezzanine debt | Nợ mezzanine | Xếp sau senior secured, có lãi cao và thường kèm warrant hoặc quyền chuyển đổi.
-- Venture debt | Nợ mạo hiểm | Cho start-up ít hoặc chưa có dòng tiền, thường kèm warrant; giúp người sáng lập ít bị pha loãng.
-- Distressed debt | Nợ kiệt quệ | Mua nợ công ty khó khăn, tham gia tái cơ cấu để lấy lãi.
-- Unitranche debt | Nợ một tầng | Gộp nợ có và không bảo đảm thành một khoản với một lãi suất pha trộn.
+- Direct lending | Cho vay trực tiếp | Lending straight to companies, usually senior secured at higher rates; if the fund borrows to lend, it is a leveraged loan. | Cho vay thẳng doanh nghiệp, thường senior secured, lãi cao hơn; nếu quỹ vay thêm để cho vay thì là leveraged loan.
+- Mezzanine debt | Nợ mezzanine | Ranks below senior secured debt, pays high interest, and often comes with warrants or conversion rights. | Xếp sau senior secured, có lãi cao và thường kèm warrant hoặc quyền chuyển đổi.
+- Venture debt | Nợ mạo hiểm | For start-ups with little or no cash flow, often with warrants; lets founders avoid dilution. | Cho start-up ít hoặc chưa có dòng tiền, thường kèm warrant; giúp người sáng lập ít bị pha loãng.
+- Distressed debt | Nợ kiệt quệ | Buying the debt of troubled companies and taking part in restructuring to earn a profit. | Mua nợ công ty khó khăn, tham gia tái cơ cấu để lấy lãi.
+- Unitranche debt | Nợ một tầng | Combines secured and unsecured debt in a single loan with one blended interest rate. | Gộp nợ có và không bảo đảm thành một khoản với một lãi suất pha trộn.
 # Diversification | Đa dạng hóa | 92
-- Private capital diversification | Đa dạng hóa | Tương quan với chỉ số công khai dưới 1; nên phân bổ qua nhiều vintage year.
+- Private capital diversification | Đa dạng hóa | Correlation with public indexes is below 1; investments should be spread across vintage years. | Tương quan với chỉ số công khai dưới 1; nên phân bổ qua nhiều vintage year.
 = 4 | Real Estate and Infrastructure | Bất động sản và hạ tầng | 101
 # Real Estate | Bất động sản | 104
-- Real estate features | Đặc điểm | Không đồng nhất, cố định vị trí, giá trị lớn, kém thanh khoản, định giá bằng thẩm định.
-- Direct vs indirect investment | Trực tiếp và gián tiếp | Trực tiếp: kiểm soát, lợi thuế nhưng vốn lớn, phức tạp. Gián tiếp: qua quỹ, REIT, MBS.
-- REIT | Quỹ tín thác BĐS | Equity REIT thu từ cho thuê; mortgage REIT thu lãi. Không bị đánh thuế hai lần nếu phân phối phần lớn thu nhập (thường 90%+).
-- Core / core-plus / value-add / opportunistic | Bốn chiến lược | Rủi ro tăng dần: tài sản chất lượng ổn định → cải tạo nhẹ → cải tạo lớn, tái định vị → phát triển mới, tài sản kiệt quệ.
-- Source of returns | Nguồn lợi suất | Thu nhập cho thuê ổn định và tăng giá trị; có thể chống lạm phát một phần nhờ điều chỉnh tiền thuê.
+- Real estate features | Đặc điểm | Each property is unique, fixed in location, high in value, illiquid, and valued by appraisal. | Không đồng nhất, cố định vị trí, giá trị lớn, kém thanh khoản, định giá bằng thẩm định.
+- Direct vs indirect investment | Trực tiếp và gián tiếp | Direct: control and tax benefits, but large capital and complexity. Indirect: through funds, REITs, or MBS. | Trực tiếp: kiểm soát, lợi thuế nhưng vốn lớn, phức tạp. Gián tiếp: qua quỹ, REIT, MBS.
+- REIT | Quỹ tín thác BĐS | Equity REITs earn rent; mortgage REITs earn interest. No double taxation if most income is distributed (usually 90% or more). | Equity REIT thu từ cho thuê; mortgage REIT thu lãi. Không bị đánh thuế hai lần nếu phân phối phần lớn thu nhập (thường 90%+).
+- Core / core-plus / value-add / opportunistic | Bốn chiến lược | In order of rising risk: stable, high-quality assets → light improvement → major renovation and repositioning → new development and distressed assets. | Rủi ro tăng dần: tài sản chất lượng ổn định → cải tạo nhẹ → cải tạo lớn, tái định vị → phát triển mới, tài sản kiệt quệ.
+- Source of returns | Nguồn lợi suất | Stable rental income and price appreciation; rent adjustments can give partial inflation protection. | Thu nhập cho thuê ổn định và tăng giá trị; có thể chống lạm phát một phần nhờ điều chỉnh tiền thuê.
 # Infrastructure | Hạ tầng | 115
-- Infrastructure | Hạ tầng | Tài sản vốn lớn, tuổi thọ dài phục vụ công cộng: đường, sân bay, điện, viễn thông; dòng tiền ổn định theo hợp đồng dài.
-- Economic vs social | Kinh tế và xã hội | Economic: giao thông, năng lượng, ICT. Social: trường, bệnh viện, nhà tù; thường thu availability payments.
-- Greenfield | Xây mới | Rủi ro và lợi suất cao nhất; mô hình build-operate-transfer (BOT).
-- Brownfield | Mở rộng tài sản có sẵn | Nâng cấp, tư nhân hóa, sale-leaseback; có một phần lịch sử vận hành.
-- Secondary stage | Tài sản đang vận hành đầy đủ | Không cần đầu tư thêm, dòng tiền ngay; rủi ro và lợi suất thấp nhất.
-- Infrastructure risks | Rủi ro | Xây dựng, vận hành, nhu cầu, đòn bẩy, và quy định chính trị.
+- Infrastructure | Hạ tầng | Capital-intensive, long-lived assets for public use: roads, airports, power, telecom; stable cash flows under long-term contracts. | Tài sản vốn lớn, tuổi thọ dài phục vụ công cộng: đường, sân bay, điện, viễn thông; dòng tiền ổn định theo hợp đồng dài.
+- Economic vs social | Kinh tế và xã hội | Economic: transport, energy, ICT. Social: schools, hospitals, prisons; often paid through availability payments. | Economic: giao thông, năng lượng, ICT. Social: trường, bệnh viện, nhà tù; thường thu availability payments.
+- Greenfield | Xây mới | The highest risk and return; the build-operate-transfer (BOT) model is common. | Rủi ro và lợi suất cao nhất; mô hình build-operate-transfer (BOT).
+- Brownfield | Mở rộng tài sản có sẵn | Upgrading, privatizing, or sale-leaseback of existing assets; some operating history is available. | Nâng cấp, tư nhân hóa, sale-leaseback; có một phần lịch sử vận hành.
+- Secondary stage | Tài sản đang vận hành đầy đủ | No further investment needed and immediate cash flow; the lowest risk and return. | Không cần đầu tư thêm, dòng tiền ngay; rủi ro và lợi suất thấp nhất.
+- Infrastructure risks | Rủi ro | Construction, operational, demand, leverage, and political and regulatory risks. | Xây dựng, vận hành, nhu cầu, đòn bẩy, và quy định chính trị.
 = 5 | Natural Resources | Tài nguyên thiên nhiên | 129
 # Land | Đất | 132
-- Raw land | Đất thô | Không có dòng tiền vận hành; lời chủ yếu từ tăng giá, hoặc cho thuê.
-- Farmland | Đất nông nghiệp | Thu từ mùa vụ hoặc cho thuê; phải thu hoạch đúng vụ, phụ thuộc thời tiết, giá nông sản.
-- Timberland | Đất rừng | Linh hoạt thời điểm khai thác: giữ cây khi giá gỗ thấp; cây tăng trưởng sinh học. Có thể thu tín chỉ carbon.
+- Raw land | Đất thô | No operating cash flow; gains come mainly from price appreciation, or from leasing. | Không có dòng tiền vận hành; lời chủ yếu từ tăng giá, hoặc cho thuê.
+- Farmland | Đất nông nghiệp | Income from crops or leases; crops must be harvested in season and depend on weather and prices. | Thu từ mùa vụ hoặc cho thuê; phải thu hoạch đúng vụ, phụ thuộc thời tiết, giá nông sản.
+- Timberland | Đất rừng | Flexible harvest timing: trees can be left standing when timber prices are low, and they keep growing. May earn carbon credits. | Linh hoạt thời điểm khai thác: giữ cây khi giá gỗ thấp; cây tăng trưởng sinh học. Có thể thu tín chỉ carbon.
 # Commodities | Hàng hóa | 137
-- Commodity features | Đặc điểm | Không có dòng tiền, có chi phí lưu kho, vận chuyển; thường đầu tư qua futures, ETP, CTA.
-- Contango | Contango | Futures > spot, hoặc kỳ xa cao hơn kỳ gần; roll yield âm, bất lợi cho long.
-- Backwardation | Backwardation | Futures < spot, thường do convenience yield cao; roll yield dương, có lợi cho long.
-- Commodity futures price | Giá futures hàng hóa | Giá futures bằng giá giao ngay cộng lãi và chi phí lưu kho, trừ lợi ích của việc nắm hàng thật. | Futures ≈ Spot(1 + r) + Storage costs − Convenience yield
+- Commodity features | Đặc điểm | No cash flows, with storage and transport costs; usually accessed through futures, ETPs, and CTAs. | Không có dòng tiền, có chi phí lưu kho, vận chuyển; thường đầu tư qua futures, ETP, CTA.
+- Contango | Contango | Futures > spot, or longer contracts above nearer ones; negative roll yield, which hurts long positions. | Futures > spot, hoặc kỳ xa cao hơn kỳ gần; roll yield âm, bất lợi cho long.
+- Backwardation | Backwardation | Futures < spot, usually because of a high convenience yield; positive roll yield, which helps long positions. | Futures < spot, thường do convenience yield cao; roll yield dương, có lợi cho long.
+- Commodity futures price | Giá futures hàng hóa | The futures price equals the spot price plus interest and storage costs, minus the benefit of holding the physical commodity. | Giá futures bằng giá giao ngay cộng lãi và chi phí lưu kho, trừ lợi ích của việc nắm hàng thật. | Futures ≈ Spot(1 + r) + Storage costs − Convenience yield
 # Risk & Return | Rủi ro và lợi suất | 143
-- Inflation hedge | Chống lạm phát | Hàng hóa và đất thường tăng khi lạm phát tăng, tương quan thấp với cổ phiếu, trái phiếu.
-- Supply–demand drivers | Cung cầu | Cung khó thay đổi nhanh (khai mỏ mất nhiều năm), nên giá biến động mạnh.
+- Inflation hedge | Chống lạm phát | Commodities and land tend to rise with inflation and have low correlations with stocks and bonds. | Hàng hóa và đất thường tăng khi lạm phát tăng, tương quan thấp với cổ phiếu, trái phiếu.
+- Supply–demand drivers | Cung cầu | Supply is slow to adjust (mines take years to develop), so prices are volatile. | Cung khó thay đổi nhanh (khai mỏ mất nhiều năm), nên giá biến động mạnh.
 = 6 | Hedge Funds | Quỹ phòng hộ | 155
 # Strategies | Chiến lược | 158
-- Equity hedge | Chiến lược cổ phiếu | Fundamental long/short, growth, value, market neutral (beta gần 0), short biased.
-- Event-driven | Theo sự kiện | Merger arbitrage (mua công ty bị mua, bán công ty mua), distressed/restructuring, activist, special situations.
-- Relative value | Giá trị tương đối | Khai thác chênh lệch giá giữa chứng khoán liên quan: convertible bond arbitrage, fixed-income arbitrage, multistrategy.
-- Opportunistic | Cơ hội | Macro (theo kinh tế vĩ mô toàn cầu) và managed futures (CTA).
+- Equity hedge | Chiến lược cổ phiếu | Fundamental long/short, growth, value, market neutral (beta near zero), and short biased. | Fundamental long/short, growth, value, market neutral (beta gần 0), short biased.
+- Event-driven | Theo sự kiện | Merger arbitrage (buy the target, short the acquirer), distressed/restructuring, activist, and special situations. | Merger arbitrage (mua công ty bị mua, bán công ty mua), distressed/restructuring, activist, special situations.
+- Relative value | Giá trị tương đối | Exploits price differences between related securities: convertible bond arbitrage, fixed-income arbitrage, multistrategy. | Khai thác chênh lệch giá giữa chứng khoán liên quan: convertible bond arbitrage, fixed-income arbitrage, multistrategy.
+- Opportunistic | Cơ hội | Macro (based on global macroeconomic views) and managed futures (CTAs). | Macro (theo kinh tế vĩ mô toàn cầu) và managed futures (CTA).
 # Features & Forms | Đặc điểm và hình thức | 165
-- Distinguishing characteristics | Đặc điểm | Ít quy định, linh hoạt chiến lược, phí cao, hạn chế rút vốn, minh bạch thấp, hướng absolute return.
-- Master–feeder structure | Cấu trúc master–feeder | Quỹ onshore và offshore góp vào một quỹ master chung để tối ưu thuế, quy mô.
-- Separately managed account (SMA) | Tài khoản riêng | Danh mục riêng cho một nhà đầu tư lớn: tùy chỉnh, phí thấp hơn, minh bạch hơn.
-- Fund of hedge funds | Quỹ của các quỹ | Đa dạng hóa, tiếp cận quỹ khó vào, có thẩm định chuyên nghiệp; nhưng chịu hai lớp phí.
+- Distinguishing characteristics | Đặc điểm | Light regulation, flexible strategies, high fees, redemption limits, low transparency, and an absolute return focus. | Ít quy định, linh hoạt chiến lược, phí cao, hạn chế rút vốn, minh bạch thấp, hướng absolute return.
+- Master–feeder structure | Cấu trúc master–feeder | Onshore and offshore feeder funds invest in one master fund for tax and scale benefits. | Quỹ onshore và offshore góp vào một quỹ master chung để tối ưu thuế, quy mô.
+- Separately managed account (SMA) | Tài khoản riêng | A separate portfolio for one large investor: customized, lower fees, and more transparent. | Danh mục riêng cho một nhà đầu tư lớn: tùy chỉnh, phí thấp hơn, minh bạch hơn.
+- Fund of hedge funds | Quỹ của các quỹ | Offers diversification, access to closed funds, and professional due diligence, but charges two layers of fees. | Đa dạng hóa, tiếp cận quỹ khó vào, có thẩm định chuyên nghiệp; nhưng chịu hai lớp phí.
 # Risk & Return | Rủi ro và lợi suất | 175
-- Market, strategy, idiosyncratic return | Ba nguồn lợi suất | Beta thị trường, beta chiến lược, và alpha do kỹ năng nhà quản lý.
-- Return biases | Thiên lệch số liệu | Selection, survivorship, backfill bias làm chỉ số hedge fund trông tốt hơn thực tế.
-- Diversification | Đa dạng hóa | Tương quan với trái phiếu thấp, với cổ phiếu vừa phải, nhưng thường tăng khi khủng hoảng.
+- Market, strategy, idiosyncratic return | Ba nguồn lợi suất | Market beta, strategy beta, and alpha from manager skill. | Beta thị trường, beta chiến lược, và alpha do kỹ năng nhà quản lý.
+- Return biases | Thiên lệch số liệu | Selection, survivorship, and backfill bias make hedge fund indexes look better than reality. | Selection, survivorship, backfill bias làm chỉ số hedge fund trông tốt hơn thực tế.
+- Diversification | Đa dạng hóa | Correlation is low with bonds and moderate with stocks, but usually rises in a crisis. | Tương quan với trái phiếu thấp, với cổ phiếu vừa phải, nhưng thường tăng khi khủng hoảng.
 = 7 | Introduction to Digital Assets | Giới thiệu tài sản số | 187
 # DLT | Sổ cái phân tán | 191
-- Distributed ledger technology (DLT) | Công nghệ sổ cái phân tán | Cơ sở dữ liệu chia sẻ giữa nhiều bên, có cơ chế đồng thuận, dùng mã hóa; khó sửa đổi.
-- Blockchain | Chuỗi khối | Dạng DLT ghi giao dịch thành các khối nối nhau bằng mã hóa.
-- Proof of work (PoW) | Bằng chứng công việc | Thợ đào giải bài toán tốn năng lượng để xác nhận khối, ví dụ Bitcoin.
-- Proof of stake (PoS) | Bằng chứng cổ phần | Validator đặt cọc tài sản để xác nhận; tốn ít năng lượng hơn.
-- Permissioned vs permissionless | Có và không cần cấp phép | Permissionless: ai cũng tham gia được. Permissioned: giới hạn người tham gia và quyền.
-- Smart contract | Hợp đồng thông minh | Chương trình tự thực hiện điều khoản khi đủ điều kiện.
+- Distributed ledger technology (DLT) | Công nghệ sổ cái phân tán | A database shared among many parties, with a consensus mechanism and cryptography; hard to alter. | Cơ sở dữ liệu chia sẻ giữa nhiều bên, có cơ chế đồng thuận, dùng mã hóa; khó sửa đổi.
+- Blockchain | Chuỗi khối | A form of DLT that records transactions in blocks linked by cryptography. | Dạng DLT ghi giao dịch thành các khối nối nhau bằng mã hóa.
+- Proof of work (PoW) | Bằng chứng công việc | Miners solve energy-intensive puzzles to validate blocks; Bitcoin is an example. | Thợ đào giải bài toán tốn năng lượng để xác nhận khối, ví dụ Bitcoin.
+- Proof of stake (PoS) | Bằng chứng cổ phần | Validators stake assets to confirm transactions; uses less energy. | Validator đặt cọc tài sản để xác nhận; tốn ít năng lượng hơn.
+- Permissioned vs permissionless | Có và không cần cấp phép | Permissionless: anyone can take part. Permissioned: participants and their rights are restricted. | Permissionless: ai cũng tham gia được. Permissioned: giới hạn người tham gia và quyền.
+- Smart contract | Hợp đồng thông minh | A program that carries out its terms automatically when conditions are met. | Chương trình tự thực hiện điều khoản khi đủ điều kiện.
 # Types | Loại tài sản số | 195
-- Cryptocurrency | Tiền mã hóa | Tiền số phi tập trung, không có ngân hàng trung ương hậu thuẫn. Altcoin là các đồng ngoài Bitcoin.
-- Stablecoin | Stablecoin | Neo giá với tài sản khác (USD) bằng dự trữ hoặc thuật toán.
-- CBDC | Tiền số ngân hàng trung ương | Phiên bản số của tiền pháp định do ngân hàng trung ương phát hành.
-- Tokens | Token | NFT (duy nhất), security token (quyền sở hữu chứng khoán), utility token (dùng dịch vụ mạng), governance token (biểu quyết).
+- Cryptocurrency | Tiền mã hóa | Decentralized digital money with no central bank backing. Altcoins are coins other than Bitcoin. | Tiền số phi tập trung, không có ngân hàng trung ương hậu thuẫn. Altcoin là các đồng ngoài Bitcoin.
+- Stablecoin | Stablecoin | Pegged to another asset (such as USD) through reserves or an algorithm. | Neo giá với tài sản khác (USD) bằng dự trữ hoặc thuật toán.
+- CBDC | Tiền số ngân hàng trung ương | A digital version of fiat currency issued by the central bank. | Phiên bản số của tiền pháp định do ngân hàng trung ương phát hành.
+- Tokens | Token | NFTs (unique), security tokens (ownership of securities), utility tokens (network services), and governance tokens (voting). | NFT (duy nhất), security token (quyền sở hữu chứng khoán), utility token (dùng dịch vụ mạng), governance token (biểu quyết).
 # Investment & Risk | Đầu tư và rủi ro | 198
-- Differences from traditional assets | Khác tài sản truyền thống | Không có dòng tiền nên không có giá trị nội tại theo dòng tiền; giá dựa vào khan hiếm và kỳ vọng; quy định chưa rõ.
-- Direct investment forms | Đầu tư trực tiếp | Mua trên sàn tập trung (CEX) hoặc phi tập trung (DEX), giữ trong ví; rủi ro gian lận, mất khóa.
-- Indirect forms | Đầu tư gián tiếp | Coin trust, futures, ETP, cổ phiếu ngành crypto, hedge fund.
-- Tokenization | Token hóa | Biểu diễn quyền sở hữu tài sản thực (BĐS, chứng khoán) trên blockchain để giảm chi phí, chia nhỏ.
-- Risk & diversification | Rủi ro và đa dạng hóa | Biến động rất cao; tương quan với tài sản khác từng thấp nhưng tăng khi thị trường căng thẳng.
+- Differences from traditional assets | Khác tài sản truyền thống | No cash flows, so no cash-flow-based intrinsic value; prices rest on scarcity and expectations; regulation is still unclear. | Không có dòng tiền nên không có giá trị nội tại theo dòng tiền; giá dựa vào khan hiếm và kỳ vọng; quy định chưa rõ.
+- Direct investment forms | Đầu tư trực tiếp | Buy on a centralized (CEX) or decentralized (DEX) exchange and hold in a wallet; risks include fraud and lost keys. | Mua trên sàn tập trung (CEX) hoặc phi tập trung (DEX), giữ trong ví; rủi ro gian lận, mất khóa.
+- Indirect forms | Đầu tư gián tiếp | Coin trusts, futures, ETPs, crypto-related stocks, and hedge funds. | Coin trust, futures, ETP, cổ phiếu ngành crypto, hedge fund.
+- Tokenization | Token hóa | Represents ownership of real assets (property, securities) on a blockchain to cut costs and allow fractional ownership. | Biểu diễn quyền sở hữu tài sản thực (BĐS, chứng khoán) trên blockchain để giảm chi phí, chia nhỏ.
+- Risk & diversification | Rủi ro và đa dạng hóa | Very high volatility; correlation with other assets has been low but rises when markets are stressed. | Biến động rất cao; tương quan với tài sản khác từng thấp nhưng tăng khi thị trường căng thẳng.

@@ -94,7 +94,7 @@ button.node[aria-expanded="true"]:not(.n0) { border-color: var(--accent); }
   margin: 10px 0 0; padding: 9px 12px; border-radius: 6px; background: var(--soft);
   font: 17px/1.6 var(--math); overflow-wrap: anywhere;
 }
-.n4 footer { margin-top: 10px; color: var(--muted); font-size: 13px; line-height: 1.4; }
+.n4 .vi { margin-top: 8px; color: var(--muted); font-size: 13px; line-height: 1.5; }
 .n4 sub, .n4 sup { font-size: .72em; line-height: 0; }
 .node.hit { box-shadow: 0 0 0 4px color-mix(in oklab, var(--accent) 35%, transparent); }
 

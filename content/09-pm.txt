@@ -1,143 +1,143 @@
 @ 9 | Portfolio Management | Quản lý danh mục | 83
 = 1 | Portfolio Risk and Return: Part I | Rủi ro và lợi suất danh mục I | 13
 # Asset Class Characteristics | Đặc điểm loại tài sản | 14
-- Risk–return trade-off | Đánh đổi rủi ro và lợi suất | Trong lịch sử dài hạn, cổ phiếu nhỏ có lợi suất và rủi ro cao nhất, tín phiếu thấp nhất.
-- Distributional characteristics | Đặc điểm phân phối | Lợi suất thực tế lệch trái và đuôi dày, nên chỉ dùng mean và variance sẽ đánh giá thấp rủi ro cực đoan.
-- Market characteristics | Đặc điểm thị trường | Chi phí giao dịch và thanh khoản (bid–ask, tác động giá) ảnh hưởng lợi suất thực nhận.
+- Risk–return trade-off | Đánh đổi rủi ro và lợi suất | Over the long run, small-cap stocks have had the highest return and risk, and Treasury bills the lowest. | Trong lịch sử dài hạn, cổ phiếu nhỏ có lợi suất và rủi ro cao nhất, tín phiếu thấp nhất.
+- Distributional characteristics | Đặc điểm phân phối | Actual returns are negatively skewed with fat tails, so using only mean and variance understates extreme risk. | Lợi suất thực tế lệch trái và đuôi dày, nên chỉ dùng mean và variance sẽ đánh giá thấp rủi ro cực đoan.
+- Market characteristics | Đặc điểm thị trường | Trading costs and liquidity (bid–ask spread, price impact) affect the return actually earned. | Chi phí giao dịch và thanh khoản (bid–ask, tác động giá) ảnh hưởng lợi suất thực nhận.
 # Risk Aversion & Utility | Ngại rủi ro và hữu dụng | 22
-- Risk averse / neutral / seeking | Ngại, trung tính, thích rủi ro | Ngại: đòi thêm lợi suất khi thêm rủi ro. Trung tính: chỉ quan tâm lợi suất. Thích: chấp nhận rủi ro dù không được bù.
-- Utility function | Hàm hữu dụng | A là hệ số ngại rủi ro (A > 0: ngại); r, σ dùng số thập phân. | U = E(r) − ½Aσ²
-- Indifference curve | Đường bàng quan | Các tổ hợp rủi ro, lợi suất có cùng hữu dụng. Người ngại rủi ro có đường dốc lên; càng ngại càng dốc.
+- Risk averse / neutral / seeking | Ngại, trung tính, thích rủi ro | Averse: requires more return for more risk. Neutral: cares only about return. Seeking: accepts risk without compensation. | Ngại: đòi thêm lợi suất khi thêm rủi ro. Trung tính: chỉ quan tâm lợi suất. Thích: chấp nhận rủi ro dù không được bù.
+- Utility function | Hàm hữu dụng | A is the risk aversion coefficient (A > 0: risk averse); r and σ are entered as decimals. | A là hệ số ngại rủi ro (A > 0: ngại); r, σ dùng số thập phân. | U = E(r) − ½Aσ²
+- Indifference curve | Đường bàng quan | Combinations of risk and return with equal utility. Risk-averse investors have upward-sloping curves; the more risk averse, the steeper. | Các tổ hợp rủi ro, lợi suất có cùng hữu dụng. Người ngại rủi ro có đường dốc lên; càng ngại càng dốc.
 # Portfolio Risk | Rủi ro danh mục | 31
-- Portfolio standard deviation | Độ lệch chuẩn danh mục | Rủi ro của danh mục hai tài sản; nhỏ hơn bình quân rủi ro hai tài sản khi tương quan dưới 1. | σ_p = √(w₁²σ₁² + w₂²σ₂² + 2w₁w₂ρσ₁σ₂)
-- ρ = +1, −1 | Các trường hợp tương quan | ρ = +1: không có lợi ích đa dạng hóa. ρ < 1: rủi ro giảm. ρ = −1: có thể tạo danh mục phi rủi ro.
-- Many-asset portfolio variance | Phương sai nhiều tài sản | Khi N lớn, phương sai tiến về hiệp phương sai trung bình. | σ²_p = σ̄²/N + (N−1)/N × Cov̄
-- Avenues for diversification | Cách đa dạng hóa | Nhiều loại tài sản, quỹ chỉ số, quốc gia, không nắm nhiều cổ phiếu công ty mình làm, mua bảo hiểm (tương quan âm).
+- Portfolio standard deviation | Độ lệch chuẩn danh mục | The risk of a two-asset portfolio; lower than the weighted average of the two risks when correlation is below 1. | Rủi ro của danh mục hai tài sản; nhỏ hơn bình quân rủi ro hai tài sản khi tương quan dưới 1. | σ_p = √(w₁²σ₁² + w₂²σ₂² + 2w₁w₂ρσ₁σ₂)
+- ρ = +1, −1 | Các trường hợp tương quan | ρ = +1: no diversification benefit. ρ < 1: risk falls. ρ = −1: a risk-free portfolio is possible. | ρ = +1: không có lợi ích đa dạng hóa. ρ < 1: rủi ro giảm. ρ = −1: có thể tạo danh mục phi rủi ro.
+- Many-asset portfolio variance | Phương sai nhiều tài sản | As N grows large, portfolio variance approaches the average covariance. | Khi N lớn, phương sai tiến về hiệp phương sai trung bình. | σ²_p = σ̄²/N + (N−1)/N × Cov̄
+- Avenues for diversification | Cách đa dạng hóa | Hold many asset classes, index funds, and countries, avoid owning too much of your employer's stock, and buy insurance (negative correlation). | Nhiều loại tài sản, quỹ chỉ số, quốc gia, không nắm nhiều cổ phiếu công ty mình làm, mua bảo hiểm (tương quan âm).
 # Efficient Frontier | Đường biên hiệu quả | 46
-- Minimum-variance frontier | Biên phương sai tối thiểu | Các danh mục có rủi ro thấp nhất cho mỗi mức lợi suất.
-- Global minimum-variance portfolio | Danh mục phương sai nhỏ nhất | Điểm trái nhất của biên, rủi ro thấp nhất trong mọi danh mục tài sản rủi ro.
-- Efficient frontier (Markowitz) | Biên hiệu quả | Phần biên phía TRÊN điểm phương sai nhỏ nhất: lợi suất cao nhất cho mỗi mức rủi ro.
-- Capital allocation line (CAL) | Đường phân bổ vốn | Kết hợp tài sản phi rủi ro và danh mục rủi ro. | E(R_p) = R_f + [(E(R_i) − R_f)/σ_i]·σ_p
-- Optimal risky portfolio | Danh mục rủi ro tối ưu | Điểm CAL tiếp tuyến với biên hiệu quả, Sharpe ratio cao nhất.
-- Two-fund separation theorem | Định lý tách hai quỹ | Mọi nhà đầu tư giữ tổ hợp của tài sản phi rủi ro và CÙNG một danh mục rủi ro tối ưu; khác nhau ở tỷ lệ.
-- Optimal investor portfolio | Danh mục tối ưu của nhà đầu tư | Điểm tiếp xúc giữa CAL và đường bàng quan cao nhất.
+- Minimum-variance frontier | Biên phương sai tối thiểu | The portfolios with the lowest risk for each level of return. | Các danh mục có rủi ro thấp nhất cho mỗi mức lợi suất.
+- Global minimum-variance portfolio | Danh mục phương sai nhỏ nhất | The leftmost point on the frontier, with the lowest risk of all portfolios of risky assets. | Điểm trái nhất của biên, rủi ro thấp nhất trong mọi danh mục tài sản rủi ro.
+- Efficient frontier (Markowitz) | Biên hiệu quả | The part of the frontier above the global minimum-variance portfolio: the highest return for each level of risk. | Phần biên phía TRÊN điểm phương sai nhỏ nhất: lợi suất cao nhất cho mỗi mức rủi ro.
+- Capital allocation line (CAL) | Đường phân bổ vốn | Combines the risk-free asset with a risky portfolio. | Kết hợp tài sản phi rủi ro và danh mục rủi ro. | E(R_p) = R_f + [(E(R_i) − R_f)/σ_i]·σ_p
+- Optimal risky portfolio | Danh mục rủi ro tối ưu | The point where the CAL is tangent to the efficient frontier; it has the highest Sharpe ratio. | Điểm CAL tiếp tuyến với biên hiệu quả, Sharpe ratio cao nhất.
+- Two-fund separation theorem | Định lý tách hai quỹ | All investors hold a mix of the risk-free asset and the same optimal risky portfolio; only the proportions differ. | Mọi nhà đầu tư giữ tổ hợp của tài sản phi rủi ro và CÙNG một danh mục rủi ro tối ưu; khác nhau ở tỷ lệ.
+- Optimal investor portfolio | Danh mục tối ưu của nhà đầu tư | The point where the CAL touches the investor's highest attainable indifference curve. | Điểm tiếp xúc giữa CAL và đường bàng quan cao nhất.
 = 2 | Portfolio Risk and Return: Part II | Rủi ro và lợi suất danh mục II | 71
 # Capital Market Line | Đường thị trường vốn | 76
-- Capital market line (CML) | Đường thị trường vốn | CAL có danh mục rủi ro là danh mục THỊ TRƯỜNG; trục ngang là TỔNG rủi ro σ. | E(R_p) = R_f + [(E(R_m) − R_f)/σ_m]·σ_p
-- Market portfolio | Danh mục thị trường | Mọi tài sản rủi ro có thể giao dịch, theo trọng số vốn hóa.
-- Lending vs borrowing portfolios | Cho vay và đi vay | Bên trái M: một phần gửi phi rủi ro. Bên phải M: vay để đầu tư hơn 100% vào M; lãi vay cao hơn thì CML gãy và phần sau thoải hơn.
+- Capital market line (CML) | Đường thị trường vốn | The CAL whose risky portfolio is the market portfolio; the horizontal axis is total risk σ. | CAL có danh mục rủi ro là danh mục THỊ TRƯỜNG; trục ngang là TỔNG rủi ro σ. | E(R_p) = R_f + [(E(R_m) − R_f)/σ_m]·σ_p
+- Market portfolio | Danh mục thị trường | All tradable risky assets, weighted by market value. | Mọi tài sản rủi ro có thể giao dịch, theo trọng số vốn hóa.
+- Lending vs borrowing portfolios | Cho vay và đi vay | Left of M: part is lent at the risk-free rate. Right of M: the investor borrows to put more than 100% in M; if the borrowing rate is higher, the CML kinks and becomes flatter. | Bên trái M: một phần gửi phi rủi ro. Bên phải M: vay để đầu tư hơn 100% vào M; lãi vay cao hơn thì CML gãy và phần sau thoải hơn.
 # Risk Types & Beta | Loại rủi ro và beta | 85
-- Systematic risk | Rủi ro hệ thống | Không đa dạng hóa được, ảnh hưởng toàn thị trường (lãi suất, GDP); được bù bằng lợi suất.
-- Nonsystematic risk | Rủi ro phi hệ thống | Riêng công ty hoặc ngành, loại bỏ được bằng đa dạng hóa nên KHÔNG được bù.
-- Return-generating models | Mô hình tạo lợi suất | Nhiều nhân tố: vĩ mô, cơ bản, thống kê. Market model chỉ có nhân tố thị trường. | Rᵢ = αᵢ + βᵢR_m + eᵢ
-- Total variance decomposition | Phân rã phương sai | Tổng rủi ro của tài sản bằng phần hệ thống cộng phần phi hệ thống. | σᵢ² = βᵢ²σ_m² + σ_e²
-- Beta | Beta | Độ nhạy của tài sản với thị trường. Thị trường có β = 1. | β = Cov(Rᵢ,R_m)/σ_m² = ρ·σᵢ/σ_m
+- Systematic risk | Rủi ro hệ thống | Cannot be diversified away and affects the whole market (interest rates, GDP); it is rewarded with return. | Không đa dạng hóa được, ảnh hưởng toàn thị trường (lãi suất, GDP); được bù bằng lợi suất.
+- Nonsystematic risk | Rủi ro phi hệ thống | Specific to a company or industry; it can be diversified away, so it is not rewarded. | Riêng công ty hoặc ngành, loại bỏ được bằng đa dạng hóa nên KHÔNG được bù.
+- Return-generating models | Mô hình tạo lợi suất | Multifactor models use macroeconomic, fundamental, or statistical factors. The market model uses only the market factor. | Nhiều nhân tố: vĩ mô, cơ bản, thống kê. Market model chỉ có nhân tố thị trường. | Rᵢ = αᵢ + βᵢR_m + eᵢ
+- Total variance decomposition | Phân rã phương sai | An asset's total risk is the systematic part plus the nonsystematic part. | Tổng rủi ro của tài sản bằng phần hệ thống cộng phần phi hệ thống. | σᵢ² = βᵢ²σ_m² + σ_e²
+- Beta | Beta | An asset's sensitivity to the market. The market has β = 1. | Độ nhạy của tài sản với thị trường. Thị trường có β = 1. | β = Cov(Rᵢ,R_m)/σ_m² = ρ·σᵢ/σ_m
 # CAPM & SML | CAPM và SML | 94
-- CAPM | Mô hình định giá tài sản vốn | Lợi suất kỳ vọng chỉ phụ thuộc beta. | E(Rᵢ) = R_f + βᵢ[E(R_m) − R_f]
-- CAPM assumptions | Giả định | Nhà đầu tư ngại rủi ro, lý trí; thị trường không ma sát; cùng một kỳ; kỳ vọng đồng nhất; đầu tư chia nhỏ được; là price taker.
-- Security market line (SML) | Đường thị trường chứng khoán | Đồ thị CAPM với trục ngang là BETA. Nằm trên SML: bị định giá thấp (mua). Dưới SML: định giá cao.
-- CAPM limitations & extensions | Hạn chế và mở rộng | Một nhân tố, một kỳ, danh mục thị trường không quan sát được. Mở rộng: APT, Fama–French (size, value), Carhart (thêm momentum).
+- CAPM | Mô hình định giá tài sản vốn | Expected return depends only on beta. | Lợi suất kỳ vọng chỉ phụ thuộc beta. | E(Rᵢ) = R_f + βᵢ[E(R_m) − R_f]
+- CAPM assumptions | Giả định | Investors are risk averse and rational; markets are frictionless; everyone has the same single period and the same expectations; assets are divisible; investors are price takers. | Nhà đầu tư ngại rủi ro, lý trí; thị trường không ma sát; cùng một kỳ; kỳ vọng đồng nhất; đầu tư chia nhỏ được; là price taker.
+- Security market line (SML) | Đường thị trường chứng khoán | The graph of the CAPM with beta on the horizontal axis. Above the SML: undervalued (buy). Below the SML: overvalued. | Đồ thị CAPM với trục ngang là BETA. Nằm trên SML: bị định giá thấp (mua). Dưới SML: định giá cao.
+- CAPM limitations & extensions | Hạn chế và mở rộng | One factor, one period, and an unobservable market portfolio. Extensions: APT, Fama–French (size, value), Carhart (adds momentum). | Một nhân tố, một kỳ, danh mục thị trường không quan sát được. Mở rộng: APT, Fama–French (size, value), Carhart (thêm momentum).
 # Performance Measures | Thước đo hiệu quả | 104
-- Sharpe ratio | Tỷ số Sharpe | Lợi suất vượt trội trên TỔNG rủi ro; hợp với danh mục chưa đa dạng hóa. | (R_p − R_f) / σ_p
-- Treynor ratio | Tỷ số Treynor | Lợi suất vượt trội trên rủi ro HỆ THỐNG; hợp với danh mục đã đa dạng hóa. | (R_p − R_f) / β_p
-- M² | M bình phương | Sharpe diễn đạt bằng %, so với thị trường. M² alpha = M² − R_m. | M² = (R_p − R_f)(σ_m/σ_p) + R_f
-- Jensen's alpha | Alpha Jensen | Lợi suất vượt mức CAPM dự đoán. | α = R_p − [R_f + β_p(R_m − R_f)]
+- Sharpe ratio | Tỷ số Sharpe | Excess return per unit of total risk; suits portfolios that are not fully diversified. | Lợi suất vượt trội trên TỔNG rủi ro; hợp với danh mục chưa đa dạng hóa. | (R_p − R_f) / σ_p
+- Treynor ratio | Tỷ số Treynor | Excess return per unit of systematic risk; suits well-diversified portfolios. | Lợi suất vượt trội trên rủi ro HỆ THỐNG; hợp với danh mục đã đa dạng hóa. | (R_p − R_f) / β_p
+- M² | M bình phương | The Sharpe ratio expressed as a percentage return, compared with the market. M² alpha = M² − R_m. | Sharpe diễn đạt bằng %, so với thị trường. M² alpha = M² − R_m. | M² = (R_p − R_f)(σ_m/σ_p) + R_f
+- Jensen's alpha | Alpha Jensen | Return above what the CAPM predicts. | Lợi suất vượt mức CAPM dự đoán. | α = R_p − [R_f + β_p(R_m − R_f)]
 # Applications | Ứng dụng | 110
-- Security characteristic line (SCL) | Đường đặc trưng chứng khoán | Hồi quy lợi suất vượt trội của chứng khoán theo của thị trường: hệ số góc là beta, hệ số chặn là alpha Jensen.
-- Information ratio | Tỷ số thông tin | Alpha trên rủi ro phi hệ thống; quyết định tỷ trọng chứng khoán trong danh mục chủ động. | αᵢ / σ_eᵢ
+- Security characteristic line (SCL) | Đường đặc trưng chứng khoán | A regression of a security's excess return on the market's: the slope is beta and the intercept is Jensen's alpha. | Hồi quy lợi suất vượt trội của chứng khoán theo của thị trường: hệ số góc là beta, hệ số chặn là alpha Jensen.
+- Information ratio | Tỷ số thông tin | Alpha per unit of nonsystematic risk; determines a security's weight in an active portfolio. | Alpha trên rủi ro phi hệ thống; quyết định tỷ trọng chứng khoán trong danh mục chủ động. | αᵢ / σ_eᵢ
 = 3 | Portfolio Management: An Overview | Tổng quan quản lý danh mục | 131
 # Portfolio Approach | Cách tiếp cận danh mục | 132
-- Portfolio perspective | Góc nhìn danh mục | Đánh giá tài sản theo đóng góp vào rủi ro, lợi suất của cả danh mục, không xét riêng lẻ.
-- Diversification ratio | Tỷ lệ đa dạng hóa | Thấp thì lợi ích đa dạng hóa lớn. | σ danh mục trọng số đều / σ trung bình một cổ phiếu
-- Not downside protection | Không chắc chống lỗ | Khi khủng hoảng, tương quan tăng nên đa dạng hóa kém hiệu quả.
+- Portfolio perspective | Góc nhìn danh mục | Judge an asset by its contribution to the risk and return of the whole portfolio, not in isolation. | Đánh giá tài sản theo đóng góp vào rủi ro, lợi suất của cả danh mục, không xét riêng lẻ.
+- Diversification ratio | Tỷ lệ đa dạng hóa | A lower ratio means a greater diversification benefit. | Thấp thì lợi ích đa dạng hóa lớn. | σ of equal-weighted portfolio / average σ of a single stock
+- Not downside protection | Không chắc chống lỗ | Correlations rise in a crisis, so diversification becomes less effective. | Khi khủng hoảng, tương quan tăng nên đa dạng hóa kém hiệu quả.
 # Process | Quy trình | 141
-- Planning step | Lập kế hoạch | Hiểu nhu cầu khách và lập IPS, gồm benchmark.
-- Execution step | Thực hiện | Phân bổ tài sản, phân tích chứng khoán, xây danh mục và giao dịch.
-- Feedback step | Phản hồi | Theo dõi, tái cân bằng, đo và báo cáo hiệu quả.
+- Planning step | Lập kế hoạch | Understand the client's needs and prepare the IPS, including a benchmark. | Hiểu nhu cầu khách và lập IPS, gồm benchmark.
+- Execution step | Thực hiện | Allocate assets, analyze securities, construct the portfolio, and trade. | Phân bổ tài sản, phân tích chứng khoán, xây danh mục và giao dịch.
+- Feedback step | Phản hồi | Monitor, rebalance, and measure and report performance. | Theo dõi, tái cân bằng, đo và báo cáo hiệu quả.
 # Investors | Nhà đầu tư | 145
-- Individual investors | Cá nhân | Mục tiêu đa dạng: mua nhà, học phí, hưu trí; thay đổi theo tuổi.
-- Defined benefit pension | Hưu trí DB | Kỳ dài, thanh khoản thấp, rủi ro chịu được cao, cần thu nhập khớp nghĩa vụ.
-- Defined contribution pension | Hưu trí DC | Nhân viên tự chọn, chịu rủi ro đầu tư.
-- Endowments & foundations | Quỹ hiến tặng | Kỳ rất dài, chịu rủi ro cao; cần giữ giá trị thực và đủ mức chi.
-- Banks | Ngân hàng | Kỳ ngắn, thanh khoản cao, rủi ro thấp.
-- Insurance companies | Bảo hiểm | Nhân thọ: kỳ dài. Phi nhân thọ: kỳ ngắn. Cả hai cần thanh khoản cao, rủi ro thấp.
-- Sovereign wealth funds | Quỹ đầu tư quốc gia | Quỹ của chính phủ, mục tiêu tùy quỹ (ổn định, tiết kiệm thế hệ sau).
+- Individual investors | Cá nhân | Varied goals: buying a home, education, retirement; they change with age. | Mục tiêu đa dạng: mua nhà, học phí, hưu trí; thay đổi theo tuổi.
+- Defined benefit pension | Hưu trí DB | Long horizon, low liquidity needs, high risk tolerance, and income needed to match liabilities. | Kỳ dài, thanh khoản thấp, rủi ro chịu được cao, cần thu nhập khớp nghĩa vụ.
+- Defined contribution pension | Hưu trí DC | Employees choose their own investments and bear the investment risk. | Nhân viên tự chọn, chịu rủi ro đầu tư.
+- Endowments & foundations | Quỹ hiến tặng | Very long horizon and high risk tolerance; must preserve real value and support spending. | Kỳ rất dài, chịu rủi ro cao; cần giữ giá trị thực và đủ mức chi.
+- Banks | Ngân hàng | Short horizon, high liquidity needs, and low risk tolerance. | Kỳ ngắn, thanh khoản cao, rủi ro thấp.
+- Insurance companies | Bảo hiểm | Life: long horizon. Non-life: short horizon. Both need high liquidity and low risk. | Nhân thọ: kỳ dài. Phi nhân thọ: kỳ ngắn. Cả hai cần thanh khoản cao, rủi ro thấp.
+- Sovereign wealth funds | Quỹ đầu tư quốc gia | Government-owned funds whose goals vary (stabilization, savings for future generations). | Quỹ của chính phủ, mục tiêu tùy quỹ (ổn định, tiết kiệm thế hệ sau).
 # Asset Management | Ngành quản lý tài sản | 151
-- Active vs passive | Chủ động và thụ động | Chủ động cố vượt benchmark; thụ động mô phỏng chỉ số, phí thấp.
-- Traditional vs alternative managers | Truyền thống và thay thế | Truyền thống: cổ phiếu, trái phiếu, thu phí theo AUM. Thay thế: hedge fund, PE, có phí hiệu quả.
-- Industry trends | Xu hướng | Thụ động tăng, dùng dữ liệu lớn, robo-adviser.
+- Active vs passive | Chủ động và thụ động | Active managers try to beat a benchmark; passive managers replicate an index at low cost. | Chủ động cố vượt benchmark; thụ động mô phỏng chỉ số, phí thấp.
+- Traditional vs alternative managers | Truyền thống và thay thế | Traditional: stocks and bonds, with fees based on AUM. Alternative: hedge funds and private equity, with performance fees. | Truyền thống: cổ phiếu, trái phiếu, thu phí theo AUM. Thay thế: hedge fund, PE, có phí hiệu quả.
+- Industry trends | Xu hướng | Growth of passive investing, use of big data, and robo-advisers. | Thụ động tăng, dùng dữ liệu lớn, robo-adviser.
 # Pooled Products | Sản phẩm gộp | 155
-- Open-end vs closed-end funds | Quỹ mở và quỹ đóng | Mở: phát hành, mua lại theo NAV. Đóng: số chứng chỉ cố định, giao dịch trên sàn, có thể lệch NAV.
-- Load vs no-load | Có và không phí bán | Load fund thu phí khi mua hoặc rút.
-- Money market / bond / stock / hybrid funds | Các loại quỹ | Theo tài sản nắm giữ; money market có giá trị ổn định, rủi ro thấp.
-- ETF | Quỹ hoán đổi danh mục | Giao dịch như cổ phiếu trong ngày, có cơ chế tạo/hoàn nên bám NAV, hiệu quả thuế.
+- Open-end vs closed-end funds | Quỹ mở và quỹ đóng | Open-end: shares are issued and redeemed at NAV. Closed-end: a fixed number of shares trades on an exchange, possibly away from NAV. | Mở: phát hành, mua lại theo NAV. Đóng: số chứng chỉ cố định, giao dịch trên sàn, có thể lệch NAV.
+- Load vs no-load | Có và không phí bán | Load funds charge a fee on purchase or redemption. | Load fund thu phí khi mua hoặc rút.
+- Money market / bond / stock / hybrid funds | Các loại quỹ | Classified by holdings; money market funds have stable value and low risk. | Theo tài sản nắm giữ; money market có giá trị ổn định, rủi ro thấp.
+- ETF | Quỹ hoán đổi danh mục | Trades like a stock during the day; the creation/redemption process keeps its price near NAV, and it is tax efficient. | Giao dịch như cổ phiếu trong ngày, có cơ chế tạo/hoàn nên bám NAV, hiệu quả thuế.
 = 4 | Basics of Portfolio Planning and Construction | Lập kế hoạch và xây danh mục | 169
 # IPS | Tuyên bố chính sách đầu tư | 170
-- Investment policy statement (IPS) | Tuyên bố chính sách đầu tư | Văn bản nêu mục tiêu, ràng buộc và trách nhiệm; cần rà soát ít nhất hằng năm hoặc khi hoàn cảnh đổi.
-- Major components | Thành phần chính | Giới thiệu, mục đích, nhiệm vụ, quy trình, mục tiêu, ràng buộc, hướng dẫn đầu tư, đánh giá và phụ lục (phân bổ, tái cân bằng).
+- Investment policy statement (IPS) | Tuyên bố chính sách đầu tư | A document stating objectives, constraints, and responsibilities; review it at least annually or when circumstances change. | Văn bản nêu mục tiêu, ràng buộc và trách nhiệm; cần rà soát ít nhất hằng năm hoặc khi hoàn cảnh đổi.
+- Major components | Thành phần chính | Introduction, purpose, duties, procedures, objectives, constraints, investment guidelines, evaluation, and appendices (asset allocation, rebalancing). | Giới thiệu, mục đích, nhiệm vụ, quy trình, mục tiêu, ràng buộc, hướng dẫn đầu tư, đánh giá và phụ lục (phân bổ, tái cân bằng).
 # Objectives | Mục tiêu | 172
-- Absolute vs relative risk objectives | Mục tiêu rủi ro tuyệt đối và tương đối | Tuyệt đối: không lỗ quá 5%. Tương đối: tracking error không quá 2% so với benchmark.
-- Ability to take risk | Khả năng chịu rủi ro | Khách quan: kỳ đầu tư, thu nhập, tài sản so với nghĩa vụ.
-- Willingness to take risk | Mức sẵn lòng | Chủ quan: tâm lý, thái độ với rủi ro.
-- Overall risk tolerance | Mức chịu rủi ro chung | Khi hai yếu tố mâu thuẫn, lấy mức THẤP hơn, đồng thời trao đổi với khách.
-- Return objectives | Mục tiêu lợi suất | Tuyệt đối hoặc tương đối, nominal hoặc real, trước hoặc sau thuế; phải thực tế và khớp rủi ro.
+- Absolute vs relative risk objectives | Mục tiêu rủi ro tuyệt đối và tương đối | Absolute: lose no more than 5%. Relative: tracking error of no more than 2% against the benchmark. | Tuyệt đối: không lỗ quá 5%. Tương đối: tracking error không quá 2% so với benchmark.
+- Ability to take risk | Khả năng chịu rủi ro | Objective: time horizon, income, and assets relative to liabilities. | Khách quan: kỳ đầu tư, thu nhập, tài sản so với nghĩa vụ.
+- Willingness to take risk | Mức sẵn lòng | Subjective: psychology and attitude toward risk. | Chủ quan: tâm lý, thái độ với rủi ro.
+- Overall risk tolerance | Mức chịu rủi ro chung | When the two conflict, use the lower one and discuss it with the client. | Khi hai yếu tố mâu thuẫn, lấy mức THẤP hơn, đồng thời trao đổi với khách.
+- Return objectives | Mục tiêu lợi suất | Absolute or relative, nominal or real, pretax or after-tax; must be realistic and consistent with risk. | Tuyệt đối hoặc tương đối, nominal hoặc real, trước hoặc sau thuế; phải thực tế và khớp rủi ro.
 # Constraints | Ràng buộc | 180
-- Liquidity | Thanh khoản | Nhu cầu tiền mặt trong kỳ.
-- Time horizon | Kỳ đầu tư | Dài hơn thường chịu được rủi ro và kém thanh khoản hơn.
-- Tax concerns | Thuế | Loại nhà đầu tư, tài khoản, cách đánh thuế cổ tức và lãi vốn.
-- Legal & regulatory | Pháp lý | Luật giới hạn phân bổ, ví dụ quỹ hưu, giao dịch nội bộ.
-- Unique circumstances & ESG | Hoàn cảnh riêng và ESG | Tôn giáo, đạo đức, tài sản đang có; ESG: negative screening, best-in-class, thematic, impact investing, engagement, ESG integration.
+- Liquidity | Thanh khoản | Cash needs during the period. | Nhu cầu tiền mặt trong kỳ.
+- Time horizon | Kỳ đầu tư | A longer horizon usually allows more risk and less liquidity. | Dài hơn thường chịu được rủi ro và kém thanh khoản hơn.
+- Tax concerns | Thuế | The type of investor and account, and how dividends and capital gains are taxed. | Loại nhà đầu tư, tài khoản, cách đánh thuế cổ tức và lãi vốn.
+- Legal & regulatory | Pháp lý | Laws that limit allocations, for example for pension funds, and rules on insider trading. | Luật giới hạn phân bổ, ví dụ quỹ hưu, giao dịch nội bộ.
+- Unique circumstances & ESG | Hoàn cảnh riêng và ESG | Religion, ethics, and existing holdings; ESG: negative screening, best-in-class, thematic, impact investing, engagement, ESG integration. | Tôn giáo, đạo đức, tài sản đang có; ESG: negative screening, best-in-class, thematic, impact investing, engagement, ESG integration.
 # Asset Allocation | Phân bổ tài sản | 188
-- Capital market expectations | Kỳ vọng thị trường vốn | Dự báo lợi suất, rủi ro, tương quan của các loại tài sản.
-- Strategic asset allocation (SAA) | Phân bổ chiến lược | Tỷ trọng DÀI hạn cho các loại tài sản, khớp mục tiêu trong IPS; là nguồn chính của lợi suất.
-- Asset class specification | Xác định loại tài sản | Tương quan cao trong cùng loại, thấp giữa các loại, không chồng chéo và bao phủ thị trường.
-- Tactical asset allocation (TAA) | Phân bổ chiến thuật | Lệch ngắn hạn khỏi SAA để tận dụng cơ hội.
-- Security selection | Chọn chứng khoán | Chọn từng chứng khoán kỳ vọng vượt benchmark.
-- Core–satellite | Lõi và vệ tinh | Phần lớn đầu tư thụ động, phần nhỏ chủ động; tránh giao dịch bù trừ nhau, tiết kiệm thuế, phí.
-- Rebalancing policy | Chính sách tái cân bằng | Đưa tỷ trọng về mục tiêu theo lịch hoặc theo ngưỡng.
+- Capital market expectations | Kỳ vọng thị trường vốn | Forecasts of asset class returns, risks, and correlations. | Dự báo lợi suất, rủi ro, tương quan của các loại tài sản.
+- Strategic asset allocation (SAA) | Phân bổ chiến lược | Long-term target weights for asset classes, consistent with the IPS; the main driver of returns. | Tỷ trọng DÀI hạn cho các loại tài sản, khớp mục tiêu trong IPS; là nguồn chính của lợi suất.
+- Asset class specification | Xác định loại tài sản | High correlation within a class, low correlation between classes, no overlap, and full coverage of the market. | Tương quan cao trong cùng loại, thấp giữa các loại, không chồng chéo và bao phủ thị trường.
+- Tactical asset allocation (TAA) | Phân bổ chiến thuật | Short-term deviations from the SAA to exploit opportunities. | Lệch ngắn hạn khỏi SAA để tận dụng cơ hội.
+- Security selection | Chọn chứng khoán | Choosing individual securities expected to beat the benchmark. | Chọn từng chứng khoán kỳ vọng vượt benchmark.
+- Core–satellite | Lõi và vệ tinh | Most of the portfolio is passive and a small part is active; avoids offsetting trades and saves taxes and fees. | Phần lớn đầu tư thụ động, phần nhỏ chủ động; tránh giao dịch bù trừ nhau, tiết kiệm thuế, phí.
+- Rebalancing policy | Chính sách tái cân bằng | Returns weights to target on a schedule or when they pass a threshold. | Đưa tỷ trọng về mục tiêu theo lịch hoặc theo ngưỡng.
 = 5 | The Behavioral Biases of Individuals | Thiên lệch hành vi | 213
 # Cognitive: Belief Perseverance | Nhận thức: cố chấp niềm tin | 215
-- Cognitive vs emotional | Nhận thức và cảm xúc | Cognitive: lỗi suy luận, có thể SỬA bằng giáo dục, thông tin. Emotional: do cảm xúc, khó sửa nên thường phải thích ứng.
-- Conservatism bias | Bảo thủ | Giữ quan điểm cũ, phản ứng chậm với thông tin mới.
-- Confirmation bias | Xác nhận | Tìm, chú ý thông tin ủng hộ niềm tin, bỏ qua thông tin trái.
-- Representativeness bias | Đại diện | Phân loại theo khuôn mẫu: base-rate neglect và sample-size neglect.
-- Illusion of control | Ảo tưởng kiểm soát | Tin rằng mình kiểm soát được kết quả vốn không kiểm soát được; dẫn đến giao dịch nhiều, kém đa dạng.
-- Hindsight bias | Nhận thức muộn | Cho rằng sự kiện đã qua là dễ đoán; đánh giá quá cao khả năng dự báo.
+- Cognitive vs emotional | Nhận thức và cảm xúc | Cognitive: faulty reasoning that can be corrected with education and information. Emotional: comes from feelings and is harder to correct, so it usually has to be accommodated. | Cognitive: lỗi suy luận, có thể SỬA bằng giáo dục, thông tin. Emotional: do cảm xúc, khó sửa nên thường phải thích ứng.
+- Conservatism bias | Bảo thủ | Holding on to prior views and reacting slowly to new information. | Giữ quan điểm cũ, phản ứng chậm với thông tin mới.
+- Confirmation bias | Xác nhận | Seeking and noticing information that supports a belief and ignoring what contradicts it. | Tìm, chú ý thông tin ủng hộ niềm tin, bỏ qua thông tin trái.
+- Representativeness bias | Đại diện | Classifying by stereotypes: base-rate neglect and sample-size neglect. | Phân loại theo khuôn mẫu: base-rate neglect và sample-size neglect.
+- Illusion of control | Ảo tưởng kiểm soát | Believing one can control outcomes that are beyond control; leads to overtrading and poor diversification. | Tin rằng mình kiểm soát được kết quả vốn không kiểm soát được; dẫn đến giao dịch nhiều, kém đa dạng.
+- Hindsight bias | Nhận thức muộn | Seeing past events as having been predictable; leads to overestimating one's ability to forecast. | Cho rằng sự kiện đã qua là dễ đoán; đánh giá quá cao khả năng dự báo.
 # Cognitive: Processing Errors | Nhận thức: lỗi xử lý | 220
-- Anchoring and adjustment | Mỏ neo | Bám vào con số ban đầu, như giá mua, và điều chỉnh quá ít.
-- Mental accounting | Kế toán tinh thần | Chia tiền thành các “ngăn” riêng, bỏ qua tương quan giữa chúng.
-- Framing bias | Khung trình bày | Quyết định thay đổi theo cách thông tin được diễn đạt.
-- Availability bias | Sẵn có | Đánh giá xác suất theo điều dễ nhớ: retrievability, categorization, narrow range of experience, resonance.
+- Anchoring and adjustment | Mỏ neo | Clinging to an initial number, such as the purchase price, and adjusting too little. | Bám vào con số ban đầu, như giá mua, và điều chỉnh quá ít.
+- Mental accounting | Kế toán tinh thần | Dividing money into separate "buckets" and ignoring the correlations between them. | Chia tiền thành các “ngăn” riêng, bỏ qua tương quan giữa chúng.
+- Framing bias | Khung trình bày | Decisions change depending on how information is presented. | Quyết định thay đổi theo cách thông tin được diễn đạt.
+- Availability bias | Sẵn có | Judging probability by what comes easily to mind: retrievability, categorization, narrow range of experience, resonance. | Đánh giá xác suất theo điều dễ nhớ: retrievability, categorization, narrow range of experience, resonance.
 # Emotional Biases | Thiên lệch cảm xúc | 227
-- Loss aversion | Sợ lỗ | Đau vì lỗ hơn vui vì lãi; dẫn đến disposition effect: bán cổ phiếu lãi quá sớm, giữ cổ phiếu lỗ quá lâu.
-- Overconfidence | Quá tự tin | Tin quá mức vào khả năng, thông tin của mình (illusion of knowledge, self-attribution).
-- Self-control bias | Thiếu tự chủ | Hy sinh mục tiêu dài hạn vì thỏa mãn ngắn hạn, như tiết kiệm không đủ cho hưu trí.
-- Status quo bias | Giữ nguyên hiện trạng | Không thay đổi danh mục vì ngại hành động.
-- Endowment bias | Sở hữu | Đánh giá cao hơn tài sản chỉ vì mình đang có, ví dụ thừa kế.
-- Regret-aversion bias | Sợ hối tiếc | Không hành động hoặc theo đám đông để tránh hối tiếc.
+- Loss aversion | Sợ lỗ | Losses hurt more than gains please; leads to the disposition effect: selling winners too early and holding losers too long. | Đau vì lỗ hơn vui vì lãi; dẫn đến disposition effect: bán cổ phiếu lãi quá sớm, giữ cổ phiếu lỗ quá lâu.
+- Overconfidence | Quá tự tin | Too much faith in one's own ability and information (illusion of knowledge, self-attribution). | Tin quá mức vào khả năng, thông tin của mình (illusion of knowledge, self-attribution).
+- Self-control bias | Thiếu tự chủ | Sacrificing long-term goals for short-term satisfaction, such as saving too little for retirement. | Hy sinh mục tiêu dài hạn vì thỏa mãn ngắn hạn, như tiết kiệm không đủ cho hưu trí.
+- Status quo bias | Giữ nguyên hiện trạng | Leaving the portfolio unchanged out of reluctance to act. | Không thay đổi danh mục vì ngại hành động.
+- Endowment bias | Sở hữu | Valuing an asset more just because one owns it, such as an inheritance. | Đánh giá cao hơn tài sản chỉ vì mình đang có, ví dụ thừa kế.
+- Regret-aversion bias | Sợ hối tiếc | Failing to act, or following the crowd, to avoid regret. | Không hành động hoặc theo đám đông để tránh hối tiếc.
 # Market Behavior | Hành vi thị trường | 236
-- Momentum | Quán tính | Lợi suất gần đây tiếp diễn ngắn hạn; do herding, recency, hối tiếc vì bỏ lỡ.
-- Bubbles & crashes | Bong bóng và sụp đổ | Giá lệch xa giá trị cơ bản do quá tự tin, xác nhận, thác thông tin.
-- Value effect & halo effect | Hiệu ứng giá trị và hào quang | Halo: ấn tượng tốt một mặt lan sang đánh giá chung, khiến cổ phiếu growth bị định giá cao. Home bias: thiên vị cổ phiếu trong nước.
+- Momentum | Quán tính | Recent returns continue in the short run; driven by herding, recency, and regret at missing out. | Lợi suất gần đây tiếp diễn ngắn hạn; do herding, recency, hối tiếc vì bỏ lỡ.
+- Bubbles & crashes | Bong bóng và sụp đổ | Prices move far from fundamental value because of overconfidence, confirmation bias, and information cascades. | Giá lệch xa giá trị cơ bản do quá tự tin, xác nhận, thác thông tin.
+- Value effect & halo effect | Hiệu ứng giá trị và hào quang | Halo: a good impression in one area spreads to the overall judgment, so growth stocks become overvalued. Home bias: a preference for domestic stocks. | Halo: ấn tượng tốt một mặt lan sang đánh giá chung, khiến cổ phiếu growth bị định giá cao. Home bias: thiên vị cổ phiếu trong nước.
 = 6 | Introduction to Risk Management | Nhập môn quản trị rủi ro | 249
 # Process & Framework | Quy trình và khung | 251
-- Risk management | Quản trị rủi ro | Xác định mức rủi ro muốn chịu, đo mức đang chịu và điều chỉnh để khớp; KHÔNG phải tối thiểu hóa rủi ro.
-- Risk management framework | Khung quản trị | Governance, nhận diện và đo lường, hạ tầng, chính sách và quy trình, giám sát, truyền thông, phân tích chiến lược.
+- Risk management | Quản trị rủi ro | Define the desired level of risk, measure the actual level, and adjust to match; the goal is not to minimize risk. | Xác định mức rủi ro muốn chịu, đo mức đang chịu và điều chỉnh để khớp; KHÔNG phải tối thiểu hóa rủi ro.
+- Risk management framework | Khung quản trị | Governance, identification and measurement, infrastructure, policies and processes, monitoring, communication, and strategic analysis. | Governance, nhận diện và đo lường, hạ tầng, chính sách và quy trình, giám sát, truyền thông, phân tích chiến lược.
 # Governance, Tolerance, Budgeting | Quản trị, mức chịu, ngân sách | 259
-- Risk governance | Quản trị rủi ro cấp cao | Hội đồng chỉ đạo từ trên xuống, toàn doanh nghiệp; có ủy ban rủi ro và chief risk officer độc lập.
-- Risk tolerance | Mức chịu rủi ro | Mức rủi ro tổ chức sẵn lòng, có khả năng chịu để đạt mục tiêu; xác định TRƯỚC khủng hoảng.
-- Risk budgeting | Ngân sách rủi ro | Phân bổ mức rủi ro cho các hoạt động, đo bằng beta, VaR, duration…; buộc cân nhắc đánh đổi.
+- Risk governance | Quản trị rủi ro cấp cao | Top-down, enterprise-wide direction from the board; includes a risk committee and an independent chief risk officer. | Hội đồng chỉ đạo từ trên xuống, toàn doanh nghiệp; có ủy ban rủi ro và chief risk officer độc lập.
+- Risk tolerance | Mức chịu rủi ro | How much risk an organization is willing and able to bear to reach its goals; set before a crisis. | Mức rủi ro tổ chức sẵn lòng, có khả năng chịu để đạt mục tiêu; xác định TRƯỚC khủng hoảng.
+- Risk budgeting | Ngân sách rủi ro | Allocates risk among activities, measured by beta, VaR, duration, and so on; forces trade-offs to be considered. | Phân bổ mức rủi ro cho các hoạt động, đo bằng beta, VaR, duration…; buộc cân nhắc đánh đổi.
 # Risk Identification | Nhận diện rủi ro | 267
-- Market, credit, liquidity risk | Rủi ro tài chính | Market: lãi suất, giá cổ phiếu, tỷ giá, hàng hóa. Credit: đối tác không trả. Liquidity: phải bán lỗ do chi phí giao dịch.
-- Non-financial risks | Rủi ro phi tài chính | Operational, settlement, legal, compliance, model, tail, solvency, regulatory, political, cyber.
-- Health, mortality, longevity risk | Rủi ro cá nhân | Sức khỏe, mất sớm, và sống lâu hơn tiền.
-- Risk interactions | Tương tác rủi ro | Rủi ro có thể cộng hưởng, nhất là khi căng thẳng; ví dụ wrong-way risk.
+- Market, credit, liquidity risk | Rủi ro tài chính | Market: interest rates, equity prices, exchange rates, commodities. Credit: a counterparty fails to pay. Liquidity: selling at a loss because of trading costs. | Market: lãi suất, giá cổ phiếu, tỷ giá, hàng hóa. Credit: đối tác không trả. Liquidity: phải bán lỗ do chi phí giao dịch.
+- Non-financial risks | Rủi ro phi tài chính | Operational, settlement, legal, compliance, model, tail, solvency, regulatory, political, and cyber. | Operational, settlement, legal, compliance, model, tail, solvency, regulatory, political, cyber.
+- Health, mortality, longevity risk | Rủi ro cá nhân | Poor health, dying early, and outliving one's money. | Sức khỏe, mất sớm, và sống lâu hơn tiền.
+- Risk interactions | Tương tác rủi ro | Risks can compound one another, especially under stress; wrong-way risk is an example. | Rủi ro có thể cộng hưởng, nhất là khi căng thẳng; ví dụ wrong-way risk.
 # Measuring & Modifying | Đo và điều chỉnh | 276
-- Risk drivers & metrics | Động lực và thước đo | Standard deviation, beta, duration; với option: delta (bậc 1), gamma (bậc 2), vega (biến động), rho (lãi suất).
-- Value at risk (VaR) | Giá trị chịu rủi ro | Mức lỗ TỐI THIỂU dự kiến vượt qua với xác suất cho trước trong một kỳ. VaR 5% một ngày = $1 triệu: 5% số ngày lỗ ít nhất $1 triệu.
-- Conditional VaR (CVaR) | VaR có điều kiện | Lỗ trung bình KHI lỗ vượt VaR, đo rủi ro đuôi.
-- Stress test & scenario analysis | Kiểm tra sức chịu đựng | Xem kết quả trong tình huống cực đoan, bổ sung cho VaR.
-- Prevention & avoidance | Phòng ngừa và tránh | Không tham gia hoạt động gây rủi ro hoặc tăng kiểm soát.
-- Acceptance (self-insurance) | Chấp nhận | Tự chịu, lập quỹ dự phòng; đa dạng hóa là cách chấp nhận hiệu quả.
-- Risk transfer | Chuyển giao | Bảo hiểm, surety bond, fidelity bond, điều khoản bồi thường.
-- Risk shifting | Dịch chuyển | Dùng phái sinh để đổi phân phối kết quả.
+- Risk drivers & metrics | Động lực và thước đo | Standard deviation, beta, duration; for options: delta (first order), gamma (second order), vega (volatility), rho (interest rates). | Standard deviation, beta, duration; với option: delta (bậc 1), gamma (bậc 2), vega (biến động), rho (lãi suất).
+- Value at risk (VaR) | Giá trị chịu rủi ro | The minimum loss expected to be exceeded with a given probability over a period. A one-day 5% VaR of $1 million means losses of at least $1 million on 5% of days. | Mức lỗ TỐI THIỂU dự kiến vượt qua với xác suất cho trước trong một kỳ. VaR 5% một ngày = $1 triệu: 5% số ngày lỗ ít nhất $1 triệu.
+- Conditional VaR (CVaR) | VaR có điều kiện | The average loss when losses exceed VaR; measures tail risk. | Lỗ trung bình KHI lỗ vượt VaR, đo rủi ro đuôi.
+- Stress test & scenario analysis | Kiểm tra sức chịu đựng | Examine results under extreme conditions, as a complement to VaR. | Xem kết quả trong tình huống cực đoan, bổ sung cho VaR.
+- Prevention & avoidance | Phòng ngừa và tránh | Avoid the risky activity or strengthen controls. | Không tham gia hoạt động gây rủi ro hoặc tăng kiểm soát.
+- Acceptance (self-insurance) | Chấp nhận | Bear the risk oneself and set up a reserve; diversification is an efficient way of accepting risk. | Tự chịu, lập quỹ dự phòng; đa dạng hóa là cách chấp nhận hiệu quả.
+- Risk transfer | Chuyển giao | Insurance, surety bonds, fidelity bonds, and indemnity clauses. | Bảo hiểm, surety bond, fidelity bond, điều khoản bồi thường.
+- Risk shifting | Dịch chuyển | Uses derivatives to change the distribution of outcomes. | Dùng phái sinh để đổi phân phối kết quả.

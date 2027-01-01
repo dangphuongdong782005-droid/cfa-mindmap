@@ -1,131 +1,131 @@
 @ 3 | Corporate Issuers | Tổ chức phát hành doanh nghiệp | 20
 = 1 | Organizational Forms, Corporate Issuer Features, and Ownership | Hình thức tổ chức và sở hữu | 11
 # Organizational Forms | Hình thức tổ chức | 14
-- Sole proprietorship | Doanh nghiệp tư nhân | Một chủ, không có tư cách pháp nhân riêng; chủ tự quản lý, chịu trách nhiệm VÔ HẠN, lợi nhuận chịu thuế như thu nhập cá nhân.
-- General partnership | Hợp danh | Từ hai chủ trở lên theo thỏa thuận hợp danh; các thành viên đều chịu trách nhiệm vô hạn.
-- Limited partnership | Hợp danh hữu hạn | Ít nhất một general partner chịu trách nhiệm vô hạn và điều hành; limited partners chỉ chịu trách nhiệm trong phần vốn góp.
-- Private limited company | Công ty hữu hạn tư nhân | Trách nhiệm hữu hạn, hạn chế số chủ sở hữu và chuyển nhượng, thường được pass-through taxation.
-- Public limited company (corporation) | Công ty đại chúng hữu hạn | Pháp nhân riêng, trách nhiệm hữu hạn, chuyển nhượng dễ, huy động vốn tốt nhất; có thể bị đánh thuế hai lần.
+- Sole proprietorship | Doanh nghiệp tư nhân | One owner and no separate legal identity; the owner manages the business, bears unlimited liability, and is taxed on profits as personal income. | Một chủ, không có tư cách pháp nhân riêng; chủ tự quản lý, chịu trách nhiệm VÔ HẠN, lợi nhuận chịu thuế như thu nhập cá nhân.
+- General partnership | Hợp danh | Two or more owners under a partnership agreement; all partners bear unlimited liability. | Từ hai chủ trở lên theo thỏa thuận hợp danh; các thành viên đều chịu trách nhiệm vô hạn.
+- Limited partnership | Hợp danh hữu hạn | At least one general partner runs the business with unlimited liability; limited partners are liable only up to their investment. | Ít nhất một general partner chịu trách nhiệm vô hạn và điều hành; limited partners chỉ chịu trách nhiệm trong phần vốn góp.
+- Private limited company | Công ty hữu hạn tư nhân | Limited liability, with restrictions on the number of owners and on share transfers; often taxed on a pass-through basis. | Trách nhiệm hữu hạn, hạn chế số chủ sở hữu và chuyển nhượng, thường được pass-through taxation.
+- Public limited company (corporation) | Công ty đại chúng hữu hạn | A separate legal entity with limited liability, easy transfer of ownership, and the best access to capital; may face double taxation. | Pháp nhân riêng, trách nhiệm hữu hạn, chuyển nhượng dễ, huy động vốn tốt nhất; có thể bị đánh thuế hai lần.
 # Corporate Issuer Features | Đặc điểm công ty phát hành | 23
-- Legal identity | Tư cách pháp nhân | Công ty là thực thể tách biệt với chủ sở hữu: ký hợp đồng, vay, kiện và bị kiện.
-- Owner–manager separation | Tách sở hữu và quản lý | Cổ đông bầu hội đồng quản trị, hội đồng bổ nhiệm ban điều hành; phát sinh vấn đề đại diện.
-- Limited liability | Trách nhiệm hữu hạn | Cổ đông chỉ mất tối đa số vốn đã góp.
-- Double taxation | Đánh thuế hai lần | Lợi nhuận chịu thuế ở công ty rồi cổ tức lại chịu thuế ở cổ đông. | Thuế suất hiệu dụng trên phần chia = t_c + (1 − t_c)·t_d
+- Legal identity | Tư cách pháp nhân | The company is an entity separate from its owners: it can sign contracts, borrow, sue, and be sued. | Công ty là thực thể tách biệt với chủ sở hữu: ký hợp đồng, vay, kiện và bị kiện.
+- Owner–manager separation | Tách sở hữu và quản lý | Shareholders elect the board and the board appoints management; this creates agency problems. | Cổ đông bầu hội đồng quản trị, hội đồng bổ nhiệm ban điều hành; phát sinh vấn đề đại diện.
+- Limited liability | Trách nhiệm hữu hạn | Shareholders can lose no more than they invested. | Cổ đông chỉ mất tối đa số vốn đã góp.
+- Double taxation | Đánh thuế hai lần | Profits are taxed at the company level, and dividends are taxed again at the shareholder level. | Lợi nhuận chịu thuế ở công ty rồi cổ tức lại chịu thuế ở cổ đông. | Effective tax rate on distributed profit = t_c + (1 − t_c)·t_d
 # Public vs Private | Đại chúng và tư nhân | 29
-- Public company | Công ty niêm yết | Cổ phiếu giao dịch trên sàn: thanh khoản và minh bạch giá cao, nghĩa vụ công bố thông tin lớn.
-- Private company | Công ty chưa niêm yết | Không có giá thị trường sẵn, phát hành qua private placement cho nhà đầu tư đủ điều kiện, ít phải công bố.
-- Market capitalization | Vốn hóa thị trường | Giá trị thị trường của vốn cổ phần. | Market cap = Giá cổ phiếu × Số cổ phiếu lưu hành
-- Enterprise value | Giá trị doanh nghiệp | Giá trị toàn bộ hoạt động với mọi người cấp vốn. | EV = Market cap + Nợ ròng (nợ − tiền)
-- Free float | Tỷ lệ tự do chuyển nhượng | Phần cổ phiếu thực sự được giao dịch, không gồm phần nội bộ và cổ đông chiến lược nắm.
-- IPO / direct listing / SPAC | Các đường lên sàn | IPO: bán cổ phiếu mới qua bảo lãnh. Direct listing: niêm yết cổ phiếu có sẵn, không huy động vốn mới. SPAC: công ty vỏ bọc đã niêm yết mua lại công ty tư nhân.
-- LBO / MBO | Mua lại bằng vay nợ | Cách đưa công ty đại chúng thành tư nhân; MBO là khi chính ban quản lý đứng ra mua.
+- Public company | Công ty niêm yết | Shares trade on an exchange: high liquidity and price transparency, with extensive disclosure requirements. | Cổ phiếu giao dịch trên sàn: thanh khoản và minh bạch giá cao, nghĩa vụ công bố thông tin lớn.
+- Private company | Công ty chưa niêm yết | No readily available market price; issues securities by private placement to qualified investors and discloses less. | Không có giá thị trường sẵn, phát hành qua private placement cho nhà đầu tư đủ điều kiện, ít phải công bố.
+- Market capitalization | Vốn hóa thị trường | The market value of the company's equity. | Giá trị thị trường của vốn cổ phần. | Market cap = Share price × Shares outstanding
+- Enterprise value | Giá trị doanh nghiệp | The value of the whole business to all providers of capital. | Giá trị toàn bộ hoạt động với mọi người cấp vốn. | EV = Market cap + Net debt (debt − cash)
+- Free float | Tỷ lệ tự do chuyển nhượng | The shares actually available for trading, excluding those held by insiders and strategic shareholders. | Phần cổ phiếu thực sự được giao dịch, không gồm phần nội bộ và cổ đông chiến lược nắm.
+- IPO / direct listing / SPAC | Các đường lên sàn | IPO: new shares sold through underwriters. Direct listing: existing shares are listed and no new capital is raised. SPAC: a listed shell company acquires a private company. | IPO: bán cổ phiếu mới qua bảo lãnh. Direct listing: niêm yết cổ phiếu có sẵn, không huy động vốn mới. SPAC: công ty vỏ bọc đã niêm yết mua lại công ty tư nhân.
+- LBO / MBO | Mua lại bằng vay nợ | Ways to take a public company private; in an MBO, the company's own managers are the buyers. | Cách đưa công ty đại chúng thành tư nhân; MBO là khi chính ban quản lý đứng ra mua.
 = 2 | Investors and Other Stakeholders | Nhà đầu tư và các bên liên quan | 45
 # Lenders vs Shareholders | Chủ nợ và cổ đông | 47
-- Debt claim | Quyền của chủ nợ | Quyền hợp đồng nhận lãi và gốc, ưu tiên trước cổ đông, không có quyền biểu quyết. Lợi ích bị giới hạn, chi phí lãi được khấu trừ thuế.
-- Equity claim | Quyền của cổ đông | Quyền hưởng phần còn lại (residual claim), có quyền biểu quyết; upside không giới hạn, downside tối đa là vốn góp.
-- Lender–shareholder conflict | Xung đột chủ nợ và cổ đông | Cổ đông thích rủi ro, đòn bẩy và chia cổ tức cao hơn; chủ nợ thích dòng tiền ổn định, ít nợ thêm.
+- Debt claim | Quyền của chủ nợ | A contractual right to interest and principal, ranking ahead of shareholders, with no voting rights. Upside is limited, and interest is tax deductible for the issuer. | Quyền hợp đồng nhận lãi và gốc, ưu tiên trước cổ đông, không có quyền biểu quyết. Lợi ích bị giới hạn, chi phí lãi được khấu trừ thuế.
+- Equity claim | Quyền của cổ đông | A residual claim with voting rights; upside is unlimited and the maximum loss is the amount invested. | Quyền hưởng phần còn lại (residual claim), có quyền biểu quyết; upside không giới hạn, downside tối đa là vốn góp.
+- Lender–shareholder conflict | Xung đột chủ nợ và cổ đông | Shareholders prefer more risk, leverage, and dividends; lenders prefer stable cash flows and little additional debt. | Cổ đông thích rủi ro, đòn bẩy và chia cổ tức cao hơn; chủ nợ thích dòng tiền ổn định, ít nợ thêm.
 # Stakeholders | Các bên liên quan | 56
-- Shareholder theory | Thuyết cổ đông | Mục tiêu của công ty là tối đa hóa giá trị cho cổ đông.
-- Stakeholder theory | Thuyết các bên liên quan | Công ty cân bằng lợi ích của cổ đông, chủ nợ, nhân viên, khách hàng, nhà cung cấp, chính phủ, cộng đồng.
-- Board of directors | Hội đồng quản trị | Do cổ đông bầu để thuê, giám sát ban điều hành và định hướng chiến lược. Có thành viên nội bộ (inside) và độc lập (independent).
-- One-tier vs two-tier board | Hội đồng một và hai cấp | Một cấp: gồm cả thành viên điều hành và không điều hành. Hai cấp: hội đồng giám sát tách khỏi hội đồng điều hành.
+- Shareholder theory | Thuyết cổ đông | The company's goal is to maximize value for shareholders. | Mục tiêu của công ty là tối đa hóa giá trị cho cổ đông.
+- Stakeholder theory | Thuyết các bên liên quan | The company balances the interests of shareholders, lenders, employees, customers, suppliers, governments, and communities. | Công ty cân bằng lợi ích của cổ đông, chủ nợ, nhân viên, khách hàng, nhà cung cấp, chính phủ, cộng đồng.
+- Board of directors | Hội đồng quản trị | Elected by shareholders to hire and oversee management and guide strategy. Includes inside and independent directors. | Do cổ đông bầu để thuê, giám sát ban điều hành và định hướng chiến lược. Có thành viên nội bộ (inside) và độc lập (independent).
+- One-tier vs two-tier board | Hội đồng một và hai cấp | One-tier: executive and non-executive directors sit on one board. Two-tier: a supervisory board is separate from the management board. | Một cấp: gồm cả thành viên điều hành và không điều hành. Hai cấp: hội đồng giám sát tách khỏi hội đồng điều hành.
 # ESG Considerations | Yếu tố ESG | 63
-- Environmental factors | Yếu tố môi trường | Biến đổi khí hậu, ô nhiễm, dùng tài nguyên. Gồm physical risk (thiệt hại vật lý) và transition risk (chuyển đổi sang nền kinh tế ít carbon).
-- Stranded assets | Tài sản mắc kẹt | Tài sản mất giá trị kinh tế do chuyển đổi năng lượng, như trữ lượng nhiên liệu hóa thạch không được khai thác.
-- Social factors | Yếu tố xã hội | Nhân quyền, an toàn lao động, bảo mật dữ liệu, đa dạng, quan hệ cộng đồng.
-- Governance factors | Yếu tố quản trị | Cơ cấu sở hữu, độc lập hội đồng, chế độ lương thưởng, quyền cổ đông, kiểm soát nội bộ.
+- Environmental factors | Yếu tố môi trường | Climate change, pollution, and resource use. Includes physical risk (physical damage) and transition risk (moving to a low-carbon economy). | Biến đổi khí hậu, ô nhiễm, dùng tài nguyên. Gồm physical risk (thiệt hại vật lý) và transition risk (chuyển đổi sang nền kinh tế ít carbon).
+- Stranded assets | Tài sản mắc kẹt | Assets that lose economic value because of the energy transition, such as fossil fuel reserves that will not be extracted. | Tài sản mất giá trị kinh tế do chuyển đổi năng lượng, như trữ lượng nhiên liệu hóa thạch không được khai thác.
+- Social factors | Yếu tố xã hội | Human rights, workplace safety, data privacy, diversity, and community relations. | Nhân quyền, an toàn lao động, bảo mật dữ liệu, đa dạng, quan hệ cộng đồng.
+- Governance factors | Yếu tố quản trị | Ownership structure, board independence, compensation, shareholder rights, and internal controls. | Cơ cấu sở hữu, độc lập hội đồng, chế độ lương thưởng, quyền cổ đông, kiểm soát nội bộ.
 = 3 | Corporate Governance: Conflicts, Mechanisms, Risks, and Benefits | Quản trị công ty | 75
 # Conflicts | Xung đột lợi ích | 78
-- Principal–agent relationship | Quan hệ ủy quyền và đại diện | Principal thuê agent hành động vì lợi ích của mình; xung đột phát sinh do lợi ích khác nhau và bất cân xứng thông tin.
-- Agency costs | Chi phí đại diện | Chi phí trực tiếp (giám sát, kiểm toán) và gián tiếp (cơ hội bỏ lỡ) do xung đột này.
-- Manager–shareholder conflict | Quản lý và cổ đông | Lười biếng, lạm dụng đặc quyền, xây “đế chế”, cố thủ vị trí, chấp nhận rủi ro không phù hợp.
-- Controlling vs minority shareholders | Cổ đông kiểm soát và thiểu số | Cổ đông kiểm soát có thể lấn át thiểu số, ví dụ qua related-party transactions.
-- Dual-class shares | Cổ phiếu hai hạng | Một hạng có quyền biểu quyết vượt trội, giúp người sáng lập giữ kiểm soát với phần vốn nhỏ.
-- Shareholder–creditor conflict | Cổ đông và chủ nợ | Cổ đông có thể tăng đòn bẩy hoặc chia cổ tức lớn, làm rủi ro của chủ nợ tăng.
+- Principal–agent relationship | Quan hệ ủy quyền và đại diện | A principal hires an agent to act in the principal's interest; conflicts arise from differing interests and information asymmetry. | Principal thuê agent hành động vì lợi ích của mình; xung đột phát sinh do lợi ích khác nhau và bất cân xứng thông tin.
+- Agency costs | Chi phí đại diện | The direct costs (monitoring, audits) and indirect costs (missed opportunities) of these conflicts. | Chi phí trực tiếp (giám sát, kiểm toán) và gián tiếp (cơ hội bỏ lỡ) do xung đột này.
+- Manager–shareholder conflict | Quản lý và cổ đông | Shirking, excessive perks, empire building, entrenchment, and taking an inappropriate level of risk. | Lười biếng, lạm dụng đặc quyền, xây “đế chế”, cố thủ vị trí, chấp nhận rủi ro không phù hợp.
+- Controlling vs minority shareholders | Cổ đông kiểm soát và thiểu số | Controlling shareholders can override minority shareholders, for example through related-party transactions. | Cổ đông kiểm soát có thể lấn át thiểu số, ví dụ qua related-party transactions.
+- Dual-class shares | Cổ phiếu hai hạng | One class carries superior voting rights, letting founders keep control with a small share of the equity. | Một hạng có quyền biểu quyết vượt trội, giúp người sáng lập giữ kiểm soát với phần vốn nhỏ.
+- Shareholder–creditor conflict | Cổ đông và chủ nợ | Shareholders may raise leverage or pay large dividends, increasing the risk borne by creditors. | Cổ đông có thể tăng đòn bẩy hoặc chia cổ tức lớn, làm rủi ro của chủ nợ tăng.
 # Governance Mechanisms | Cơ chế quản trị | 84
-- Corporate reporting & transparency | Báo cáo và minh bạch | Giảm bất cân xứng thông tin để cổ đông và chủ nợ đánh giá, giám sát công ty.
-- Shareholder meetings | Họp cổ đông | AGM họp thường niên; EGM họp bất thường cho việc lớn như sáp nhập. Biểu quyết trực tiếp hoặc qua proxy.
-- Straight vs cumulative voting | Bầu thường và bầu dồn phiếu | Cumulative voting cho dồn toàn bộ phiếu vào một ứng viên, giúp cổ đông thiểu số có đại diện.
-- Shareholder activism | Chủ động cổ đông | Gây áp lực thay đổi qua proxy contest, kiến nghị, kiện tụng (derivative lawsuit) hoặc tender offer.
-- Creditor mechanisms | Cơ chế của chủ nợ | Bond indenture, covenant, tài sản bảo đảm, ủy ban chủ nợ.
-- Board committees | Các ủy ban hội đồng | Audit (giám sát báo cáo tài chính), Nomination/Governance (chọn thành viên), Compensation (lương thưởng), thêm Risk, Investment.
+- Corporate reporting & transparency | Báo cáo và minh bạch | Reduces information asymmetry so that shareholders and creditors can assess and monitor the company. | Giảm bất cân xứng thông tin để cổ đông và chủ nợ đánh giá, giám sát công ty.
+- Shareholder meetings | Họp cổ đông | The AGM is held every year; an EGM is called for major matters such as mergers. Votes are cast in person or by proxy. | AGM họp thường niên; EGM họp bất thường cho việc lớn như sáp nhập. Biểu quyết trực tiếp hoặc qua proxy.
+- Straight vs cumulative voting | Bầu thường và bầu dồn phiếu | Cumulative voting lets shareholders give all their votes to one candidate, helping minority shareholders gain representation. | Cumulative voting cho dồn toàn bộ phiếu vào một ứng viên, giúp cổ đông thiểu số có đại diện.
+- Shareholder activism | Chủ động cổ đông | Pressing for change through proxy contests, shareholder proposals, litigation (derivative lawsuits), or tender offers. | Gây áp lực thay đổi qua proxy contest, kiến nghị, kiện tụng (derivative lawsuit) hoặc tender offer.
+- Creditor mechanisms | Cơ chế của chủ nợ | Bond indentures, covenants, collateral, and creditor committees. | Bond indenture, covenant, tài sản bảo đảm, ủy ban chủ nợ.
+- Board committees | Các ủy ban hội đồng | Audit (oversees financial reporting), nomination/governance (selects directors), and compensation (pay), plus risk and investment committees. | Audit (giám sát báo cáo tài chính), Nomination/Governance (chọn thành viên), Compensation (lương thưởng), thêm Risk, Investment.
 # Risks & Benefits | Rủi ro và lợi ích | 93
-- Poor governance risks | Rủi ro quản trị kém | Kiểm soát yếu, quyết định sai, kiện tụng, mất uy tín, tăng chi phí vốn, vỡ nợ.
-- Effective governance benefits | Lợi ích quản trị tốt | Hiệu quả vận hành cao hơn, kiểm soát tốt, rủi ro tín dụng và chi phí vốn thấp hơn, định giá tốt hơn.
+- Poor governance risks | Rủi ro quản trị kém | Weak controls, poor decisions, litigation, reputational damage, higher cost of capital, and default. | Kiểm soát yếu, quyết định sai, kiện tụng, mất uy tín, tăng chi phí vốn, vỡ nợ.
+- Effective governance benefits | Lợi ích quản trị tốt | Better operating efficiency and control, lower credit risk and cost of capital, and a better valuation. | Hiệu quả vận hành cao hơn, kiểm soát tốt, rủi ro tín dụng và chi phí vốn thấp hơn, định giá tốt hơn.
 = 4 | Working Capital and Liquidity | Vốn lưu động và thanh khoản | 105
 # Cash Conversion Cycle | Chu kỳ chuyển đổi tiền mặt | 109
-- Cash conversion cycle (CCC) | Chu kỳ chuyển đổi tiền | Thời gian từ lúc trả tiền nhà cung cấp tới khi thu tiền khách. Ngắn là tốt; âm nghĩa là nhà cung cấp tài trợ cho công ty. | CCC = DOH + DSO − DPO
-- Days of inventory on hand (DOH) | Số ngày tồn kho | Số ngày trung bình giữ hàng trước khi bán. | DOH = Inventory / (COGS/365)
-- Days sales outstanding (DSO) | Số ngày phải thu | Số ngày trung bình để thu tiền từ khách. | DSO = Receivables / (Revenue/365)
-- Days payable outstanding (DPO) | Số ngày phải trả | Số ngày trung bình để trả nhà cung cấp. | DPO = Payables / (COGS hoặc Purchases/365)
-- Net working capital | Vốn lưu động ròng | Tài sản ngắn hạn hoạt động trừ nợ ngắn hạn hoạt động, không tính tiền, chứng khoán ngắn hạn và nợ vay ngắn hạn.
-- Trade credit cost (EAR) | Chi phí bỏ chiết khấu thanh toán | Lãi suất hiệu dụng khi không nhận chiết khấu trả sớm, ví dụ điều khoản 2/10 net 30. | EAR = [1 + %CK/(1 − %CK)]^(365/số ngày thêm) − 1
+- Cash conversion cycle (CCC) | Chu kỳ chuyển đổi tiền | The time from paying suppliers to collecting cash from customers. Shorter is better; a negative cycle means suppliers finance the company. | Thời gian từ lúc trả tiền nhà cung cấp tới khi thu tiền khách. Ngắn là tốt; âm nghĩa là nhà cung cấp tài trợ cho công ty. | CCC = DOH + DSO − DPO
+- Days of inventory on hand (DOH) | Số ngày tồn kho | The average number of days inventory is held before it is sold. | Số ngày trung bình giữ hàng trước khi bán. | DOH = Inventory / (COGS/365)
+- Days sales outstanding (DSO) | Số ngày phải thu | The average number of days needed to collect cash from customers. | Số ngày trung bình để thu tiền từ khách. | DSO = Receivables / (Revenue/365)
+- Days payable outstanding (DPO) | Số ngày phải trả | The average number of days taken to pay suppliers. | Số ngày trung bình để trả nhà cung cấp. | DPO = Payables / (COGS or Purchases/365)
+- Net working capital | Vốn lưu động ròng | Operating current assets minus operating current liabilities, excluding cash, short-term securities, and short-term debt. | Tài sản ngắn hạn hoạt động trừ nợ ngắn hạn hoạt động, không tính tiền, chứng khoán ngắn hạn và nợ vay ngắn hạn.
+- Trade credit cost (EAR) | Chi phí bỏ chiết khấu thanh toán | The effective rate paid by not taking an early payment discount, for example under terms of 2/10 net 30. | Lãi suất hiệu dụng khi không nhận chiết khấu trả sớm, ví dụ điều khoản 2/10 net 30. | EAR = [1 + %Discount/(1 − %Discount)]^(365/extra days) − 1
 # Liquidity | Thanh khoản | 120
-- Primary liquidity sources | Nguồn thanh khoản chính | Tiền, vay ngắn hạn, dòng tiền hoạt động; dùng thường xuyên, chi phí thấp.
-- Secondary liquidity sources | Nguồn thanh khoản phụ | Cắt cổ tức, hoãn đầu tư, phát hành cổ phiếu, đàm phán lại nợ, bán tài sản, nộp đơn phá sản. Tốn kém và báo hiệu sức khỏe yếu.
-- Drags on liquidity | Lực cản thanh khoản | Làm CHẬM dòng tiền vào: khoản phải thu khó đòi, hàng tồn lỗi thời.
-- Pulls on liquidity | Lực kéo thanh khoản | Làm NHANH dòng tiền ra: trả nhà cung cấp sớm hơn, bị cắt hạn mức tín dụng.
-- Current ratio | Hệ số thanh toán hiện hành | Khả năng trả nợ ngắn hạn bằng tài sản ngắn hạn. | Current assets / Current liabilities
-- Quick ratio | Hệ số thanh toán nhanh | Loại hàng tồn kho. | (Cash + ST securities + Receivables) / Current liabilities
-- Cash ratio | Hệ số tiền mặt | Thận trọng nhất. | (Cash + ST securities) / Current liabilities
+- Primary liquidity sources | Nguồn thanh khoản chính | Cash, short-term borrowing, and operating cash flow; used routinely and at low cost. | Tiền, vay ngắn hạn, dòng tiền hoạt động; dùng thường xuyên, chi phí thấp.
+- Secondary liquidity sources | Nguồn thanh khoản phụ | Cutting dividends, delaying investment, issuing equity, renegotiating debt, selling assets, or filing for bankruptcy. Costly, and a signal of weak financial health. | Cắt cổ tức, hoãn đầu tư, phát hành cổ phiếu, đàm phán lại nợ, bán tài sản, nộp đơn phá sản. Tốn kém và báo hiệu sức khỏe yếu.
+- Drags on liquidity | Lực cản thanh khoản | Slow cash inflows: uncollectible receivables and obsolete inventory. | Làm CHẬM dòng tiền vào: khoản phải thu khó đòi, hàng tồn lỗi thời.
+- Pulls on liquidity | Lực kéo thanh khoản | Speed up cash outflows: paying suppliers earlier or having credit lines cut. | Làm NHANH dòng tiền ra: trả nhà cung cấp sớm hơn, bị cắt hạn mức tín dụng.
+- Current ratio | Hệ số thanh toán hiện hành | The ability to cover short-term liabilities with current assets. | Khả năng trả nợ ngắn hạn bằng tài sản ngắn hạn. | Current assets / Current liabilities
+- Quick ratio | Hệ số thanh toán nhanh | Excludes inventory. | Loại hàng tồn kho. | (Cash + ST securities + Receivables) / Current liabilities
+- Cash ratio | Hệ số tiền mặt | The most conservative of the liquidity ratios. | Thận trọng nhất. | (Cash + ST securities) / Current liabilities
 # Managing Working Capital | Quản lý vốn lưu động | 131
-- Conservative approach | Cách thận trọng | Giữ nhiều tài sản ngắn hạn, tài trợ bằng vốn DÀI hạn. Linh hoạt, an toàn nhưng chi phí cao, lợi nhuận thấp hơn.
-- Aggressive approach | Cách tích cực | Giữ ít tài sản ngắn hạn, dùng nhiều nợ NGẮN hạn. Lợi nhuận cao hơn nhưng rủi ro thanh khoản, tái tài trợ lớn.
-- Moderate approach | Cách trung dung | Tài sản ngắn hạn thường xuyên tài trợ dài hạn, phần biến động theo mùa tài trợ ngắn hạn.
+- Conservative approach | Cách thận trọng | Holds more current assets, financed with long-term capital. Flexible and safe, but more expensive and less profitable. | Giữ nhiều tài sản ngắn hạn, tài trợ bằng vốn DÀI hạn. Linh hoạt, an toàn nhưng chi phí cao, lợi nhuận thấp hơn.
+- Aggressive approach | Cách tích cực | Holds few current assets and uses more short-term debt. More profitable, but with high liquidity and refinancing risk. | Giữ ít tài sản ngắn hạn, dùng nhiều nợ NGẮN hạn. Lợi nhuận cao hơn nhưng rủi ro thanh khoản, tái tài trợ lớn.
+- Moderate approach | Cách trung dung | Permanent current assets are financed long term and seasonal needs are financed short term. | Tài sản ngắn hạn thường xuyên tài trợ dài hạn, phần biến động theo mùa tài trợ ngắn hạn.
 = 5 | Capital Investments and Capital Allocation | Đầu tư và phân bổ vốn | 143
 # Types of Investment | Loại dự án | 147
-- Going concern projects | Dự án duy trì | Duy trì hoạt động hiện có: thay máy móc, nâng cấp IT; rủi ro thấp.
-- Regulatory/compliance projects | Dự án tuân thủ | Bắt buộc theo luật, có thể không sinh doanh thu.
-- Expansion projects | Dự án mở rộng | Mở rộng kinh doanh hiện tại; bất định và vốn lớn hơn.
-- New lines of business / other | Ngành mới và khác | Rủi ro cao nhất, gồm M&A hoặc lĩnh vực ngoài năng lực hiện tại.
+- Going concern projects | Dự án duy trì | Maintain existing operations, such as replacing equipment or upgrading IT; low risk. | Duy trì hoạt động hiện có: thay máy móc, nâng cấp IT; rủi ro thấp.
+- Regulatory/compliance projects | Dự án tuân thủ | Required by law or regulation and may generate no revenue. | Bắt buộc theo luật, có thể không sinh doanh thu.
+- Expansion projects | Dự án mở rộng | Grow the existing business; more uncertainty and larger investment. | Mở rộng kinh doanh hiện tại; bất định và vốn lớn hơn.
+- New lines of business / other | Ngành mới và khác | The highest risk; includes M&A and areas outside current competencies. | Rủi ro cao nhất, gồm M&A hoặc lĩnh vực ngoài năng lực hiện tại.
 # Capital Allocation Tools | Công cụ đánh giá | 154
-- Net present value (NPV) | Giá trị hiện tại ròng | Tổng PV dòng tiền sau thuế trừ vốn đầu tư; là mức tăng giá trị doanh nghiệp. Nhận dự án khi NPV > 0. | NPV = Σ CFₜ / (1 + r)ᵗ
-- Internal rate of return (IRR) | Tỷ suất hoàn vốn nội bộ | Lãi suất làm NPV = 0. Nhận khi IRR > hurdle rate. Giả định tái đầu tư ở IRR; có thể có nhiều IRR nếu dòng tiền đổi dấu nhiều lần.
-- NPV vs IRR conflict | Khi NPV và IRR mâu thuẫn | Với dự án loại trừ nhau, ưu tiên NPV vì đo trực tiếp giá trị tăng thêm.
-- Return on invested capital (ROIC) | Lợi suất trên vốn đầu tư | Thước đo toàn công ty; tạo giá trị khi ROIC > chi phí vốn. | ROIC = NOPAT / Average invested capital
+- Net present value (NPV) | Giá trị hiện tại ròng | The sum of the PVs of after-tax cash flows minus the investment; it is the increase in company value. Accept a project when NPV > 0. | Tổng PV dòng tiền sau thuế trừ vốn đầu tư; là mức tăng giá trị doanh nghiệp. Nhận dự án khi NPV > 0. | NPV = Σ CFₜ / (1 + r)ᵗ
+- Internal rate of return (IRR) | Tỷ suất hoàn vốn nội bộ | The rate that makes NPV = 0. Accept when IRR > hurdle rate. It assumes reinvestment at the IRR, and several IRRs can exist if cash flows change sign more than once. | Lãi suất làm NPV = 0. Nhận khi IRR > hurdle rate. Giả định tái đầu tư ở IRR; có thể có nhiều IRR nếu dòng tiền đổi dấu nhiều lần.
+- NPV vs IRR conflict | Khi NPV và IRR mâu thuẫn | For mutually exclusive projects, rely on NPV because it measures the value added directly. | Với dự án loại trừ nhau, ưu tiên NPV vì đo trực tiếp giá trị tăng thêm.
+- Return on invested capital (ROIC) | Lợi suất trên vốn đầu tư | A company-wide measure; value is created when ROIC exceeds the cost of capital. | Thước đo toàn công ty; tạo giá trị khi ROIC > chi phí vốn. | ROIC = NOPAT / Average invested capital
 # Principles & Pitfalls | Nguyên tắc và sai lầm | 166
-- After-tax incremental cash flows | Dòng tiền tăng thêm sau thuế | Dùng dòng tiền chứ không dùng lợi nhuận kế toán; chỉ tính phần thay đổi do dự án.
-- Sunk cost | Chi phí chìm | Đã chi, không thu hồi được; BỎ QUA khi quyết định.
-- Externalities / cannibalization | Ngoại ứng | Tác động của dự án lên phần còn lại của công ty, như sản phẩm mới ăn mất doanh số sản phẩm cũ; phải tính vào.
-- Common pitfalls | Sai lầm thường gặp | Quán tính ngân sách, dựa vào chỉ tiêu kế toán như EPS, ROE, dự án “cưng” của lãnh đạo, không xét phương án thay thế, xử lý sai lạm phát và chi phí chìm.
+- After-tax incremental cash flows | Dòng tiền tăng thêm sau thuế | Use cash flows rather than accounting profit, and count only the changes caused by the project. | Dùng dòng tiền chứ không dùng lợi nhuận kế toán; chỉ tính phần thay đổi do dự án.
+- Sunk cost | Chi phí chìm | Money already spent that cannot be recovered; ignore it when deciding. | Đã chi, không thu hồi được; BỎ QUA khi quyết định.
+- Externalities / cannibalization | Ngoại ứng | The project's effects on the rest of the company, such as a new product taking sales from an old one; they must be included. | Tác động của dự án lên phần còn lại của công ty, như sản phẩm mới ăn mất doanh số sản phẩm cũ; phải tính vào.
+- Common pitfalls | Sai lầm thường gặp | Budgeting inertia, relying on accounting measures such as EPS or ROE, management's pet projects, ignoring alternatives, and mishandling inflation and sunk costs. | Quán tính ngân sách, dựa vào chỉ tiêu kế toán như EPS, ROE, dự án “cưng” của lãnh đạo, không xét phương án thay thế, xử lý sai lạm phát và chi phí chìm.
 # Real Options | Quyền chọn thực | 171
-- Real option | Quyền chọn thực | Quyền, không phải nghĩa vụ, thay đổi dự án trong tương lai; làm tăng giá trị dự án. | NPV dự án = NPV cơ sở + Giá trị quyền chọn − Chi phí quyền chọn
-- Timing option | Quyền chọn thời điểm | Hoãn đầu tư để chờ thêm thông tin.
-- Sizing option | Quyền chọn quy mô | Abandonment option (bỏ dự án) và growth/expansion option (mở rộng).
-- Flexibility option | Quyền chọn linh hoạt | Price-setting (đổi giá) và production flexibility (đổi đầu vào, công suất, sản phẩm).
-- Fundamental option | Quyền chọn cơ bản | Cả dự án là một quyền chọn phụ thuộc yếu tố cơ sở, như mỏ dầu phụ thuộc giá dầu.
+- Real option | Quyền chọn thực | The right, not the obligation, to change a project in the future; it adds value to the project. | Quyền, không phải nghĩa vụ, thay đổi dự án trong tương lai; làm tăng giá trị dự án. | Project NPV = Base NPV + Option value − Option cost
+- Timing option | Quyền chọn thời điểm | Delay the investment to wait for more information. | Hoãn đầu tư để chờ thêm thông tin.
+- Sizing option | Quyền chọn quy mô | Abandonment option (stop the project) and growth or expansion option. | Abandonment option (bỏ dự án) và growth/expansion option (mở rộng).
+- Flexibility option | Quyền chọn linh hoạt | Price-setting (change prices) and production flexibility (change inputs, capacity, or products). | Price-setting (đổi giá) và production flexibility (đổi đầu vào, công suất, sản phẩm).
+- Fundamental option | Quyền chọn cơ bản | The whole project is an option on an underlying factor, such as an oil well that depends on the oil price. | Cả dự án là một quyền chọn phụ thuộc yếu tố cơ sở, như mỏ dầu phụ thuộc giá dầu.
 = 6 | Capital Structure | Cấu trúc vốn | 181
 # Cost of Capital | Chi phí vốn | 184
-- WACC | Chi phí vốn bình quân gia quyền | Chi phí bình quân của nợ sau thuế, cổ phần ưu đãi và cổ phần thường. | WACC = w_d·r_d(1 − t) + w_p·r_p + w_e·r_e
-- Tax shield | Lá chắn thuế | Lãi vay được khấu trừ thuế nên chi phí nợ thực tế giảm còn r_d(1 − t).
+- WACC | Chi phí vốn bình quân gia quyền | The weighted average cost of after-tax debt, preferred stock, and common equity. | Chi phí bình quân của nợ sau thuế, cổ phần ưu đãi và cổ phần thường. | WACC = w_d·r_d(1 − t) + w_p·r_p + w_e·r_e
+- Tax shield | Lá chắn thuế | Interest is tax deductible, so the effective cost of debt falls to r_d(1 − t). | Lãi vay được khấu trừ thuế nên chi phí nợ thực tế giảm còn r_d(1 − t).
 # Factors | Yếu tố ảnh hưởng | 188
-- Company life cycle | Vòng đời doanh nghiệp | Start-up: gần như chỉ dùng vốn cổ phần. Growth: có thể vay có bảo đảm. Mature: dòng tiền ổn định, vay nhiều và rẻ.
-- Capital intensive vs light | Thâm dụng vốn hay nhẹ vốn | Ngành nhiều tài sản hữu hình dễ vay hơn; ngành nhẹ vốn dùng ít nợ.
-- Top-down & issuer-specific factors | Yếu tố vĩ mô và riêng | Vĩ mô: lãi suất chuẩn, credit spread, ngành. Riêng: độ ổn định doanh thu, đòn bẩy, tài sản thế chấp.
+- Company life cycle | Vòng đời doanh nghiệp | Start-up: almost entirely equity. Growth: may borrow against collateral. Mature: stable cash flows support more and cheaper debt. | Start-up: gần như chỉ dùng vốn cổ phần. Growth: có thể vay có bảo đảm. Mature: dòng tiền ổn định, vay nhiều và rẻ.
+- Capital intensive vs light | Thâm dụng vốn hay nhẹ vốn | Industries with many tangible assets can borrow more easily; capital-light industries use little debt. | Ngành nhiều tài sản hữu hình dễ vay hơn; ngành nhẹ vốn dùng ít nợ.
+- Top-down & issuer-specific factors | Yếu tố vĩ mô và riêng | Top-down: benchmark rates, credit spreads, industry. Issuer-specific: revenue stability, leverage, collateral. | Vĩ mô: lãi suất chuẩn, credit spread, ngành. Riêng: độ ổn định doanh thu, đòn bẩy, tài sản thế chấp.
 # Modigliani–Miller | Mệnh đề MM | 199
-- MM Proposition I (no taxes) | MM I không thuế | Trong thị trường hoàn hảo, cấu trúc vốn không ảnh hưởng giá trị doanh nghiệp. | V_L = V_U
-- MM Proposition II (no taxes) | MM II không thuế | Chi phí vốn cổ phần tăng tuyến tính theo D/E, nên WACC không đổi. | r_e = r₀ + (r₀ − r_d)(D/E)
-- MM Proposition I (with taxes) | MM I có thuế | Nợ làm tăng giá trị nhờ lá chắn thuế. | V_L = V_U + t·D
-- MM Proposition II (with taxes) | MM II có thuế | Chi phí vốn cổ phần tăng chậm hơn, WACC giảm khi tăng nợ. | r_e = r₀ + (r₀ − r_d)(1 − t)(D/E)
-- Costs of financial distress | Chi phí kiệt quệ tài chính | Trực tiếp (luật, phá sản) và gián tiếp (mất khách, mất cơ hội); tăng theo đòn bẩy.
+- MM Proposition I (no taxes) | MM I không thuế | In perfect markets, capital structure does not affect company value. | Trong thị trường hoàn hảo, cấu trúc vốn không ảnh hưởng giá trị doanh nghiệp. | V_L = V_U
+- MM Proposition II (no taxes) | MM II không thuế | The cost of equity rises linearly with D/E, so the WACC stays the same. | Chi phí vốn cổ phần tăng tuyến tính theo D/E, nên WACC không đổi. | r_e = r₀ + (r₀ − r_d)(D/E)
+- MM Proposition I (with taxes) | MM I có thuế | Debt increases company value through the tax shield. | Nợ làm tăng giá trị nhờ lá chắn thuế. | V_L = V_U + t·D
+- MM Proposition II (with taxes) | MM II có thuế | The cost of equity rises more slowly, so the WACC falls as debt increases. | Chi phí vốn cổ phần tăng chậm hơn, WACC giảm khi tăng nợ. | r_e = r₀ + (r₀ − r_d)(1 − t)(D/E)
+- Costs of financial distress | Chi phí kiệt quệ tài chính | Direct (legal, bankruptcy) and indirect (lost customers, missed opportunities) costs that rise with leverage. | Trực tiếp (luật, phá sản) và gián tiếp (mất khách, mất cơ hội); tăng theo đòn bẩy.
 # Optimal Structure | Cấu trúc tối ưu | 209
-- Static trade-off theory | Thuyết đánh đổi tĩnh | Cấu trúc tối ưu khi lợi ích thuế biên của nợ bằng chi phí kiệt quệ biên; tại đó WACC thấp nhất. | V_L = V_U + tD − PV(Costs of financial distress)
-- Target capital structure | Cấu trúc vốn mục tiêu | Tỷ lệ nợ và vốn mà công ty hướng tới; thường khác thực tế do biến động thị trường, cơ hội phát hành.
-- Pecking order theory | Thuyết trật tự phân hạng | Do bất cân xứng thông tin, công ty ưu tiên: vốn nội bộ → nợ → cổ phần mới.
-- Agency costs of equity | Chi phí đại diện của vốn cổ phần | Theo free cash flow hypothesis, nợ cao hơn buộc nhà quản lý kỷ luật, không lãng phí tiền.
+- Static trade-off theory | Thuyết đánh đổi tĩnh | The optimum is where the marginal tax benefit of debt equals the marginal cost of financial distress; the WACC is lowest there. | Cấu trúc tối ưu khi lợi ích thuế biên của nợ bằng chi phí kiệt quệ biên; tại đó WACC thấp nhất. | V_L = V_U + tD − PV(Costs of financial distress)
+- Target capital structure | Cấu trúc vốn mục tiêu | The debt and equity mix a company aims for; it often differs from the actual mix because of market movements and issuance opportunities. | Tỷ lệ nợ và vốn mà công ty hướng tới; thường khác thực tế do biến động thị trường, cơ hội phát hành.
+- Pecking order theory | Thuyết trật tự phân hạng | Because of information asymmetry, companies prefer internal funds → debt → new equity. | Do bất cân xứng thông tin, công ty ưu tiên: vốn nội bộ → nợ → cổ phần mới.
+- Agency costs of equity | Chi phí đại diện của vốn cổ phần | Under the free cash flow hypothesis, higher debt disciplines managers and keeps them from wasting cash. | Theo free cash flow hypothesis, nợ cao hơn buộc nhà quản lý kỷ luật, không lãng phí tiền.
 = 7 | Business Models | Mô hình kinh doanh | 221
 # Features | Đặc điểm | 223
-- Business model | Mô hình kinh doanh | Trả lời: khách hàng là ai (who), bán gì (what), ở đâu (where), giá bao nhiêu (how much), và công ty vận hành thế nào để có lợi nhuận.
-- Value proposition | Đề xuất giá trị | Thuộc tính sản phẩm, dịch vụ khiến khách chọn công ty thay vì đối thủ.
-- Value chain | Chuỗi giá trị | Hệ thống và quy trình NỘI BỘ tạo giá trị cho khách. Khác supply chain là gồm cả các bên bên ngoài.
-- Channel strategy | Chiến lược kênh | Cách tiếp cận khách: trực tiếp, qua trung gian, hoặc omnichannel (kết hợp online và cửa hàng).
+- Business model | Mô hình kinh doanh | Answers who the customers are, what is sold, where, for how much, and how the company operates to earn a profit. | Trả lời: khách hàng là ai (who), bán gì (what), ở đâu (where), giá bao nhiêu (how much), và công ty vận hành thế nào để có lợi nhuận.
+- Value proposition | Đề xuất giá trị | The product or service attributes that lead customers to choose the company over its rivals. | Thuộc tính sản phẩm, dịch vụ khiến khách chọn công ty thay vì đối thủ.
+- Value chain | Chuỗi giá trị | The internal systems and processes that create value for customers. A supply chain differs by also including outside parties. | Hệ thống và quy trình NỘI BỘ tạo giá trị cho khách. Khác supply chain là gồm cả các bên bên ngoài.
+- Channel strategy | Chiến lược kênh | How the company reaches customers: directly, through intermediaries, or omnichannel (online and stores combined). | Cách tiếp cận khách: trực tiếp, qua trung gian, hoặc omnichannel (kết hợp online và cửa hàng).
 # Pricing Models | Mô hình giá | 230
-- Price discrimination | Phân biệt giá | Giá khác nhau cho khách khác nhau: tiered (theo lượng), dynamic (theo thời điểm), value-based, auction.
-- Multi-product pricing | Định giá nhiều sản phẩm | Bundling (gói), razors-and-blades (bán rẻ máy, lãi ở vật tư), add-on pricing.
-- Penetration / freemium / hidden revenue | Giá cho tăng trưởng nhanh | Penetration: bán rẻ để giành thị phần. Freemium: miễn phí bản cơ bản. Hidden revenue: miễn phí cho người dùng, thu từ quảng cáo.
-- Subscription, licensing, franchising | Lựa chọn thay cho sở hữu | Khách trả phí định kỳ, mua quyền dùng tài sản trí tuệ, hoặc vận hành theo thương hiệu nhượng quyền.
+- Price discrimination | Phân biệt giá | Different prices for different customers: tiered (by volume), dynamic (by time), value-based, and auction. | Giá khác nhau cho khách khác nhau: tiered (theo lượng), dynamic (theo thời điểm), value-based, auction.
+- Multi-product pricing | Định giá nhiều sản phẩm | Bundling, razors-and-blades (a cheap device with profitable consumables), and add-on pricing. | Bundling (gói), razors-and-blades (bán rẻ máy, lãi ở vật tư), add-on pricing.
+- Penetration / freemium / hidden revenue | Giá cho tăng trưởng nhanh | Penetration: low prices to win market share. Freemium: the basic version is free. Hidden revenue: free for users, paid for by advertising. | Penetration: bán rẻ để giành thị phần. Freemium: miễn phí bản cơ bản. Hidden revenue: miễn phí cho người dùng, thu từ quảng cáo.
+- Subscription, licensing, franchising | Lựa chọn thay cho sở hữu | Customers pay recurring fees, buy the right to use intellectual property, or operate under a franchised brand. | Khách trả phí định kỳ, mua quyền dùng tài sản trí tuệ, hoặc vận hành theo thương hiệu nhượng quyền.
 # Types & Innovation | Loại hình và đổi mới | 238
-- Conventional models | Mô hình truyền thống | Nhà sản xuất, bán buôn, bán lẻ, dịch vụ, tài chính…
-- Variations | Biến thể | Private label manufacturer, licensing, value-added reseller, franchise.
-- Network effects | Hiệu ứng mạng | Giá trị với mỗi người dùng tăng khi có thêm người dùng. Một phía (mạng xã hội) hoặc hai phía (người mua, người bán).
-- Platform business | Kinh doanh nền tảng | Tạo giá trị bằng cách kết nối các nhóm người dùng bên ngoài; crowdsourcing là một dạng.
+- Conventional models | Mô hình truyền thống | Manufacturers, wholesalers, retailers, service providers, financial companies, and so on. | Nhà sản xuất, bán buôn, bán lẻ, dịch vụ, tài chính…
+- Variations | Biến thể | Private label manufacturer, licensing, value-added reseller, franchise. | Private label manufacturer, licensing, value-added reseller, franchise.
+- Network effects | Hiệu ứng mạng | The value to each user rises as more users join. One-sided (social networks) or two-sided (buyers and sellers). | Giá trị với mỗi người dùng tăng khi có thêm người dùng. Một phía (mạng xã hội) hoặc hai phía (người mua, người bán).
+- Platform business | Kinh doanh nền tảng | Creates value by connecting groups of outside users; crowdsourcing is one form. | Tạo giá trị bằng cách kết nối các nhóm người dùng bên ngoài; crowdsourcing là một dạng.

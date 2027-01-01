@@ -1,87 +1,87 @@
 @ 10 | Ethical and Professional Standards | Đạo đức và chuẩn mực nghề nghiệp | 89
 = 1 | Ethics and Trust in the Investment Profession | Đạo đức và niềm tin | 17
 # Ethics & Professionalism | Đạo đức và tính chuyên nghiệp | 19
-- Ethics | Đạo đức | Hệ thống nguyên tắc về hành vi đúng, xét ảnh hưởng của hành động tới các bên liên quan chứ không chỉ bản thân.
-- Code of ethics | Bộ quy tắc đạo đức | Văn bản nêu giá trị và hành vi kỳ vọng của tổ chức; giúp cộng đồng tin tưởng.
-- Profession | Nghề chuyên nghiệp | Có kiến thức chuyên môn, phục vụ người khác và bộ quy tắc chung.
-- How professions establish trust | Cách tạo niềm tin | Chuẩn hóa hành vi, phục vụ xã hội, đặt khách hàng lên trước, yêu cầu chuyên môn, học liên tục, giám sát tuân thủ.
-- Fiduciary duty | Nghĩa vụ tín thác | Nghĩa vụ hành động vì lợi ích của khách hàng với sự trung thành, cẩn trọng.
+- Ethics | Đạo đức | Principles of right conduct that consider how actions affect all stakeholders, not only oneself. | Hệ thống nguyên tắc về hành vi đúng, xét ảnh hưởng của hành động tới các bên liên quan chứ không chỉ bản thân.
+- Code of ethics | Bộ quy tắc đạo đức | A written statement of an organization's values and expected behavior; it helps the public trust the organization. | Văn bản nêu giá trị và hành vi kỳ vọng của tổ chức; giúp cộng đồng tin tưởng.
+- Profession | Nghề chuyên nghiệp | Specialized knowledge, service to others, and a shared code of ethics. | Có kiến thức chuyên môn, phục vụ người khác và bộ quy tắc chung.
+- How professions establish trust | Cách tạo niềm tin | Standardize conduct, serve society, put clients first, require expertise, promote continuing education, and monitor compliance. | Chuẩn hóa hành vi, phục vụ xã hội, đặt khách hàng lên trước, yêu cầu chuyên môn, học liên tục, giám sát tuân thủ.
+- Fiduciary duty | Nghĩa vụ tín thác | The duty to act for the client's benefit with loyalty and care. | Nghĩa vụ hành động vì lợi ích của khách hàng với sự trung thành, cẩn trọng.
 # Challenges | Thách thức | 27
-- Overconfidence bias | Quá tự tin về đạo đức | Người ta đánh giá cao quá mức đạo đức của mình nên không cân nhắc kỹ.
-- Situational influences | Ảnh hưởng hoàn cảnh | Áp lực tiền bạc, uy tín, sự trung thành với đồng nghiệp, sếp có thể đẩy hành vi lệch chuẩn.
-- Compliance-only culture | Văn hóa chỉ tuân thủ | Chỉ hỏi “có được phép không?” dễ bỏ qua câu hỏi “có nên không?”.
+- Overconfidence bias | Quá tự tin về đạo đức | People overrate their own ethics, so they fail to think carefully. | Người ta đánh giá cao quá mức đạo đức của mình nên không cân nhắc kỹ.
+- Situational influences | Ảnh hưởng hoàn cảnh | Pressure from money, prestige, and loyalty to colleagues or bosses can push behavior off course. | Áp lực tiền bạc, uy tín, sự trung thành với đồng nghiệp, sếp có thể đẩy hành vi lệch chuẩn.
+- Compliance-only culture | Văn hóa chỉ tuân thủ | Asking only "Is it allowed?" can mean missing the question "Is it right?" | Chỉ hỏi “có được phép không?” dễ bỏ qua câu hỏi “có nên không?”.
 # Ethics vs Law | Đạo đức và pháp luật | 30
-- Ethical vs legal standards | Chuẩn đạo đức và pháp luật | Hợp pháp chưa chắc đạo đức, và ngược lại (ví dụ whistleblowing). Luật thường chạy theo sau hành vi.
+- Ethical vs legal standards | Chuẩn đạo đức và pháp luật | Legal is not always ethical, and ethical is not always legal (whistleblowing, for example). Laws often lag behind behavior. | Hợp pháp chưa chắc đạo đức, và ngược lại (ví dụ whistleblowing). Luật thường chạy theo sau hành vi.
 # Decision Framework | Khung ra quyết định | 32
-- Identify | Nhận diện | Sự kiện liên quan, các bên và nghĩa vụ với họ, nguyên tắc đạo đức, xung đột lợi ích.
-- Consider | Cân nhắc | Ảnh hưởng hoàn cảnh, hướng dẫn thêm (đồng nghiệp, compliance, luật sư), các phương án.
-- Decide and act | Quyết định và hành động | Chọn phương án và thực hiện.
-- Reflect | Nhìn lại | Kết quả có như dự kiến không, rút bài học.
+- Identify | Nhận diện | Relevant facts, stakeholders and duties owed to them, ethical principles, and conflicts of interest. | Sự kiện liên quan, các bên và nghĩa vụ với họ, nguyên tắc đạo đức, xung đột lợi ích.
+- Consider | Cân nhắc | Situational influences, additional guidance (colleagues, compliance, lawyers), and alternative actions. | Ảnh hưởng hoàn cảnh, hướng dẫn thêm (đồng nghiệp, compliance, luật sư), các phương án.
+- Decide and act | Quyết định và hành động | Choose an action and carry it out. | Chọn phương án và thực hiện.
+- Reflect | Nhìn lại | Did the outcome match expectations? Draw lessons. | Kết quả có như dự kiến không, rút bài học.
 = 2 | Code of Ethics and Standards of Professional Conduct | Bộ quy tắc và chuẩn mực | 47
 # Professional Conduct Program | Chương trình kỷ luật | 51
-- PCP inquiry | Cách mở điều tra | Từ tự khai hằng năm, khiếu nại bằng văn bản, tin tức công khai, báo cáo của giám thị, phân tích dữ liệu thi.
-- Possible outcomes | Kết quả | Không xử lý, thư cảnh cáo, hoặc đề xuất kỷ luật. Thành viên từ chối thì vụ việc chuyển Disciplinary Review Committee.
-- Sanctions | Hình thức kỷ luật | Khiển trách công khai, đình chỉ hoặc thu hồi tư cách thành viên, quyền dùng CFA, tư cách thí sinh.
+- PCP inquiry | Cách mở điều tra | From annual self-disclosures, written complaints, public information, proctor reports, and analysis of exam data. | Từ tự khai hằng năm, khiếu nại bằng văn bản, tin tức công khai, báo cáo của giám thị, phân tích dữ liệu thi.
+- Possible outcomes | Kết quả | No sanction, a cautionary letter, or proposed discipline. If the member rejects it, the case goes to the Disciplinary Review Committee. | Không xử lý, thư cảnh cáo, hoặc đề xuất kỷ luật. Thành viên từ chối thì vụ việc chuyển Disciplinary Review Committee.
+- Sanctions | Hình thức kỷ luật | Public censure, or suspension or revocation of membership, use of the CFA designation, or candidacy. | Khiển trách công khai, đình chỉ hoặc thu hồi tư cách thành viên, quyền dùng CFA, tư cách thí sinh.
 # Six Components of the Code | Sáu thành phần của Code | 58
-- 1. Integrity & respect | Chính trực và tôn trọng | Hành động chính trực, có năng lực, siêng năng, tôn trọng và có đạo đức với mọi bên trên thị trường vốn.
-- 2. Clients first | Khách hàng trước | Đặt sự liêm chính của nghề và lợi ích khách trên lợi ích cá nhân.
-- 3. Reasonable care & independent judgment | Cẩn trọng, độc lập | Dùng sự cẩn trọng hợp lý và phán đoán độc lập trong phân tích, khuyến nghị, hành động.
-- 4. Practice & encourage ethics | Thực hành và khuyến khích | Hành nghề đạo đức và khuyến khích người khác làm vậy.
-- 5. Promote market integrity | Thúc đẩy thị trường | Thúc đẩy tính liêm chính và bền vững của thị trường vốn vì lợi ích xã hội.
-- 6. Maintain competence | Duy trì năng lực | Duy trì, nâng cao năng lực của mình và của đồng nghiệp trong ngành.
+- 1. Integrity & respect | Chính trực và tôn trọng | Act with integrity, competence, diligence, and respect, and ethically toward everyone in the capital markets. | Hành động chính trực, có năng lực, siêng năng, tôn trọng và có đạo đức với mọi bên trên thị trường vốn.
+- 2. Clients first | Khách hàng trước | Place the integrity of the profession and clients' interests above personal interests. | Đặt sự liêm chính của nghề và lợi ích khách trên lợi ích cá nhân.
+- 3. Reasonable care & independent judgment | Cẩn trọng, độc lập | Use reasonable care and independent judgment in analysis, recommendations, and actions. | Dùng sự cẩn trọng hợp lý và phán đoán độc lập trong phân tích, khuyến nghị, hành động.
+- 4. Practice & encourage ethics | Thực hành và khuyến khích | Practice ethically and encourage others to do the same. | Hành nghề đạo đức và khuyến khích người khác làm vậy.
+- 5. Promote market integrity | Thúc đẩy thị trường | Promote the integrity and viability of capital markets for the benefit of society. | Thúc đẩy tính liêm chính và bền vững của thị trường vốn vì lợi ích xã hội.
+- 6. Maintain competence | Duy trì năng lực | Maintain and improve one's own competence and that of other professionals. | Duy trì, nâng cao năng lực của mình và của đồng nghiệp trong ngành.
 # Seven Standards | Bảy chuẩn mực | 58
-- Overview of Standards I–VII | Tổng quan 7 Standards | I Professionalism, II Integrity of Capital Markets, III Duties to Clients, IV Duties to Employers, V Investment Analysis, Recommendations, and Actions, VI Conflicts of Interest, VII Responsibilities as Member or Candidate.
-- 2023 revisions | Thay đổi bản 2023 | Thêm Standard I(E) Competence; Standard V(B) yêu cầu công bố bản chất dịch vụ và chi phí; VI(A) đổi thành Avoid or Disclose Conflicts.
+- Overview of Standards I–VII | Tổng quan 7 Standards | I Professionalism, II Integrity of Capital Markets, III Duties to Clients, IV Duties to Employers, V Investment Analysis, Recommendations, and Actions, VI Conflicts of Interest, VII Responsibilities as Member or Candidate. | I Professionalism, II Integrity of Capital Markets, III Duties to Clients, IV Duties to Employers, V Investment Analysis, Recommendations, and Actions, VI Conflicts of Interest, VII Responsibilities as Member or Candidate.
+- 2023 revisions | Thay đổi bản 2023 | Added Standard I(E) Competence; Standard V(B) requires disclosing the nature of services and costs; VI(A) became Avoid or Disclose Conflicts. | Thêm Standard I(E) Competence; Standard V(B) yêu cầu công bố bản chất dịch vụ và chi phí; VI(A) đổi thành Avoid or Disclose Conflicts.
 = 3 | Guidance for Standards I–VII | Hướng dẫn từng chuẩn mực | 67
 # I. Professionalism | Tính chuyên nghiệp | 67
-- I(A) Knowledge of the Law | Hiểu biết pháp luật | Hiểu, tuân thủ luật và quy định; khi xung đột theo quy định NGHIÊM NGẶT hơn. Không tham gia và phải tách mình (dissociate) khỏi vi phạm.
-- I(B) Independence and Objectivity | Độc lập và khách quan | Không đề nghị, xin hay nhận quà, lợi ích có thể ảnh hưởng tính khách quan. Nên tự trả chi phí đi lại; quà từ khách hàng phải báo công ty.
-- I(C) Misrepresentation | Không trình bày sai | Không cố ý trình bày sai, gồm đạo văn, hứa bảo đảm lợi suất, bỏ sót thông tin, chọn số liệu có lợi.
-- I(D) Misconduct | Không có hành vi sai trái | Không gian dối, lừa đảo hay hành vi làm ảnh hưởng uy tín, liêm chính, năng lực nghề nghiệp. Không nhắm tới vấn đề cá nhân không liên quan nghề.
-- I(E) Competence | Năng lực | Hành động với năng lực cần thiết và duy trì nó để hoàn thành trách nhiệm.
+- I(A) Knowledge of the Law | Hiểu biết pháp luật | Understand and comply with laws and regulations; when rules conflict, follow the stricter one. Do not take part in violations, and dissociate from them. | Hiểu, tuân thủ luật và quy định; khi xung đột theo quy định NGHIÊM NGẶT hơn. Không tham gia và phải tách mình (dissociate) khỏi vi phạm.
+- I(B) Independence and Objectivity | Độc lập và khách quan | Do not offer, solicit, or accept gifts or benefits that could compromise objectivity. Pay your own travel costs where possible; disclose gifts from clients to the employer. | Không đề nghị, xin hay nhận quà, lợi ích có thể ảnh hưởng tính khách quan. Nên tự trả chi phí đi lại; quà từ khách hàng phải báo công ty.
+- I(C) Misrepresentation | Không trình bày sai | Do not knowingly misrepresent; this covers plagiarism, guaranteeing returns, omitting information, and cherry-picking data. | Không cố ý trình bày sai, gồm đạo văn, hứa bảo đảm lợi suất, bỏ sót thông tin, chọn số liệu có lợi.
+- I(D) Misconduct | Không có hành vi sai trái | No dishonesty, fraud, or conduct that reflects badly on professional reputation, integrity, or competence. Not aimed at personal matters unrelated to work. | Không gian dối, lừa đảo hay hành vi làm ảnh hưởng uy tín, liêm chính, năng lực nghề nghiệp. Không nhắm tới vấn đề cá nhân không liên quan nghề.
+- I(E) Competence | Năng lực | Act with, and maintain, the competence needed to fulfill professional responsibilities. | Hành động với năng lực cần thiết và duy trì nó để hoàn thành trách nhiệm.
 # II. Integrity of Capital Markets | Liêm chính thị trường vốn | 108
-- II(A) Material Nonpublic Information | Thông tin trọng yếu chưa công bố | Không được giao dịch hoặc khiến người khác giao dịch dựa trên thông tin đó. Nên lập firewall, watch list, restricted list.
-- Material & nonpublic | Trọng yếu và chưa công bố | Material: ảnh hưởng giá hoặc nhà đầu tư hợp lý muốn biết. Nonpublic: chưa phổ biến rộng rãi ra thị trường.
-- Mosaic theory | Thuyết khảm | ĐƯỢC PHÉP kết hợp thông tin công khai với thông tin chưa công bố KHÔNG trọng yếu để rút ra kết luận; cần lưu hồ sơ.
-- II(B) Market Manipulation | Thao túng thị trường | Cấm làm méo giá hoặc thổi khối lượng nhằm LỪA thị trường, cả bằng thông tin sai lẫn giao dịch. Ý định là yếu tố then chốt.
+- II(A) Material Nonpublic Information | Thông tin trọng yếu chưa công bố | Do not trade, or cause others to trade, on such information. Firms should use firewalls, watch lists, and restricted lists. | Không được giao dịch hoặc khiến người khác giao dịch dựa trên thông tin đó. Nên lập firewall, watch list, restricted list.
+- Material & nonpublic | Trọng yếu và chưa công bố | Material: affects the price, or a reasonable investor would want to know it. Nonpublic: not yet widely disseminated to the market. | Material: ảnh hưởng giá hoặc nhà đầu tư hợp lý muốn biết. Nonpublic: chưa phổ biến rộng rãi ra thị trường.
+- Mosaic theory | Thuyết khảm | It is permitted to combine public information with nonmaterial nonpublic information to reach a conclusion; keep records. | ĐƯỢC PHÉP kết hợp thông tin công khai với thông tin chưa công bố KHÔNG trọng yếu để rút ra kết luận; cần lưu hồ sơ.
+- II(B) Market Manipulation | Thao túng thị trường | Do not distort prices or inflate volume to mislead the market, whether through false information or through trades. Intent is the key factor. | Cấm làm méo giá hoặc thổi khối lượng nhằm LỪA thị trường, cả bằng thông tin sai lẫn giao dịch. Ý định là yếu tố then chốt.
 # III. Duties to Clients | Nghĩa vụ với khách hàng | 126
-- III(A) Loyalty, Prudence, and Care | Trung thành, thận trọng, cẩn trọng | Đặt lợi ích khách trên công ty và bản thân. Soft dollars thuộc về khách, chỉ dùng cho nghiên cứu có lợi cho khách; biểu quyết proxy có trách nhiệm.
-- III(B) Fair Dealing | Đối xử công bằng | Công bằng và khách quan với mọi khách khi đưa khuyến nghị, giao dịch, phân bổ IPO. “Công bằng” không có nghĩa là “như nhau”; được có các mức dịch vụ nếu công khai.
-- III(C) Suitability | Tính phù hợp | Khi tư vấn: tìm hiểu kinh nghiệm, mục tiêu, ràng buộc trước, cập nhật đều, xét trong TOÀN danh mục. Khi quản lý theo mandate: làm đúng mandate.
-- III(D) Performance Presentation | Trình bày kết quả | Nỗ lực hợp lý để thông tin hiệu quả công bằng, chính xác, đầy đủ. Nên dùng GIPS, gồm cả tài khoản đã đóng.
-- III(E) Preservation of Confidentiality | Bảo mật | Giữ bí mật thông tin khách hiện tại, cũ, tiềm năng, TRỪ khi: hoạt động phi pháp, luật yêu cầu, hoặc khách cho phép.
+- III(A) Loyalty, Prudence, and Care | Trung thành, thận trọng, cẩn trọng | Put clients' interests before the firm's and your own. Soft dollars belong to clients and may be used only for research that benefits them; vote proxies responsibly. | Đặt lợi ích khách trên công ty và bản thân. Soft dollars thuộc về khách, chỉ dùng cho nghiên cứu có lợi cho khách; biểu quyết proxy có trách nhiệm.
+- III(B) Fair Dealing | Đối xử công bằng | Treat all clients fairly and objectively in recommendations, trades, and IPO allocations. "Fairly" does not mean "equally"; service levels may differ if disclosed. | Công bằng và khách quan với mọi khách khi đưa khuyến nghị, giao dịch, phân bổ IPO. “Công bằng” không có nghĩa là “như nhau”; được có các mức dịch vụ nếu công khai.
+- III(C) Suitability | Tính phù hợp | Advisory: first learn the client's experience, objectives, and constraints, update them regularly, and judge suitability for the total portfolio. Managing to a mandate: follow the mandate. | Khi tư vấn: tìm hiểu kinh nghiệm, mục tiêu, ràng buộc trước, cập nhật đều, xét trong TOÀN danh mục. Khi quản lý theo mandate: làm đúng mandate.
+- III(D) Performance Presentation | Trình bày kết quả | Make reasonable efforts to present performance fairly, accurately, and completely. Use GIPS where possible, and include terminated accounts. | Nỗ lực hợp lý để thông tin hiệu quả công bằng, chính xác, đầy đủ. Nên dùng GIPS, gồm cả tài khoản đã đóng.
+- III(E) Preservation of Confidentiality | Bảo mật | Keep information on current, former, and prospective clients confidential, except when it concerns illegal activity, disclosure is required by law, or the client permits it. | Giữ bí mật thông tin khách hiện tại, cũ, tiềm năng, TRỪ khi: hoạt động phi pháp, luật yêu cầu, hoặc khách cho phép.
 # IV. Duties to Employers | Nghĩa vụ với nhà tuyển dụng | 161
-- IV(A) Loyalty | Trung thành | Hành động vì lợi ích nhà tuyển dụng trong công việc. Khi nghỉ không lấy danh sách khách, tài liệu; được chuẩn bị rời đi nếu không vi phạm nghĩa vụ. Whistleblowing có thể chấp nhận để bảo vệ khách, thị trường.
-- IV(B) Additional Compensation Arrangements | Thù lao bổ sung | Không nhận lợi ích có thể gây xung đột với nhà tuyển dụng nếu chưa có đồng ý BẰNG VĂN BẢN của mọi bên.
-- IV(C) Responsibilities of Supervisors | Trách nhiệm người giám sát | Nỗ lực hợp lý để cấp dưới tuân thủ; cần hệ thống compliance đầy đủ. Nếu hệ thống thiếu, từ chối nhận giám sát bằng văn bản.
+- IV(A) Loyalty | Trung thành | Act for the employer's benefit at work. On leaving, take no client lists or materials; preparing to leave is allowed if no duty is breached. Whistleblowing may be acceptable to protect clients or the market. | Hành động vì lợi ích nhà tuyển dụng trong công việc. Khi nghỉ không lấy danh sách khách, tài liệu; được chuẩn bị rời đi nếu không vi phạm nghĩa vụ. Whistleblowing có thể chấp nhận để bảo vệ khách, thị trường.
+- IV(B) Additional Compensation Arrangements | Thù lao bổ sung | Do not accept benefits that could conflict with the employer's interests without written consent from all parties. | Không nhận lợi ích có thể gây xung đột với nhà tuyển dụng nếu chưa có đồng ý BẰNG VĂN BẢN của mọi bên.
+- IV(C) Responsibilities of Supervisors | Trách nhiệm người giám sát | Make reasonable efforts to ensure that subordinates comply; an adequate compliance system is needed. If it is inadequate, decline supervisory responsibility in writing. | Nỗ lực hợp lý để cấp dưới tuân thủ; cần hệ thống compliance đầy đủ. Nếu hệ thống thiếu, từ chối nhận giám sát bằng văn bản.
 # V. Investment Analysis, Recommendations, and Actions | Phân tích, khuyến nghị, hành động | 183
-- V(A) Diligence and Reasonable Basis | Siêng năng, cơ sở hợp lý | Siêng năng, độc lập, kỹ lưỡng; có cơ sở nghiên cứu đầy đủ, kể cả khi dùng nghiên cứu của bên thứ ba hay mô hình định lượng.
-- V(B) Communication with Clients | Truyền đạt với khách | Công bố bản chất dịch vụ và chi phí, quy trình đầu tư và thay đổi lớn, rủi ro và hạn chế, yếu tố quan trọng; phân biệt SỰ THẬT và Ý KIẾN.
-- V(C) Record Retention | Lưu hồ sơ | Lưu hồ sơ hỗ trợ phân tích và liên lạc. Nếu không có quy định, CFA Institute khuyến nghị ít nhất 7 năm. Hồ sơ thuộc về công ty.
+- V(A) Diligence and Reasonable Basis | Siêng năng, cơ sở hợp lý | Be diligent, independent, and thorough; have adequate research support, even when using third-party research or quantitative models. | Siêng năng, độc lập, kỹ lưỡng; có cơ sở nghiên cứu đầy đủ, kể cả khi dùng nghiên cứu của bên thứ ba hay mô hình định lượng.
+- V(B) Communication with Clients | Truyền đạt với khách | Disclose the nature of services and costs, the investment process and major changes, risks and limitations, and key factors; separate fact from opinion. | Công bố bản chất dịch vụ và chi phí, quy trình đầu tư và thay đổi lớn, rủi ro và hạn chế, yếu tố quan trọng; phân biệt SỰ THẬT và Ý KIẾN.
+- V(C) Record Retention | Lưu hồ sơ | Keep records that support analysis and communications. Where no rule applies, CFA Institute recommends at least 7 years. Records belong to the firm. | Lưu hồ sơ hỗ trợ phân tích và liên lạc. Nếu không có quy định, CFA Institute khuyến nghị ít nhất 7 năm. Hồ sơ thuộc về công ty.
 # VI. Conflicts of Interest | Xung đột lợi ích | 210
-- VI(A) Avoid or Disclose Conflicts | Tránh hoặc công bố xung đột | Tránh hoặc công bố đầy đủ, nổi bật, dễ hiểu mọi vấn đề có thể ảnh hưởng tính khách quan: sở hữu cổ phiếu, ghế hội đồng quản trị.
-- VI(B) Priority of Transactions | Ưu tiên giao dịch | Giao dịch của KHÁCH và CÔNG TY đi trước giao dịch cá nhân. Nên có blackout period, hạn chế tham gia IPO.
-- VI(C) Referral Fees | Phí giới thiệu | Công bố phí, lợi ích nhận hoặc trả cho việc giới thiệu, TRƯỚC khi ký thỏa thuận dịch vụ.
+- VI(A) Avoid or Disclose Conflicts | Tránh hoặc công bố xung đột | Avoid, or disclose fully, prominently, and in plain language, anything that could impair objectivity, such as share ownership or board seats. | Tránh hoặc công bố đầy đủ, nổi bật, dễ hiểu mọi vấn đề có thể ảnh hưởng tính khách quan: sở hữu cổ phiếu, ghế hội đồng quản trị.
+- VI(B) Priority of Transactions | Ưu tiên giao dịch | Trades for clients and the employer come before personal trades. Use blackout periods and limit participation in IPOs. | Giao dịch của KHÁCH và CÔNG TY đi trước giao dịch cá nhân. Nên có blackout period, hạn chế tham gia IPO.
+- VI(C) Referral Fees | Phí giới thiệu | Disclose any fee or benefit received or paid for referrals before entering into a service agreement. | Công bố phí, lợi ích nhận hoặc trả cho việc giới thiệu, TRƯỚC khi ký thỏa thuận dịch vụ.
 # VII. Member or Candidate Responsibilities | Trách nhiệm thành viên, thí sinh | 224
-- VII(A) Conduct in CFA Programs | Hành vi trong chương trình CFA | Không gian lận, không tiết lộ nội dung đề thi, không phá quy định phòng thi. Được bày tỏ ý kiến về chương trình.
-- VII(B) Reference to CFA | Nhắc tới danh hiệu CFA | Không phóng đại ý nghĩa. Dùng “CFA” như tính từ, không như danh từ, không dùng “CFA Level II” như danh hiệu một phần; thí sinh phải đang đăng ký mới được gọi là candidate.
+- VII(A) Conduct in CFA Programs | Hành vi trong chương trình CFA | No cheating, no disclosing exam content, and no breaking of exam rules. Expressing opinions about the program is allowed. | Không gian lận, không tiết lộ nội dung đề thi, không phá quy định phòng thi. Được bày tỏ ý kiến về chương trình.
+- VII(B) Reference to CFA | Nhắc tới danh hiệu CFA | Do not exaggerate its meaning. Use "CFA" as an adjective, not a noun, and never "CFA Level II" as a partial designation; only people currently enrolled may call themselves candidates. | Không phóng đại ý nghĩa. Dùng “CFA” như tính từ, không như danh từ, không dùng “CFA Level II” như danh hiệu một phần; thí sinh phải đang đăng ký mới được gọi là candidate.
 = 4 | Introduction to the Global Investment Performance Standards (GIPS) | Giới thiệu GIPS | 255
 # Purpose & Compliance | Mục đích và tuân thủ | 256
-- GIPS standards | Chuẩn GIPS | Chuẩn đạo đức TỰ NGUYỆN để tính và trình bày hiệu quả đầu tư công bằng, đầy đủ.
-- Problems addressed | Vấn đề giải quyết | Representative accounts (chọn tài khoản tốt), survivorship bias, chọn kỳ thời gian có lợi.
-- Who can claim compliance | Ai được tuyên bố | Chỉ công ty thực sự QUẢN LÝ tài sản, áp dụng toàn công ty; tư vấn viên, phần mềm thì không. Phải đáp ứng đủ mọi yêu cầu, không được nói “tuân thủ một phần”.
-- Who benefits | Ai hưởng lợi | Công ty (uy tín, cạnh tranh, kiểm soát nội bộ), khách hàng (dễ so sánh), asset owners và cơ quan giám sát của họ.
+- GIPS standards | Chuẩn GIPS | Voluntary ethical standards for calculating and presenting investment performance fairly and fully. | Chuẩn đạo đức TỰ NGUYỆN để tính và trình bày hiệu quả đầu tư công bằng, đầy đủ.
+- Problems addressed | Vấn đề giải quyết | Representative accounts (showing only the best), survivorship bias, and choosing favorable time periods. | Representative accounts (chọn tài khoản tốt), survivorship bias, chọn kỳ thời gian có lợi.
+- Who can claim compliance | Ai được tuyên bố | Only firms that actually manage assets, on a firm-wide basis; consultants and software cannot. All requirements must be met, and partial compliance cannot be claimed. | Chỉ công ty thực sự QUẢN LÝ tài sản, áp dụng toàn công ty; tư vấn viên, phần mềm thì không. Phải đáp ứng đủ mọi yêu cầu, không được nói “tuân thủ một phần”.
+- Who benefits | Ai hưởng lợi | Firms (credibility, competitiveness, internal controls), clients (easier comparison), and asset owners and their oversight bodies. | Công ty (uy tín, cạnh tranh, kiểm soát nội bộ), khách hàng (dễ so sánh), asset owners và cơ quan giám sát của họ.
 # Composites | Composite | 258
-- Composite | Composite | Nhóm các danh mục quản lý theo cùng mandate, mục tiêu, chiến lược; chống chọn lọc tài khoản tốt.
-- Inclusion rule | Quy tắc đưa vào | Gồm mọi danh mục thực, có thu phí, toàn quyền (discretionary), theo tiêu chí đặt TRƯỚC (ex ante).
+- Composite | Composite | A group of portfolios managed to the same mandate, objective, or strategy; prevents cherry-picking of accounts. | Nhóm các danh mục quản lý theo cùng mandate, mục tiêu, chiến lược; chống chọn lọc tài khoản tốt.
+- Inclusion rule | Quy tắc đưa vào | Includes all actual, fee-paying, discretionary portfolios, using criteria set in advance (ex ante). | Gồm mọi danh mục thực, có thu phí, toàn quyền (discretionary), theo tiêu chí đặt TRƯỚC (ex ante).
 # Fundamentals & Verification | Cơ sở và kiểm chứng | 259
-- Definition of the firm | Định nghĩa công ty | Nên rộng và có ý nghĩa nhất, gồm mọi văn phòng dùng chung thương hiệu; xác định tổng tài sản công ty.
-- Definition of discretion | Định nghĩa toàn quyền | Khả năng thực hiện chiến lược; ràng buộc của khách cản trở chiến lược thì danh mục là non-discretionary.
-- Verification | Kiểm chứng | Bên thứ ba ĐỘC LẬP kiểm tra chính sách composite và tính toán trên toàn công ty; được khuyến nghị, không bắt buộc, không bảo đảm từng báo cáo.
+- Definition of the firm | Định nghĩa công ty | Should be the broadest, most meaningful definition, covering all offices under the same brand; it determines total firm assets. | Nên rộng và có ý nghĩa nhất, gồm mọi văn phòng dùng chung thương hiệu; xác định tổng tài sản công ty.
+- Definition of discretion | Định nghĩa toàn quyền | The ability to implement the strategy; if client restrictions prevent this, the portfolio is non-discretionary. | Khả năng thực hiện chiến lược; ràng buộc của khách cản trở chiến lược thì danh mục là non-discretionary.
+- Verification | Kiểm chứng | An independent third party tests composite policies and calculations firm-wide; recommended but not required, and it does not guarantee any specific report. | Bên thứ ba ĐỘC LẬP kiểm tra chính sách composite và tính toán trên toàn công ty; được khuyến nghị, không bắt buộc, không bảo đảm từng báo cáo.
 = 5 | Ethics Application | Áp dụng đạo đức | 265
 # How to Solve Cases | Cách giải tình huống | 265
-- Case-solving steps | Các bước giải | Xác định người hành động và vai trò → điều khoản liên quan → hành vi có vi phạm không → hành động đúng là gì.
-- Professionalism & markets cases | Tình huống Standard I, II | Hỏi: có theo luật nghiêm hơn không, có quà ảnh hưởng không, có đạo văn không, thông tin có trọng yếu và chưa công bố không.
-- Client cases | Tình huống Standard III | Hỏi: lợi ích khách có đứng đầu, mọi khách có được đối xử công bằng, khuyến nghị có phù hợp với toàn danh mục.
-- Employer cases | Tình huống Standard IV | Hỏi: có cạnh tranh với công ty khi còn làm, có mang tài liệu đi, có đồng ý bằng văn bản cho thù lao thêm.
-- Analysis & conflict cases | Tình huống Standard V, VI | Hỏi: có cơ sở hợp lý, đã tách sự thật và ý kiến, đã công bố xung đột, giao dịch cá nhân có đi sau khách.
+- Case-solving steps | Các bước giải | Identify the person acting and their role → the relevant standard → whether the conduct violates it → what the right action would be. | Xác định người hành động và vai trò → điều khoản liên quan → hành vi có vi phạm không → hành động đúng là gì.
+- Professionalism & markets cases | Tình huống Standard I, II | Ask: Was the stricter law followed? Could a gift influence judgment? Was there plagiarism? Was the information material and nonpublic? | Hỏi: có theo luật nghiêm hơn không, có quà ảnh hưởng không, có đạo văn không, thông tin có trọng yếu và chưa công bố không.
+- Client cases | Tình huống Standard III | Ask: Did the client's interest come first? Were all clients treated fairly? Did the recommendation suit the total portfolio? | Hỏi: lợi ích khách có đứng đầu, mọi khách có được đối xử công bằng, khuyến nghị có phù hợp với toàn danh mục.
+- Employer cases | Tình huống Standard IV | Ask: Did the person compete with the employer while still employed, take materials, or obtain written consent for extra compensation? | Hỏi: có cạnh tranh với công ty khi còn làm, có mang tài liệu đi, có đồng ý bằng văn bản cho thù lao thêm.
+- Analysis & conflict cases | Tình huống Standard V, VI | Ask: Was there a reasonable basis? Were fact and opinion separated, conflicts disclosed, and personal trades placed after clients' trades? | Hỏi: có cơ sở hợp lý, đã tách sự thật và ý kiến, đã công bố xung đột, giao dịch cá nhân có đi sau khách.
