@@ -52,7 +52,6 @@
 
   const label = (en, vi) => `${esc(en)}<small>${esc(vi)}</small>`;
   function html(d, item) {
-    if (item.quiz) return `Practice<small>${quiz.line(quiz.stats(DATA[cur].id, item.quiz))}</small>`;
     if (d === 1) return `<span class="no">${item.n}</span>${label(item.en, item.vi)}`;
     if (d < 4) return label(item.en, item.vi);
     return `<h3 lang="en">${esc(item.en)}</h3><p lang="en">${math(item.d)}</p><p class="vi">${math(item.dv)}</p>` +
@@ -65,10 +64,9 @@
       const n = { item, key, depth, parent, kids: [] };
       list.push(n);
       if (parent) parent.kids.push(n);
-      if (depth === 4 || item.quiz || !set.has(key)) return;
+      if (depth === 4 || !set.has(key)) return;
       if (depth === 3) walk(item, key + '/d', 4, n);
       else item.c.forEach((c, i) => walk(c, key ? key + '/' + i : String(i), depth + 1, n));
-      if (depth === 1 && quiz.stats(DATA[cur].id, item.n).n) walk({ quiz: item.n }, key + '/p', 2, n);
     })(DATA[cur], '', 0, null);
     return list;
   }
@@ -84,7 +82,7 @@
       let n = nodes.get(v.key);
       if (!n) {
         const el = document.createElement(v.depth === 4 ? 'div' : 'button');
-        el.className = 'node n' + v.depth + (v.item.quiz ? ' practice' : '');
+        el.className = 'node n' + v.depth;
         el.innerHTML = html(v.depth, v.item);
         el.dataset.key = v.key;
         n = { el, fresh: true };
@@ -94,7 +92,7 @@
         }
         nodes.set(v.key, n);
       }
-      if (v.depth < 4 && !v.item.quiz) n.el.setAttribute('aria-expanded', open[cur].has(v.key));
+      if (v.depth < 4) n.el.setAttribute('aria-expanded', open[cur].has(v.key));
       n.v = v;
       n.parent = v.parent ? nodes.get(v.parent.key) : null;
       stage.append(n.el);            // giữ thứ tự Tab theo thứ tự cây
@@ -209,7 +207,6 @@
 
   /* ---------- thao tác ---------- */
   function toggle(key) {
-    if (key.endsWith('/p')) { quiz.module(DATA[cur].id, nodes.get(key).v.item.quiz); return reveal([nodes.get(key)]); }
     const set = open[cur];
     if (set.has(key)) { for (const k of set) if (k === key || k.startsWith(key + '/') || !key) set.delete(k); }
     else set.add(key);
@@ -218,7 +215,6 @@
     reveal(set.has(key) ? [n, ...n.v.kids.map((k) => k.n)] : [n]);
   }
   function show(i, animate = false) {
-    const other = cur !== i;
     cur = i;
     for (const n of nodes.values()) { n.el.remove(); n.path?.remove(); }
     nodes.clear();
@@ -229,7 +225,6 @@
     history.replaceState(null, '', '#' + DATA[i].id);
     document.title = DATA[i].en + ' | CFA Level I Mind Map';
     render(null, animate);
-    if (other) quiz.subject();
   }
   function goTo(i, key) {
     show(i);
@@ -247,15 +242,6 @@
     n.el.focus({ preventScroll: true });
     history.replaceState(null, '', `#${DATA[i].id}/${key}`);
   }
-
-  const quiz = window.makeQuiz({
-    DATA, HUES, esc, math, current: () => cur,
-    changed: () => {                 // có file câu hỏi mới hoặc vừa trả lời xong
-      for (const n of nodes.values()) if (n.v.item.quiz) n.el.innerHTML = html(2, n.v.item);
-      render(null, false);
-    },
-  });
-  $('quizbtn').onclick = quiz.open;
 
   DATA.forEach((s, i) => {
     const b = document.createElement('button');
@@ -374,20 +360,11 @@
     const [id, ...rest] = location.hash.slice(1).split('/');
     const i = Math.max(0, DATA.findIndex((s) => s.id === +id)), key = rest.join('/');
     let item = DATA[i];
-    if (rest.length === 2 && rest[1] === 'p' && item.c[rest[0]] && quiz.stats(item.id, item.c[rest[0]].n).n) {
-      goTo(i, key);
-      return quiz.module(DATA[i].id, item.c[rest[0]].n);
-    }
     for (const k of rest) item = item?.c?.[k];
     if (rest.length && rest.length < 4 && item) goTo(i, key);
     else { show(i); fit(0.75, false); }
   }
   addEventListener('hashchange', fromHash);
   addEventListener('resize', () => apply());
-  const first = location.hash;
   fromHash();
-  quiz.ready.then(() => {
-    if (first.endsWith('/p') && location.hash !== first) { location.hash = first; return; }
-    render(null, false);
-  });
 })();

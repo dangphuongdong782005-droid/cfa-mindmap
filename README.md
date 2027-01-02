@@ -25,12 +25,6 @@ Mở https://dangphuongdong782005-droid.github.io/cfa-mindmap/ trên máy tính 
 - Ô tìm kiếm nhận tiếng Anh và tiếng Việt, gõ không dấu cũng được.
 - "Mở đến" mở cả môn đến cấp bạn chọn.
 
-## Trắc nghiệm
-
-Mỗi bài có nhánh **Practice** ở cuối, và nút "Trắc nghiệm" ở góc trên mở phần luyện theo môn: trộn cả môn, làm lại câu sai, câu đánh dấu.
-
-Câu hỏi không nằm trong repo hay trên trang web. Lần đầu trên mỗi máy, bấm "Trắc nghiệm" và chọn file `cfa-cau-hoi.json` của riêng bạn. File và kết quả chỉ lưu trong trình duyệt của máy đó.
-
 ## Sửa nội dung
 
 Nội dung nằm trong `content/`, mỗi môn một file. Sửa xong thì chạy `python -X utf8 build.py` để tạo lại `data.js`.
